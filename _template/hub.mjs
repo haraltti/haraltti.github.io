@@ -20,8 +20,14 @@ const STORES = {
     ios: 'https://apps.apple.com/app/id6763744786',
     android: 'https://play.google.com/store/apps/details?id=com.haraltti.pumpsniper',
   },
-  molkkygame: { ios: null, android: null },
-  molkky: { ios: null, android: 'https://play.google.com/store/apps/details?id=com.haraltti.fifty' },
+  molkkygame: {
+    ios: 'https://apps.apple.com/app/id6821687734',
+    android: 'https://play.google.com/store/apps/details?id=com.haraltti.molkkygame',
+  },
+  molkky: {
+    ios: 'https://apps.apple.com/app/id6818517936',
+    android: 'https://play.google.com/store/apps/details?id=com.haraltti.fifty',
+  },
 };
 
 const LANGS = [
