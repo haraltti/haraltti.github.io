@@ -16,7 +16,13 @@ const PAGES = [
   { id: 'home', path: '' },
   { id: 'privacy', path: 'privacy/' },
   { id: 'support', path: 'support/' },
+  // Optional: built only for an app whose every content file has "rules" (and "ui.navRules").
+  { id: 'rules', path: 'rules/' },
 ];
+
+/** The pages an app has: the rules page only when all its languages have one. */
+const pagesFor = (langs) => PAGES.filter((p) => p.id !== 'rules' || Object.values(langs).every((l) => l.rules));
+const navLabel = (ui, id) => ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules })[id];
 
 const read = (...p) => fs.readFileSync(path.join(root, ...p), 'utf8');
 const write = (file, text) => {
@@ -36,7 +42,7 @@ function inline(text, ctx) {
     `<a href="${url}" rel="noopener">${label}</a>`,
   );
   // [text](page:privacy) links to another page of the same app, in the same language
-  out = out.replace(/\[([^\]]+)\]\(page:(home|privacy|support)\)/g, (_, label, id) =>
+  out = out.replace(/\[([^\]]+)\]\(page:(home|privacy|support|rules)\)/g, (_, label, id) =>
     `<a href="${pageUrl(ctx.app, ctx.code, PAGES.find((p) => p.id === id))}">${label}</a>`,
   );
   out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
@@ -45,6 +51,8 @@ function inline(text, ctx) {
   return out;
 }
 
+const numbered = (list, ctx) =>
+  list && list.length ? `<ol>\n        ${list.map((li) => `<li>${inline(li, ctx)}</li>`).join('\n        ')}\n      </ol>` : '';
 const paragraphs = (list = [], ctx) => list.map((p) => `<p>${inline(p, ctx)}</p>`).join('\n      ');
 const bullets = (list, ctx) =>
   list && list.length ? `<ul>\n        ${list.map((li) => `<li>${inline(li, ctx)}</li>`).join('\n        ')}\n      </ul>` : '';
@@ -133,8 +141,8 @@ function header(ctx, page) {
       return `<a href="${pageUrl(app, c, page)}" hreflang="${langs[c].htmlLang}" lang="${langs[c].htmlLang}" data-set-lang="${c}"${current}>${escapeHtml(langs[c].label)}</a>`;
     })
     .join('\n        ');
-  const nav = PAGES.map((p) => {
-    const label = { home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport }[p.id];
+  const nav = pagesFor(langs).map((p) => {
+    const label = navLabel(ui, p.id);
     const current = p.id === page.id ? ' aria-current="page"' : '';
     return `<a href="${pageUrl(app, code, p)}"${current}>${escapeHtml(label)}</a>`;
   }).join('\n        ');
@@ -154,10 +162,10 @@ function header(ctx, page) {
 }
 
 function footer(ctx) {
-  const { app, lang, code } = ctx;
+  const { app, lang, code, langs } = ctx;
   const ui = lang.ui;
-  const links = PAGES.map((p) => {
-    const label = { home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport }[p.id];
+  const links = pagesFor(langs).map((p) => {
+    const label = navLabel(ui, p.id);
     return `<a href="${pageUrl(app, code, p)}">${escapeHtml(label)}</a>`;
   }).join('\n      ');
   return `<footer class="site-footer">
@@ -229,12 +237,14 @@ function docMain(ctx, page) {
   const colon = lang.htmlLang.startsWith('fr') ? ' :' : ':';
   const meta = page.id === 'privacy' ? `<p class="meta">${escapeHtml(ui.updated)}${colon} ${escapeHtml(ui.updatedDate)}</p>` : '';
   let body = '';
-  if (page.id === 'privacy') {
+  if (page.id === 'privacy' || page.id === 'rules') {
     body = d.sections
       .map((s) => `<section>
       <h2>${escapeHtml(s.h)}</h2>
       ${paragraphs(s.p, ctx)}
+      ${s.formation ? formation(s.formation) : ''}
       ${bullets(s.ul, ctx)}
+      ${numbered(s.ol, ctx)}
       ${s.after ? paragraphs(s.after, ctx) : ''}
     </section>`)
       .join('\n    ');
@@ -263,11 +273,22 @@ function docMain(ctx, page) {
     </div>`;
 }
 
+/** The starting formation of the 12 pins, seen from the throwing line (front row at the bottom). */
+function formation(alt) {
+  const rows = [[7, 9, 8], [5, 11, 12, 6], [3, 10, 4], [1, 2]];
+  const r = 22, gap = 50;
+  const pins = rows.flatMap((row, i) => row.map((n, j) => {
+    const x = 130 + (j - (row.length - 1) / 2) * gap, y = 34 + i * 44;
+    return `<circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y + 7}">${n}</text>`;
+  }));
+  return `<figure class="formation"><svg viewBox="0 0 260 200" role="img" aria-label="${escapeHtml(alt)}">${pins.join('')}</svg></figure>`;
+}
+
 function renderPage(ctx, page) {
   const { app, lang, code, langs } = ctx;
   const meta = page.id === 'home'
     ? { title: lang.home.title, description: lang.home.description }
-    : { title: `${lang[page.id].heading} – ${appName(ctx)}`, description: lang[page.id].description };
+    : { title: lang[page.id].title ?? `${lang[page.id].heading} – ${appName(ctx)}`, description: lang[page.id].description };
   const alt = Object.fromEntries(app.languages.map((c) => [c, pageUrl(app, c, page)]));
   const isDefault = code === app.defaultLanguage;
   return `<!doctype html>
@@ -315,7 +336,7 @@ function buildApp(slug) {
     const lang = langs[code];
     const mascot = mascotSource.replace(/\{\{mascotAlt\}\}/g, escapeHtml(lang.ui.mascotAlt ?? ''));
     const ctx = { app, lang, code, langs, mascot };
-    for (const page of PAGES) {
+    for (const page of pagesFor(langs)) {
       const file = path.join(root, pageUrl(app, code, page).slice(1), 'index.html');
       write(file, renderPage(ctx, page));
       count += 1;

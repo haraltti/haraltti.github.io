@@ -196,7 +196,8 @@
           "Jos kaadat yhden keilan, saat sen numeron verran pisteitä. Jos kaadat kaksi tai useampia, saat kaatuneiden keilojen määrän verran pisteitä.",
           "Tasan 50 pistettä voittaa. Jos menet yli 50:n, pisteesi putoavat takaisin 25:een.",
           "Kolme ohiheittoa peräkkäin päättää pelin. Pisteitä tuottava heitto nollaa laskurin.",
-          "Kaatuneet keilat nousevat pystyyn siihen, mihin ne liukuivat, joten jokainen heitto muuttaa kenttää."
+          "Kaatuneet keilat nousevat pystyyn siihen, mihin ne liukuivat, joten jokainen heitto muuttaa kenttää.",
+          "Katso myös [mölkyn koko säännöt](https://haraltti.github.io/molkky/fi/rules/)."
         ]
       },
       {

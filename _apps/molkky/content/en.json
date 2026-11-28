@@ -16,7 +16,8 @@
     "getItOn": "Get it on",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle the bear swinging the throwing stick underhand"
+    "mascotAlt": "Nalle the bear swinging the throwing stick underhand",
+    "navRules": "Rules"
   },
   "home": {
     "title": "Fifty – Mölkky Score Keeper",
@@ -187,7 +188,8 @@
           "Knock down one pin and you score its number. Knock down two or more and you score the number of pins that fell.",
           "Be the first to reach exactly 50. If you go over 50, your score drops back to 25.",
           "Three misses in a row and you are out of the game. A throw that scores resets the count.",
-          "A pin counts as fallen only if it lies completely on the ground. Fallen pins are stood back up where they fell."
+          "A pin counts as fallen only if it lies completely on the ground. Fallen pins are stood back up where they fell.",
+          "The full rules, with the starting formation and common house rules, are on the [Mölkky rules](page:rules) page."
         ]
       },
       {
@@ -251,6 +253,97 @@
     "contactTitle": "Contact",
     "contactText": [
       "Questions, bug reports and feedback: {email}. We answer as soon as we can."
+    ]
+  },
+  "rules": {
+    "title": "Mölkky rules – setup, scoring and how to win",
+    "description": "The rules of Mölkky in brief: how to set up the 12 pins, how to throw, how scoring works, why you need exactly 50, the three-miss rule and common house rules.",
+    "heading": "Mölkky rules",
+    "intro": [
+      "Mölkky is a Finnish throwing game for two or more players or teams. You throw a wooden stick at twelve numbered pins, and the first to score exactly 50 points wins. It is easy to learn, and children and grandparents can play together.",
+      "Here are the rules in brief, the way they are played in competitions, followed by common house rules and a few tips."
+    ],
+    "sections": [
+      {
+        "h": "What you need",
+        "ul": [
+          "12 wooden pins numbered 1 to 12.",
+          "One throwing stick, also called the mölkky.",
+          "A fairly level outdoor area: grass, gravel, sand or even snow will do.",
+          "Something to mark the throwing line, such as a rope or a stick on the ground."
+        ]
+      },
+      {
+        "h": "Setting up the pins",
+        "p": [
+          "Stand the pins upright in a tight group, touching each other, in the order shown below. Pins 1 and 2 are in the front row, closest to the players. Mark the throwing line 3–4 metres from the pins."
+        ],
+        "formation": "Starting formation seen from the throwing line: front row 1 and 2, then 3, 10 and 4, then 5, 11, 12 and 6, and at the back 7, 9 and 8."
+      },
+      {
+        "h": "Throwing",
+        "ul": [
+          "Decide the order of play, for example by drawing lots. Players or teams take turns, one throw per turn.",
+          "Throw the stick underhand from behind the throwing line. Your feet must not cross the line.",
+          "The first throw usually scatters the group, and after that the pins stay where they end up, so the field changes with every throw.",
+          "In a team game the team members throw in turns, and the team shares one score."
+        ]
+      },
+      {
+        "h": "Scoring",
+        "ul": [
+          "**One pin down:** you score the number on the pin. Knock down only pin 9 and you get 9 points.",
+          "**Two or more pins down:** you score the number of pins that fell. Knock down pins 3, 7 and 12 and you get 3 points.",
+          "A pin counts as fallen only if it lies completely on the ground. A pin that leans on another pin or on the stick does not count.",
+          "After each throw the fallen pins are stood up again exactly where they lie."
+        ]
+      },
+      {
+        "h": "Winning: exactly 50",
+        "ul": [
+          "The first player or team to reach exactly 50 points wins.",
+          "If you go over 50, your score drops back to 25 and the game goes on.",
+          "That is why the end of the game is the tricky part: at 41 points you need exactly 9, so you aim at pin 9 alone, or at nine pins at once."
+        ]
+      },
+      {
+        "h": "Misses and fouls",
+        "ul": [
+          "A throw that knocks down no pins is a miss and scores 0 points.",
+          "Three misses in a row and you are out of the game. Any throw that scores resets the count.",
+          "Stepping over the throwing line is a foul: the throw scores 0 points and counts as a miss.",
+          "When only one player or team is left in the game, they win."
+        ]
+      },
+      {
+        "h": "Common house rules",
+        "p": [
+          "Many groups adjust the rules to suit the players. Agree on them before the game starts:"
+        ],
+        "ul": [
+          "A lower target, such as 30 points, for a quicker game or for small children.",
+          "Going over the target drops the score to 0, or to some other number than 25.",
+          "Three misses in a row drop the score to 0 instead of putting you out.",
+          "No miss limit at all, so nobody drops out early.",
+          "A shorter throwing distance for children."
+        ]
+      },
+      {
+        "h": "Tips",
+        "ul": [
+          "At the start, when the pins are close together, knocking down many pins at once is an easy way to collect points.",
+          "Near the end, count what you need before you throw. Sometimes it is better to take a few safe points than to try for 50 and go over.",
+          "Look at the score of the others: a throw that scatters the pins they need can be worth more than your own points.",
+          "A gentle throw that rolls into one pin is easier to control than a hard one."
+        ]
+      },
+      {
+        "h": "Keep score and practise",
+        "p": [
+          "**[Fifty – Mölkky Score Keeper](page:home)** keeps the score in your garden: tap the fallen pins and it counts the points, drops you to 25, follows the misses and tells whose turn it is. It also supports the house rules above.",
+          "**[Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/)** lets you practise the rules on your phone, with a new daily puzzle every day. You can also [play it in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)."
+        ]
+      }
     ]
   }
 }

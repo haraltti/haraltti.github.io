@@ -23,8 +23,10 @@ const PRIVACY_MUST = ['AdMob', 'UMP', 'policies.google.com/privacy', '13', 'expo
 
 for (const slug of apps) {
   const app = JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'app.json'), 'utf8'));
+  // The rules page is optional: checked in every language when the app's content has one
+  const hasRules = app.languages.every((c) => JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'content', `${c}.json`), 'utf8')).rules);
   for (const code of app.languages) {
-    for (const p of PAGES) {
+    for (const p of hasRules ? [...PAGES, 'rules/'] : PAGES) {
       const rel = (code === app.defaultLanguage ? `${slug}/` : `${slug}/${code}/`) + p;
       const file = path.join(root, rel, 'index.html');
       const label = `${rel}index.html`;

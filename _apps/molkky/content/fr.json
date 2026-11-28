@@ -16,7 +16,8 @@
     "getItOn": "Disponible sur",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle, l’ours, lance le mölkky par en dessous"
+    "mascotAlt": "Nalle, l’ours, lance le mölkky par en dessous",
+    "navRules": "Règles"
   },
   "home": {
     "title": "Fifty – Mölkky compteur",
@@ -187,7 +188,8 @@
           "Si vous faites tomber une seule quille, vous marquez son numéro. Si vous en faites tomber deux ou plus, vous marquez le nombre de quilles tombées.",
           "Le premier à atteindre exactement 50 points gagne. Si vous dépassez 50, votre score retombe à 25.",
           "Trois lancers ratés d’affilée et vous êtes éliminé. Un lancer qui marque remet le compteur à zéro.",
-          "Une quille est tombée uniquement si elle est entièrement couchée au sol. Les quilles tombées sont relevées là où elles sont tombées."
+          "Une quille est tombée uniquement si elle est entièrement couchée au sol. Les quilles tombées sont relevées là où elles sont tombées.",
+          "Les règles complètes, avec la disposition de départ et les variantes courantes, sont sur la page [Règles du Mölkky](page:rules)."
         ]
       },
       {
@@ -251,6 +253,97 @@
     "contactTitle": "Contact",
     "contactText": [
       "Questions, signalements de problèmes et avis : {email}. Nous répondons dès que possible."
+    ]
+  },
+  "rules": {
+    "title": "Règles du Mölkky – installation, points et victoire",
+    "description": "Les règles du Mölkky en bref : la disposition des 12 quilles, le lancer, le décompte des points, pourquoi il faut exactement 50, la règle des trois lancers manqués et les variantes courantes.",
+    "heading": "Règles du Mölkky",
+    "intro": [
+      "Le Mölkky est un jeu de lancer finlandais pour deux joueurs ou équipes ou plus. On lance un bâton en bois sur douze quilles numérotées, et le premier à marquer exactement 50 points gagne. Les règles s’apprennent en quelques minutes, et petits et grands peuvent jouer ensemble.",
+      "Voici les règles en bref, telles qu’on les joue en compétition, suivies de variantes courantes et de quelques conseils."
+    ],
+    "sections": [
+      {
+        "h": "Le matériel",
+        "ul": [
+          "12 quilles en bois numérotées de 1 à 12.",
+          "Un bâton de lancer, appelé le mölkky.",
+          "Un terrain extérieur à peu près plat : herbe, gravier, sable ou même neige.",
+          "De quoi marquer la ligne de lancer, par exemple une corde ou un bâton posé au sol."
+        ]
+      },
+      {
+        "h": "Placer les quilles",
+        "p": [
+          "Dressez les quilles en un groupe serré, qui se touchent, dans l’ordre ci-dessous. Les quilles 1 et 2 sont au premier rang, du côté des joueurs. Tracez la ligne de lancer à 3 ou 4 mètres des quilles."
+        ],
+        "formation": "Disposition de départ vue depuis la ligne de lancer : au premier rang 1 et 2, puis 3, 10 et 4, puis 5, 11, 12 et 6, et au fond 7, 9 et 8."
+      },
+      {
+        "h": "Le lancer",
+        "ul": [
+          "Décidez de l’ordre de jeu, par exemple par tirage au sort. Les joueurs ou les équipes lancent à tour de rôle, un lancer par tour.",
+          "Le bâton se lance par en dessous, depuis l’arrière de la ligne de lancer. Les pieds ne doivent pas dépasser la ligne.",
+          "Le premier lancer disperse en général le groupe. Ensuite, les quilles restent là où elles tombent : le terrain change à chaque lancer.",
+          "En équipe, les membres lancent à tour de rôle et l’équipe a un score commun."
+        ]
+      },
+      {
+        "h": "Les points",
+        "ul": [
+          "**Une seule quille tombe :** vous marquez le numéro de la quille. Si seule la quille 9 tombe, vous marquez 9 points.",
+          "**Deux quilles ou plus tombent :** vous marquez le nombre de quilles tombées. Si les quilles 3, 7 et 12 tombent, vous marquez 3 points.",
+          "Une quille compte comme tombée seulement si elle est entièrement couchée au sol. Une quille appuyée sur une autre quille ou sur le bâton ne compte pas.",
+          "Après chaque lancer, les quilles tombées sont relevées exactement à l’endroit où elles se trouvent."
+        ]
+      },
+      {
+        "h": "Gagner : exactement 50",
+        "ul": [
+          "Le premier joueur ou la première équipe à atteindre exactement 50 points gagne.",
+          "Si vous dépassez 50, votre score redescend à 25 et la partie continue.",
+          "C’est pourquoi la fin de partie est délicate : à 41 points, il vous faut exactement 9, donc vous visez la quille 9 seule, ou neuf quilles d’un coup."
+        ]
+      },
+      {
+        "h": "Lancers manqués et fautes",
+        "ul": [
+          "Un lancer qui ne fait tomber aucune quille est un lancer manqué et rapporte 0 point.",
+          "Trois lancers manqués d’affilée et vous êtes éliminé. Un lancer qui marque remet le compte à zéro.",
+          "Mordre la ligne de lancer est une faute : le lancer rapporte 0 point et compte comme un lancer manqué.",
+          "Quand il ne reste qu’un joueur ou une équipe en jeu, il gagne."
+        ]
+      },
+      {
+        "h": "Variantes courantes",
+        "p": [
+          "Beaucoup de groupes adaptent les règles aux joueurs. Mettez-vous d’accord avant de commencer :"
+        ],
+        "ul": [
+          "Un objectif plus bas, par exemple 30 points, pour une partie rapide ou pour les jeunes enfants.",
+          "Dépasser l’objectif fait retomber le score à 0, ou à un autre nombre que 25.",
+          "Trois lancers manqués d’affilée remettent le score à 0 au lieu d’éliminer le joueur.",
+          "Pas de limite de lancers manqués, pour que personne ne soit éliminé.",
+          "Une distance de lancer plus courte pour les enfants."
+        ]
+      },
+      {
+        "h": "Conseils",
+        "ul": [
+          "Au début, quand les quilles sont serrées, en faire tomber plusieurs d’un coup est un moyen facile de marquer.",
+          "En fin de partie, comptez ce qu’il vous faut avant de lancer. Il vaut parfois mieux prendre quelques points sûrs que viser 50 et dépasser.",
+          "Regardez aussi le score des autres : un lancer qui disperse les quilles dont ils ont besoin peut valoir plus que vos propres points.",
+          "Un lancer doux qui roule jusqu’à la quille se contrôle mieux qu’un lancer fort."
+        ]
+      },
+      {
+        "h": "Compter les points et s’entraîner",
+        "p": [
+          "**[Fifty – Mölkky compteur](page:home)** tient le score au jardin : touchez les quilles tombées, et l’appli compte les points, vous ramène à 25, suit les lancers manqués et indique à qui c’est le tour. Elle gère aussi les variantes ci-dessus.",
+          "**[Fifty – Mölkky jeu](https://haraltti.github.io/molkkygame/fr/)** vous permet de vous entraîner sur votre téléphone, avec un nouveau défi chaque jour. Vous pouvez aussi [y jouer dans le navigateur](https://haraltti.github.io/molkkygame/play/fr/)."
+        ]
+      }
     ]
   }
 }

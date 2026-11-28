@@ -16,7 +16,8 @@
     "getItOn": "Lataa kaupasta",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle-karhu heittää kapulaa alakautta"
+    "mascotAlt": "Nalle-karhu heittää kapulaa alakautta",
+    "navRules": "Säännöt"
   },
   "home": {
     "title": "Fifty – Mölkky-pistelaskuri",
@@ -187,7 +188,8 @@
           "Jos kaadat yhden keilan, saat sen numeron verran pisteitä. Jos kaadat kaksi tai useampia, saat kaatuneiden keilojen määrän verran pisteitä.",
           "Ensimmäinen, joka saa tasan 50 pistettä, voittaa. Jos menet yli 50:n, pisteesi putoavat takaisin 25:een.",
           "Kolme ohiheittoa peräkkäin ja putoat pelistä. Pisteitä tuottava heitto nollaa laskurin.",
-          "Keila on kaatunut vain, jos se makaa kokonaan maassa. Kaatuneet keilat nostetaan pystyyn siihen kohtaan, mihin ne kaatuivat."
+          "Keila on kaatunut vain, jos se makaa kokonaan maassa. Kaatuneet keilat nostetaan pystyyn siihen kohtaan, mihin ne kaatuivat.",
+          "Koko säännöt aloitusmuodostelmineen ja yleisine talon sääntöineen ovat sivulla [Mölkyn säännöt](page:rules)."
         ]
       },
       {
@@ -251,6 +253,97 @@
     "contactTitle": "Yhteystiedot",
     "contactText": [
       "Kysymykset, virheilmoitukset ja palaute: {email}. Vastaamme mahdollisimman pian."
+    ]
+  },
+  "rules": {
+    "title": "Mölkyn säännöt – keilojen asettelu, pisteet ja voittaminen",
+    "description": "Mölkyn säännöt lyhyesti: 12 keilan aloitusmuodostelma, heittäminen, pisteiden lasku, miksi tarvitaan tasan 50, kolmen ohiheiton sääntö ja yleisimmät talon säännöt.",
+    "heading": "Mölkyn säännöt",
+    "intro": [
+      "Mölkky on suomalainen heittopeli kahdelle tai useammalle pelaajalle tai joukkueelle. Puista heittokapulaa heitetään kahteentoista numeroituun keilaan, ja ensimmäisenä tasan 50 pistettä saanut voittaa. Säännöt oppii hetkessä, ja samassa pelissä voivat pelata lapset ja isovanhemmat.",
+      "Tässä säännöt lyhyesti niin kuin niillä pelataan kilpailuissa, ja perässä yleisiä talon sääntöjä ja muutama vinkki."
+    ],
+    "sections": [
+      {
+        "h": "Mitä tarvitset",
+        "ul": [
+          "12 puista keilaa, numeroitu 1–12.",
+          "Heittokapula eli mölkky.",
+          "Melko tasainen ulkoalue: nurmikko, sora, hiekka tai vaikka lumi käy.",
+          "Jotain heittoviivan merkiksi, esimerkiksi naru tai keppi maassa."
+        ]
+      },
+      {
+        "h": "Keilojen asettelu",
+        "p": [
+          "Aseta keilat pystyyn tiiviiksi ryhmäksi niin, että ne koskettavat toisiaan, alla olevaan järjestykseen. Keilat 1 ja 2 ovat eturivissä lähimpänä pelaajia. Merkitse heittoviiva 3–4 metrin päähän keiloista."
+        ],
+        "formation": "Aloitusmuodostelma heittoviivalta katsottuna: eturivissä 1 ja 2, sitten 3, 10 ja 4, sitten 5, 11, 12 ja 6 ja takana 7, 9 ja 8."
+      },
+      {
+        "h": "Heittäminen",
+        "ul": [
+          "Sopikaa heittojärjestys, esimerkiksi arpomalla. Pelaajat tai joukkueet heittävät vuorotellen, yksi heitto kerrallaan.",
+          "Kapula heitetään alakautta heittoviivan takaa. Jalat eivät saa mennä viivan yli.",
+          "Ensimmäinen heitto yleensä hajottaa ryhmän, ja sen jälkeen keilat jäävät sinne, minne ne päätyvät. Kenttä siis muuttuu joka heitolla.",
+          "Joukkuepelissä joukkueen jäsenet heittävät vuorotellen, ja joukkueella on yhteiset pisteet."
+        ]
+      },
+      {
+        "h": "Pisteet",
+        "ul": [
+          "**Yksi keila kaatuu:** saat keilan numeron verran pisteitä. Jos kaadat pelkän keilan 9, saat 9 pistettä.",
+          "**Kaksi tai useampi keila kaatuu:** saat kaatuneiden keilojen määrän verran pisteitä. Jos kaadat keilat 3, 7 ja 12, saat 3 pistettä.",
+          "Keila on kaatunut vain, jos se on kokonaan maassa. Toisen keilan tai kapulan varaan nojaava keila ei kelpaa.",
+          "Jokaisen heiton jälkeen kaatuneet keilat nostetaan pystyyn täsmälleen siihen kohtaan, jossa ne ovat."
+        ]
+      },
+      {
+        "h": "Voitto: tasan 50",
+        "ul": [
+          "Ensimmäisenä tasan 50 pisteeseen päässyt pelaaja tai joukkue voittaa.",
+          "Jos pisteet menevät yli 50:n, ne putoavat 25:een ja peli jatkuu.",
+          "Siksi pelin loppu on se hankala osa: 41 pisteessä tarvitset tasan 9, joten tähtäät pelkkään keilaan 9 tai yhdeksään keilaan kerralla."
+        ]
+      },
+      {
+        "h": "Ohiheitot ja virheet",
+        "ul": [
+          "Heitto, joka ei kaada yhtään keilaa, on ohiheitto ja tuottaa 0 pistettä.",
+          "Kolme ohiheittoa peräkkäin, ja putoat pelistä. Pisteitä tuottava heitto nollaa laskurin.",
+          "Heittoviivan yli astuminen on virhe: heitto tuottaa 0 pistettä ja lasketaan ohiheitoksi.",
+          "Kun pelissä on jäljellä enää yksi pelaaja tai joukkue, se voittaa."
+        ]
+      },
+      {
+        "h": "Yleisiä talon sääntöjä",
+        "p": [
+          "Moni porukka muokkaa sääntöjä pelaajille sopiviksi. Sopikaa niistä ennen pelin alkua:"
+        ],
+        "ul": [
+          "Pienempi tavoite, esimerkiksi 30 pistettä, nopeampaa peliä tai pieniä lapsia varten.",
+          "Tavoitteen ylittäminen pudottaa pisteet nollaan tai johonkin muuhun lukuun kuin 25:een.",
+          "Kolme ohiheittoa peräkkäin pudottaa pisteet nollaan sen sijaan, että pelaaja putoaa pelistä.",
+          "Ei ohiheittorajaa lainkaan, jolloin kukaan ei putoa pelistä kesken.",
+          "Lyhyempi heittomatka lapsille."
+        ]
+      },
+      {
+        "h": "Vinkkejä",
+        "ul": [
+          "Alussa, kun keilat ovat lähekkäin, monen keilan kaataminen kerralla on helppo tapa kerätä pisteitä.",
+          "Lopussa laske ennen heittoa, mitä tarvitset. Joskus on parempi ottaa muutama varma piste kuin yrittää suoraan 50:tä ja mennä yli.",
+          "Katso myös muiden pisteet: heitto, joka hajottaa heidän tarvitsemansa keilat, voi olla arvokkaampi kuin omat pisteesi.",
+          "Rauhallinen, keilaan asti vierivä heitto on helpompi hallita kuin kova heitto."
+        ]
+      },
+      {
+        "h": "Pisteiden lasku ja harjoittelu",
+        "p": [
+          "**[Fifty – Mölkky-pistelaskuri](page:home)** pitää kirjaa pisteistä pihalla: napauta kaatuneet keilat, niin se laskee pisteet, pudottaa 25:een, seuraa ohiheittoja ja kertoo, kenen vuoro on. Siinä voi käyttää myös yllä mainittuja talon sääntöjä.",
+          "**[Fifty – Mölkkypelillä](https://haraltti.github.io/molkkygame/fi/)** voit harjoitella puhelimella, ja joka päivä on uusi päivän pulma. Voit myös [pelata sitä selaimessa](https://haraltti.github.io/molkkygame/play/fi/)."
+        ]
+      }
     ]
   }
 }

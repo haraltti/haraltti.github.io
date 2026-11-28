@@ -164,3 +164,10 @@ li { margin-bottom: 6px; }
   .site-header .lang, .skip, .badges { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* Rules page: the starting formation of the pins */
+.doc ol { padding-left: 1.3em; }
+.formation { margin: 16px 0; }
+.formation svg { display: block; width: 100%; max-width: 300px; height: auto; }
+.formation circle { fill: var(--soft); stroke: var(--primary); stroke-width: 3; }
+.formation text { fill: var(--ink); font: 700 20px Barlow, sans-serif; text-anchor: middle; }

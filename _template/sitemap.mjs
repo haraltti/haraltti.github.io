@@ -19,6 +19,8 @@ for (const slug of fs.readdirSync(path.join(root, '_apps'))) {
   for (const code of app.languages) {
     const base = code === app.defaultLanguage ? `${SITE}/${slug}/` : `${SITE}/${slug}/${code}/`;
     for (const p of PAGES) urls.push(base + p);
+    // The optional rules page, where the app has one
+    if (fs.existsSync(path.join(root, base.slice(SITE.length + 1), 'rules', 'index.html'))) urls.push(base + 'rules/');
   }
 }
 

@@ -196,7 +196,8 @@
           "Si tiras un solo bolo, anotas el número que trae. Si tiras dos o más, anotas la cantidad de bolos caídos.",
           "Con exactamente 50 puntos ganas. Si te pasas de 50, tu puntaje regresa a 25.",
           "Tres fallos seguidos terminan el juego. Un tiro con puntos reinicia la cuenta.",
-          "Los bolos caídos se levantan donde quedaron, así que cada tiro cambia el campo."
+          "Los bolos caídos se levantan donde quedaron, así que cada tiro cambia el campo.",
+          "Consulta también las [reglas completas del Mölkky](https://haraltti.github.io/molkky/es-MX/rules/)."
         ]
       },
       {

@@ -16,7 +16,8 @@
     "getItOn": "Disponible en",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle, el oso, lanza el palo desde abajo"
+    "mascotAlt": "Nalle, el oso, lanza el palo desde abajo",
+    "navRules": "Reglas"
   },
   "home": {
     "title": "Fifty – Mölkky marcador",
@@ -187,7 +188,8 @@
           "Si derribas un solo bolo, anotas el número que trae. Si derribas dos o más, anotas la cantidad de bolos caídos.",
           "Gana quien llegue primero a exactamente 50 puntos. Si te pasas de 50, tu puntaje regresa a 25.",
           "Tres fallos seguidos y quedas fuera del juego. Un tiro que suma puntos reinicia la cuenta.",
-          "Un bolo cuenta como caído solo si queda completamente acostado en el suelo. Los bolos caídos se vuelven a parar donde cayeron."
+          "Un bolo cuenta como caído solo si queda completamente acostado en el suelo. Los bolos caídos se vuelven a parar donde cayeron.",
+          "Las reglas completas, con la formación inicial y las variantes comunes, están en la página [Reglas del Mölkky](page:rules)."
         ]
       },
       {
@@ -251,6 +253,97 @@
     "contactTitle": "Contacto",
     "contactText": [
       "Preguntas, reportes de errores y comentarios: {email}. Respondemos lo antes posible."
+    ]
+  },
+  "rules": {
+    "title": "Reglas del Mölkky – cómo colocar los bolos, puntos y cómo ganar",
+    "description": "Las reglas del Mölkky en breve: cómo colocar los 12 bolos, cómo lanzar, cómo se cuentan los puntos, por qué hacen falta exactamente 50, la regla de los tres fallos y variantes comunes.",
+    "heading": "Reglas del Mölkky",
+    "intro": [
+      "El Mölkky es un juego de lanzamiento finlandés para dos o más jugadores o equipos. Se lanza un palo de madera contra doce bolos numerados, y gana quien primero sume exactamente 50 puntos. Las reglas se aprenden en un momento, y niños y abuelos pueden jugar juntos.",
+      "Aquí tienes las reglas en breve, como se juegan en las competencias, y después algunas variantes comunes y unos consejos."
+    ],
+    "sections": [
+      {
+        "h": "Qué necesitas",
+        "ul": [
+          "12 bolos de madera numerados del 1 al 12.",
+          "Un palo para lanzar, llamado mölkky.",
+          "Un terreno al aire libre más o menos plano: pasto, grava, arena o incluso nieve.",
+          "Algo para marcar la línea de lanzamiento, como una cuerda o un palo en el suelo."
+        ]
+      },
+      {
+        "h": "Cómo colocar los bolos",
+        "p": [
+          "Coloca los bolos de pie en un grupo apretado, tocándose entre sí, en el orden que se ve abajo. Los bolos 1 y 2 van en la fila de adelante, la más cercana a los jugadores. Marca la línea de lanzamiento a 3–4 metros de los bolos."
+        ],
+        "formation": "Formación inicial vista desde la línea de lanzamiento: adelante 1 y 2, luego 3, 10 y 4, luego 5, 11, 12 y 6, y atrás 7, 9 y 8."
+      },
+      {
+        "h": "Cómo lanzar",
+        "ul": [
+          "Decidan el orden de juego, por ejemplo por sorteo. Los jugadores o equipos lanzan por turnos, un lanzamiento por turno.",
+          "El palo se lanza por debajo, desde detrás de la línea de lanzamiento. Los pies no deben pasar la línea.",
+          "El primer lanzamiento suele dispersar el grupo, y después los bolos se quedan donde caen, así que el campo cambia con cada lanzamiento.",
+          "En equipos, los integrantes lanzan por turnos y el equipo comparte un solo puntaje."
+        ]
+      },
+      {
+        "h": "Los puntos",
+        "ul": [
+          "**Cae un solo bolo:** sumas el número del bolo. Si solo tiras el bolo 9, sumas 9 puntos.",
+          "**Caen dos o más bolos:** sumas la cantidad de bolos que cayeron. Si tiras los bolos 3, 7 y 12, sumas 3 puntos.",
+          "Un bolo cuenta como caído solo si queda completamente en el suelo. Un bolo apoyado en otro bolo o en el palo no cuenta.",
+          "Después de cada lanzamiento, los bolos caídos se vuelven a parar exactamente donde quedaron."
+        ]
+      },
+      {
+        "h": "Para ganar: exactamente 50",
+        "ul": [
+          "Gana el primer jugador o equipo que llegue a exactamente 50 puntos.",
+          "Si te pasas de 50, tu puntaje baja a 25 y el juego sigue.",
+          "Por eso el final es la parte difícil: con 41 puntos necesitas exactamente 9, así que apuntas solo al bolo 9, o a nueve bolos a la vez."
+        ]
+      },
+      {
+        "h": "Fallos y faltas",
+        "ul": [
+          "Un lanzamiento que no tira ningún bolo es un fallo y vale 0 puntos.",
+          "Con tres fallos seguidos quedas eliminado. Cualquier lanzamiento que sume puntos reinicia la cuenta.",
+          "Pisar o pasar la línea de lanzamiento es falta: el lanzamiento vale 0 puntos y cuenta como fallo.",
+          "Cuando solo queda un jugador o equipo en el juego, ese gana."
+        ]
+      },
+      {
+        "h": "Variantes comunes",
+        "p": [
+          "Muchos grupos ajustan las reglas a los jugadores. Pónganse de acuerdo antes de empezar:"
+        ],
+        "ul": [
+          "Una meta más baja, por ejemplo 30 puntos, para un juego rápido o para niños pequeños.",
+          "Pasarse de la meta baja el puntaje a 0, o a otro número distinto de 25.",
+          "Tres fallos seguidos bajan el puntaje a 0 en lugar de eliminar al jugador.",
+          "Sin límite de fallos, para que nadie quede fuera antes de tiempo.",
+          "Una distancia de lanzamiento más corta para los niños."
+        ]
+      },
+      {
+        "h": "Consejos",
+        "ul": [
+          "Al principio, cuando los bolos están juntos, tirar varios a la vez es una forma fácil de sumar puntos.",
+          "Al final, cuenta lo que necesitas antes de lanzar. A veces es mejor sumar unos puntos seguros que intentar llegar a 50 y pasarte.",
+          "Mira también el puntaje de los demás: un lanzamiento que dispersa los bolos que ellos necesitan puede valer más que tus propios puntos.",
+          "Un lanzamiento suave que rueda hasta el bolo es más fácil de controlar que uno fuerte."
+        ]
+      },
+      {
+        "h": "Lleva los puntos y practica",
+        "p": [
+          "**[Fifty – Mölkky marcador](page:home)** lleva los puntos en el jardín: toca los bolos caídos y la app suma los puntos, te baja a 25, cuenta los fallos y dice a quién le toca. También admite las variantes de arriba.",
+          "**[Fifty – Mölkky juego](https://haraltti.github.io/molkkygame/es-MX/)** te deja practicar en el teléfono, con un nuevo reto cada día. También puedes [jugarlo en el navegador](https://haraltti.github.io/molkkygame/play/es-MX/)."
+        ]
+      }
     ]
   }
 }

@@ -196,7 +196,8 @@
           "Si vous faites tomber une seule quille, vous marquez son numéro. Si vous en faites tomber deux ou plus, vous marquez le nombre de quilles tombées.",
           "50 points pile, et vous gagnez. Si vous dépassez 50, votre score retombe à 25.",
           "Trois lancers ratés de suite mettent fin à la partie. Un lancer qui marque remet le compteur à zéro.",
-          "Les quilles tombées sont relevées là où elles ont glissé : chaque lancer change donc le terrain."
+          "Les quilles tombées sont relevées là où elles ont glissé : chaque lancer change donc le terrain.",
+          "Voir aussi les [règles complètes du Mölkky](https://haraltti.github.io/molkky/fr/rules/)."
         ]
       },
       {
