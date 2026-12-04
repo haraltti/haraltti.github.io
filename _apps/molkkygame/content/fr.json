@@ -49,6 +49,10 @@
         "text": "Jouez la partie complète de 1 à 4 joueurs sur un même téléphone. Les quilles restent là où le lanceur précédent les a fait tomber, et trois lancers ratés de suite éliminent le joueur."
       },
       {
+        "title": "Défie un ami",
+        "text": "Envoie un résultat d’entraînement à un ami. Le lien ouvre la même disposition, et à la fin vous voyez qui a atteint 50 pile en moins de lancers."
+      },
+      {
         "title": "Série et partage",
         "text": "Gardez votre série de jours réussis et partagez votre résultat sous forme de court texte."
       },
@@ -221,6 +225,13 @@
         "a": [
           "Oui. Choisissez **Partie complète** et le nombre de joueurs (1 à 4), saisissez les noms et faites tourner le téléphone. Les joueurs lancent à tour de rôle sur les mêmes quilles, et à chaque changement de tour l’écran indique qui doit lancer.",
           "50 pile gagne, et trois lancers ratés de suite éliminent le joueur. Si tous les autres sont éliminés, le dernier en jeu gagne."
+        ]
+      },
+      {
+        "q": "Comment défier un ami ?",
+        "a": [
+          "Termine une partie d’**Entraînement** et appuie sur **Défier un ami** dans l’écran de résultat. Ton ami reçoit un lien qui ouvre exactement la même disposition dans le navigateur, sans rien installer.",
+          "Ton ami voit combien de lancers il t’a fallu, et les résultats sont comparés à la fin. Il peut te renvoyer son résultat avec le même bouton."
         ]
       },
       {

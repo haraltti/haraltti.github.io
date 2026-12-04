@@ -49,6 +49,10 @@
         "text": "Pelaa koko peliä 1–4 pelaajan kesken samalla puhelimella. Keilat jäävät siihen, mihin edellinen heittäjä ne kaatoi, ja kolme ohiheittoa peräkkäin pudottaa pelistä."
       },
       {
+        "title": "Haasta kaveri",
+        "text": "Lähetä harjoituksen tulos kaverille. Linkki avaa saman asetelman, ja lopussa näet, kumpi pääsi tasan 50:een vähemmillä heitoilla."
+      },
+      {
         "title": "Putki ja jakaminen",
         "text": "Pidä yllä ratkaistujen päivien putkea ja jaa tuloksesi lyhyenä tekstinä."
       },
@@ -221,6 +225,13 @@
         "a": [
           "Kyllä. Valitse **Koko peli** ja pelaajien määrä (1–4), kirjoita nimet ja anna puhelimen kiertää. Pelaajat heittävät vuorotellen samoihin keiloihin, ja vuoron vaihtuessa ruutu kertoo, kenen heitto on.",
           "Tasan 50 voittaa, ja kolme ohiheittoa peräkkäin pudottaa pelistä. Jos kaikki muut putoavat, viimeinen jäljellä oleva voittaa."
+        ]
+      },
+      {
+        "q": "Miten haastan kaverin?",
+        "a": [
+          "Pelaa **Harjoitus** loppuun ja paina tulosruudussa **Haasta kaveri**. Kaverisi saa linkin, joka avaa täsmälleen saman asetelman selaimessa, eikä hänen tarvitse asentaa mitään.",
+          "Kaverisi näkee, montako heittoa sinulta kului, ja pelin lopussa tulokset verrataan. Hän voi lähettää oman tuloksensa takaisin samalla napilla."
         ]
       },
       {

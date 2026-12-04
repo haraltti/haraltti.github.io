@@ -49,6 +49,10 @@
         "text": "Play the full game with 1–4 players on one phone. The pins stay where the last thrower knocked them, and three misses in a row put you out."
       },
       {
+        "title": "Challenge a friend",
+        "text": "Send a practice result to a friend. The link opens the same layout, and at the end you see who reached exactly 50 in fewer throws."
+      },
+      {
         "title": "Streak and sharing",
         "text": "Keep your streak of solved days going and share your result as a short text."
       },
@@ -221,6 +225,13 @@
         "a": [
           "Yes. Choose **Full game** and the number of players (1–4), type the names and pass the phone around. Players take turns throwing at the same pins, and when the turn changes the screen shows whose throw it is.",
           "Exactly 50 wins, and three misses in a row put a player out. If everyone else drops out, the last player left wins."
+        ]
+      },
+      {
+        "q": "How do I challenge a friend?",
+        "a": [
+          "Finish a **Practice** game and press **Challenge a friend** on the result screen. Your friend gets a link that opens exactly the same layout in the browser, with nothing to install.",
+          "Your friend sees how many throws you needed, and the results are compared at the end. They can send their own result back with the same button."
         ]
       },
       {

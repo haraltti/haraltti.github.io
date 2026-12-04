@@ -49,6 +49,10 @@
         "text": "Juega el juego completo entre 1 y 4 jugadores en el mismo celular. Los bolos se quedan donde los tiró el jugador anterior, y tres fallos seguidos te dejan fuera."
       },
       {
+        "title": "Desafía a un amigo",
+        "text": "Envía un resultado de práctica a un amigo. El enlace abre la misma formación, y al final ven quién llegó a 50 exactos con menos tiros."
+      },
+      {
         "title": "Racha y compartir",
         "text": "Mantén tu racha de días resueltos y comparte tu resultado como un texto corto."
       },
@@ -221,6 +225,13 @@
         "a": [
           "Sí. Elige **Juego completo** y el número de jugadores (1 a 4), escribe los nombres y pasen el celular. Los jugadores tiran por turnos a los mismos bolos, y cuando cambia el turno la pantalla muestra a quién le toca.",
           "50 exactos ganan, y tres fallos seguidos dejan fuera al jugador. Si todos los demás quedan fuera, gana el último que queda."
+        ]
+      },
+      {
+        "q": "¿Cómo desafío a un amigo?",
+        "a": [
+          "Termina una **Práctica** y toca **Enviar desafío** en la pantalla de resultado. Tu amigo recibe un enlace que abre exactamente la misma formación en el navegador, sin instalar nada.",
+          "Tu amigo ve cuántos tiros necesitaste, y al final se comparan los resultados. Puede mandarte su resultado de vuelta con el mismo botón."
         ]
       },
       {
