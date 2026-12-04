@@ -26,7 +26,7 @@
     "tagline": "Land on exactly 50.",
     "intro": [
       "Fifty is a throwing game with the rules of Mölkky. Drag, aim and release: the stick slides into the pins, or flies over the front ones with a lob. One pin scores its number, several score their count, and going over 50 drops you back to 25.",
-      "Every day brings one new puzzle, the same for every player: reach exactly 50 in as few throws as you can. Then practise as much as you like, or play a full game from the starting formation.",
+      "Every day brings one new puzzle, the same for every player: reach exactly 50 in as few throws as you can. Then practise as much as you like, or play a full game from the starting formation, alone or with 2–4 players on one phone.",
       "**[Play the daily puzzle in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)**, no installation needed."
     ],
     "storesNote": "Free on the App Store and Google Play.",
@@ -43,6 +43,10 @@
       {
         "title": "Real Mölkky scoring",
         "text": "Exactly 50 wins, over 50 drops to 25, and three misses in a row end the game. Fallen pins are stood up where they slid to."
+      },
+      {
+        "title": "Play with friends",
+        "text": "Play the full game with 1–4 players on one phone. The pins stay where the last thrower knocked them, and three misses in a row put you out."
       },
       {
         "title": "Streak and sharing",
@@ -210,6 +214,13 @@
         "q": "What is the goal shown in the puzzle?",
         "a": [
           "It is a number of throws that solves the puzzle, found by the app. It is something to aim for, not a limit: a good throw can beat it."
+        ]
+      },
+      {
+        "q": "Can I play with friends?",
+        "a": [
+          "Yes. Choose **Full game** and the number of players (1–4), type the names and pass the phone around. Players take turns throwing at the same pins, and when the turn changes the screen shows whose throw it is.",
+          "Exactly 50 wins, and three misses in a row put a player out. If everyone else drops out, the last player left wins."
         ]
       },
       {

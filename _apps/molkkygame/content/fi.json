@@ -26,7 +26,7 @@
     "tagline": "Osu tasan viiteenkymmeneen.",
     "intro": [
       "Fifty Mölkkypeli on heittopeli mölkyn säännöillä. Vedä, tähtää ja päästä irti: kapula liukuu keiloihin tai lentää kaariheitolla etummaisten yli. Yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän, ja yli 50 pudottaa takaisin 25:een.",
-      "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: pääse tasan 50 pisteeseen mahdollisimman harvalla heitolla. Sen jälkeen voit harjoitella niin paljon kuin haluat tai pelata koko pelin aloitusasetelmasta.",
+      "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: pääse tasan 50 pisteeseen mahdollisimman harvalla heitolla. Sen jälkeen voit harjoitella niin paljon kuin haluat tai pelata koko pelin aloitusasetelmasta, yksin tai 2–4 pelaajan kesken samalla puhelimella.",
       "**[Pelaa päivän pulmaa selaimessa](https://haraltti.github.io/molkkygame/play/fi/)**, ilman asennusta."
     ],
     "storesNote": "Ilmainen App Storessa ja Google Playssä.",
@@ -43,6 +43,10 @@
       {
         "title": "Oikean mölkyn pisteet",
         "text": "Tasan 50 voittaa, yli 50 pudottaa 25:een ja kolme ohiheittoa peräkkäin päättää pelin. Kaatuneet keilat nousevat pystyyn siihen, mihin ne liukuivat."
+      },
+      {
+        "title": "Kavereiden kanssa",
+        "text": "Pelaa koko peliä 1–4 pelaajan kesken samalla puhelimella. Keilat jäävät siihen, mihin edellinen heittäjä ne kaatoi, ja kolme ohiheittoa peräkkäin pudottaa pelistä."
       },
       {
         "title": "Putki ja jakaminen",
@@ -210,6 +214,13 @@
         "q": "Mikä pulmassa näkyvä tavoite on?",
         "a": [
           "Se on apin löytämä heittomäärä, jolla pulman voi ratkaista. Se on tavoite eikä raja: hyvällä heitolla sen voi alittaa."
+        ]
+      },
+      {
+        "q": "Voiko peliä pelata kaverin kanssa?",
+        "a": [
+          "Kyllä. Valitse **Koko peli** ja pelaajien määrä (1–4), kirjoita nimet ja anna puhelimen kiertää. Pelaajat heittävät vuorotellen samoihin keiloihin, ja vuoron vaihtuessa ruutu kertoo, kenen heitto on.",
+          "Tasan 50 voittaa, ja kolme ohiheittoa peräkkäin pudottaa pelistä. Jos kaikki muut putoavat, viimeinen jäljellä oleva voittaa."
         ]
       },
       {

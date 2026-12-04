@@ -26,7 +26,7 @@
     "tagline": "Arrivez à 50 pile.",
     "intro": [
       "Fifty est un jeu de lancer aux règles du mölkky. Tirez, visez et relâchez : le mölkky glisse vers les quilles, ou passe au-dessus des premières avec un lob. Une quille rapporte son numéro, plusieurs rapportent leur nombre, et dépasser 50 vous ramène à 25.",
-      "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : atteindre exactement 50 en aussi peu de lancers que possible. Ensuite, entraînez-vous autant que vous voulez, ou jouez une partie complète depuis la disposition de départ.",
+      "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : atteindre exactement 50 en aussi peu de lancers que possible. Ensuite, entraînez-vous autant que vous voulez, ou jouez une partie complète depuis la disposition de départ, seul ou à 2 à 4 joueurs sur un même téléphone.",
       "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/molkkygame/play/fr/)**, sans installation."
     ],
     "storesNote": "Gratuite sur l’App Store et Google Play.",
@@ -43,6 +43,10 @@
       {
         "title": "Les points du vrai mölkky",
         "text": "50 pile gagne, plus de 50 ramène à 25, et trois lancers ratés de suite mettent fin à la partie. Les quilles tombées sont relevées là où elles ont glissé."
+      },
+      {
+        "title": "Entre amis",
+        "text": "Jouez la partie complète de 1 à 4 joueurs sur un même téléphone. Les quilles restent là où le lanceur précédent les a fait tomber, et trois lancers ratés de suite éliminent le joueur."
       },
       {
         "title": "Série et partage",
@@ -210,6 +214,13 @@
         "q": "Que signifie l’objectif affiché ?",
         "a": [
           "C’est un nombre de lancers qui résout le défi, trouvé par l’application. C’est un but à viser, pas une limite : un bon lancer peut faire mieux."
+        ]
+      },
+      {
+        "q": "Peut-on jouer à plusieurs ?",
+        "a": [
+          "Oui. Choisissez **Partie complète** et le nombre de joueurs (1 à 4), saisissez les noms et faites tourner le téléphone. Les joueurs lancent à tour de rôle sur les mêmes quilles, et à chaque changement de tour l’écran indique qui doit lancer.",
+          "50 pile gagne, et trois lancers ratés de suite éliminent le joueur. Si tous les autres sont éliminés, le dernier en jeu gagne."
         ]
       },
       {

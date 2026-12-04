@@ -26,7 +26,7 @@
     "tagline": "Llega a 50 exactos.",
     "intro": [
       "Fifty es un juego de tiro con las reglas del mölkky. Arrastra, apunta y suelta: el palo se desliza hacia los bolos, o pasa por encima de los de adelante con un globo. Un bolo vale su número, varios valen su cantidad, y pasarte de 50 te regresa a 25.",
-      "Cada día hay un reto nuevo, el mismo para todos: llega a exactamente 50 en la menor cantidad de tiros. Después practica todo lo que quieras, o juega un juego completo desde la formación de salida.",
+      "Cada día hay un reto nuevo, el mismo para todos: llega a exactamente 50 en la menor cantidad de tiros. Después practica todo lo que quieras, o juega un juego completo desde la formación de salida, solo o entre 2 y 4 jugadores en el mismo celular.",
       "**[Juega el reto del día en tu navegador](https://haraltti.github.io/molkkygame/play/es-MX/)**, sin instalar nada."
     ],
     "storesNote": "Gratis en la App Store y Google Play.",
@@ -43,6 +43,10 @@
       {
         "title": "Puntaje del mölkky real",
         "text": "50 exactos ganan, más de 50 te regresa a 25 y tres fallos seguidos terminan el juego. Los bolos caídos se levantan donde quedaron."
+      },
+      {
+        "title": "Con amigos",
+        "text": "Juega el juego completo entre 1 y 4 jugadores en el mismo celular. Los bolos se quedan donde los tiró el jugador anterior, y tres fallos seguidos te dejan fuera."
       },
       {
         "title": "Racha y compartir",
@@ -210,6 +214,13 @@
         "q": "¿Qué es la meta que aparece en el reto?",
         "a": [
           "Es una cantidad de tiros que resuelve el reto, encontrada por la app. Es algo a lo que apuntar, no un límite: un buen tiro puede superarla."
+        ]
+      },
+      {
+        "q": "¿Puedo jugar con amigos?",
+        "a": [
+          "Sí. Elige **Juego completo** y el número de jugadores (1 a 4), escribe los nombres y pasen el celular. Los jugadores tiran por turnos a los mismos bolos, y cuando cambia el turno la pantalla muestra a quién le toca.",
+          "50 exactos ganan, y tres fallos seguidos dejan fuera al jugador. Si todos los demás quedan fuera, gana el último que queda."
         ]
       },
       {
