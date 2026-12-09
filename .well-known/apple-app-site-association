@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7X755ZD6J7.com.haraltti.molkkygame"],
+        "components": [
+          { "/": "/molkkygame/play", "comment": "Mölkky game in the browser" },
+          { "/": "/molkkygame/play/*", "comment": "its pages and shared challenges" }
+        ]
+      }
+    ]
+  }
+}

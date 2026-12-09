@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.haraltti.molkkygame",
+      "sha256_cert_fingerprints": [
+        "6F:54:0C:88:4B:DE:77:59:38:AE:69:A2:05:B9:1E:88:AB:B5:0F:FC:9C:AC:16:EC:CF:1C:69:6B:B4:1B:BF:8A"
+      ]
+    }
+  }
+]
