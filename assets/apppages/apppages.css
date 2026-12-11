@@ -57,6 +57,13 @@ body {
   flex-direction: column;
 }
 
+/* Japanese: Barlow has no Japanese glyphs, so the system's Japanese fonts take over for them */
+html:lang(ja) body {
+  font-family: 'Barlow', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', YuGothic, Meiryo, 'Noto Sans JP', system-ui, sans-serif;
+  line-height: 1.75;
+  line-break: strict;
+}
+
 a { color: var(--link); text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
