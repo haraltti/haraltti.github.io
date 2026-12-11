@@ -170,6 +170,11 @@
       font-weight: 500;
     }
 
+    /* Link to the Haraltti Apps front page, top left */
+    .hub-top { position: relative; z-index: 2; padding: 16px 20px 0; }
+    .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+    .hub-link:hover { color: var(--text); border-color: var(--border); }
+
     footer {
       position: relative;
       z-index: 1;
@@ -228,6 +233,8 @@
     <span style="top: 62%; left: 75%; font-size: 9px; animation-delay: 0.3s;">★</span>
   </div>
 
+  <nav class="hub-top" aria-label="Haraltti Apps"><a class="hub-link" href="https://haraltti.github.io/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a></nav>
+
   <main>
     <img class="icon" src="icon.png" alt="PumpSniper icon">
     <h1 class="wordmark">PumpSniper</h1>
@@ -247,7 +254,7 @@
 
   <footer>
     <div>
-      <span class="current" aria-current="page">PumpSniper</span><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-support/">Support</a><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-privacy/">Privacy</a><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a><span class="sep">·</span><a href="/">More apps</a>
+      <span class="current" aria-current="page">PumpSniper</span><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-support/">Support</a><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-privacy/">Privacy</a><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a><span class="sep">·</span><a href="/">Haraltti Apps</a>
     </div>
     <div>© 2026 PumpSniper · Made with 💚 in Finland</div>
   </footer>
