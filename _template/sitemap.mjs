@@ -12,7 +12,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://haraltti.github.io';
 const PAGES = ['', 'privacy/', 'support/'];
 
-const urls = [`${SITE}/`, `${SITE}/fi/`, `${SITE}/fr/`, `${SITE}/es-MX/`, `${SITE}/ja/`, `${SITE}/pumpsniper/`, `${SITE}/pumpsniper/fi/`, `${SITE}/pumpsniper-privacy/`, `${SITE}/pumpsniper-support/`, `${SITE}/pumpsniper-privacy/fi/`, `${SITE}/pumpsniper-support/fi/`, `${SITE}/pumpsniper/ja/`, `${SITE}/pumpsniper-privacy/ja/`, `${SITE}/pumpsniper-support/ja/`];
+const urls = [`${SITE}/`, `${SITE}/fi/`, `${SITE}/fr/`, `${SITE}/es-MX/`, `${SITE}/ja/`, `${SITE}/pumpsniper/`, `${SITE}/pumpsniper/fi/`, `${SITE}/pumpsniper-privacy/`, `${SITE}/pumpsniper-support/`, `${SITE}/pumpsniper-privacy/fi/`, `${SITE}/pumpsniper-support/fi/`, `${SITE}/pumpsniper/ja/`, `${SITE}/pumpsniper-privacy/ja/`, `${SITE}/pumpsniper-support/ja/`, `${SITE}/pumpsniper/fr/`, `${SITE}/pumpsniper-privacy/fr/`, `${SITE}/pumpsniper-support/fr/`];
 
 for (const slug of fs.readdirSync(path.join(root, '_apps'))) {
   const app = JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'app.json'), 'utf8'));
