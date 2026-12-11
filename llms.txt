@@ -8,14 +8,14 @@
 - [Play Fifty – Mölkky Game in the browser](https://haraltti.github.io/molkkygame/play/): the same game on the web, free, no download.
 - [How to play Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/rules/): controls, low throw and lob, scoring, misses, game modes and challenges.
 - [Tips for the daily puzzle](https://haraltti.github.io/molkkygame/tips/): how to plan the throws and land on exactly 50 (also in Finnish, French, Spanish and Japanese under /molkkygame/fi/, /fr/, /es-MX/, /ja/).
-- [Fifty – Mölkky Score Keeper](https://haraltti.github.io/molkky/): a score keeper for real Mölkky games in the garden. Tap the pins that fell and it counts the points, drops a player who goes over 50 back to 25, tracks three misses in a row and shows whose turn it is. Supports house rules and teams. Works offline. English, Finnish, French and Spanish.
+- [Fifty – Mölkky Score Keeper](https://haraltti.github.io/molkky/): a score keeper for real Mölkky games in the garden. Tap the pins that fell and it counts the points, drops a player who goes over 50 back to 25, tracks three misses in a row and shows whose turn it is. Supports house rules and teams. Works offline. The app is in English, Finnish, French and Spanish; its pages are also in Japanese (/molkky/ja/).
 
 ## Mölkky rules
 
 - [Mölkky rules](https://haraltti.github.io/molkky/rules/): equipment, the starting formation of the 12 pins, throwing, scoring, exactly 50, misses, fouls, common house rules and tips.
 - [Mölkky scoring with examples](https://haraltti.github.io/molkky/scoring/): one pin scores its number, two or more pins score the number of pins, exactly 50 wins, over 50 drops to 25, with worked examples.
 - [Mölkky questions and answers](https://haraltti.github.io/molkky/faq/): going over 50, leaning pins, throwing distance, number of players, game length, playing with children.
-- The same guides in Finnish, French and Spanish: [/molkky/fi/rules/](https://haraltti.github.io/molkky/fi/rules/), [/molkky/fr/rules/](https://haraltti.github.io/molkky/fr/rules/), [/molkky/es-MX/rules/](https://haraltti.github.io/molkky/es-MX/rules/) (and scoring/, faq/ in each).
+- The same guides in Finnish, French, Spanish and Japanese: [/molkky/fi/rules/](https://haraltti.github.io/molkky/fi/rules/), [/molkky/fr/rules/](https://haraltti.github.io/molkky/fr/rules/), [/molkky/es-MX/rules/](https://haraltti.github.io/molkky/es-MX/rules/), [/molkky/ja/rules/](https://haraltti.github.io/molkky/ja/rules/) (and scoring/, faq/ in each).
 
 ## PumpSniper
 

@@ -160,7 +160,7 @@ const T = {
     counter: {
       name: 'Fifty – Mölkky Score Keeper',
       text: '庭や公園で本物のモルックをするなら。倒れたスキットルをタップするだけで、得点を数えてルールどおりに進めてくれます（アプリは日本語未対応）。',
-      about: 'スコアアプリについて（英語）',
+      about: 'スコアアプリについて',
       icon: 'Fifty – Mölkky Score Keeperのアイコン',
     },
     soonBoth: 'App StoreとGoogle Playで近日公開。',

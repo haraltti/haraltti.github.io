@@ -9,7 +9,7 @@
   "appleIcon": "apple-touch-icon.png",
   "mascot": "mascot.svg",
   "defaultLanguage": "en",
-  "languages": ["en", "fi", "fr", "es-MX"],
+  "languages": ["en", "fi", "fr", "es-MX", "ja"],
   "stores": { "ios": "https://apps.apple.com/app/id6818517936", "android": "https://play.google.com/store/apps/details?id=com.haraltti.fifty" },
   "trademarkNote": "Mölkky is a trademark of Tactic Games. This app is not affiliated with Tactic Games.",
   "theme": {
