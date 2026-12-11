@@ -211,6 +211,8 @@ const appLanguages = (slug) => JSON.parse(fs.readFileSync(path.join(root, '_apps
 function page(lang) {
   const t = T[lang.code];
   // The app pages use the same language folders, where the app has that language
+  // PumpSniper's page is written by hand, in English and Finnish
+  const pumpsniperPage = lang.code === 'fi' ? '/pumpsniper/fi/' : '/pumpsniper/';
   const appDir = (slug) => (appLanguages(slug).includes(lang.code) ? lang.dir : '');
   const playLink = lang.code === 'en' ? '/molkkygame/play/?lang=en' : `/molkkygame/play/${lang.code}/`;
   const url = `${SITE}/${lang.dir}`;
@@ -227,9 +229,9 @@ function page(lang) {
       slug: 'pumpsniper',
       icon: t.pumpsniper.icon,
       name: 'PumpSniper',
-      href: '/pumpsniper/',
+      href: pumpsniperPage,
       text: t.pumpsniper.text,
-      actions: [...storeButtons(STORES.pumpsniper), `<a class="btn" href="/pumpsniper/">${esc(t.pumpsniper.about)}</a>`],
+      actions: [...storeButtons(STORES.pumpsniper), `<a class="btn" href="${pumpsniperPage}">${esc(t.pumpsniper.about)}</a>`],
       soon: soonLine(t, STORES.pumpsniper),
     }),
     card({
@@ -277,7 +279,7 @@ function page(lang) {
         '@type': 'ItemList',
         name: 'Haraltti Apps',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'PumpSniper', url: `${SITE}/pumpsniper/` },
+          { '@type': 'ListItem', position: 1, name: 'PumpSniper', url: `${SITE}${pumpsniperPage}` },
           { '@type': 'ListItem', position: 2, name: t.game.name, url: `${SITE}/molkkygame/${appDir('molkkygame')}` },
           { '@type': 'ListItem', position: 3, name: t.counter.name, url: `${SITE}/molkky/${appDir('molkky')}` },
         ],
