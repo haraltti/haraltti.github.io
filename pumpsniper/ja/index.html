@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja" data-default="false" data-alt='{"en":"/pumpsniper/","fi":"/pumpsniper/fi/","ja":"/pumpsniper/ja/"}'>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PumpSniper｜Solanaの新しいトークンをリアルタイムで追跡</title>
+  <meta name="description" content="PumpSniperは、Solanaの新しいpump.funトークンをリアルタイムでスキャンする無料アプリです。星の評価、よくある危険サインのリスク警告、プッシュ通知、時価総額のチャート。ウォレット接続なし、取引機能なし。">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PumpSniper">
+  <meta property="og:description" content="Solanaの新しいトークンをリアルタイムで追跡。">
+  <meta property="og:image" content="https://haraltti.github.io/pumpsniper/icon.png">
+  <meta property="og:url" content="https://haraltti.github.io/pumpsniper/ja/">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="canonical" href="https://haraltti.github.io/pumpsniper/ja/">
+  <link rel="alternate" hreflang="en" href="https://haraltti.github.io/pumpsniper/">
+  <link rel="alternate" hreflang="fi" href="https://haraltti.github.io/pumpsniper/fi/">
+  <link rel="alternate" hreflang="ja" href="https://haraltti.github.io/pumpsniper/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/pumpsniper/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="PumpSniper">
+  <meta name="twitter:description" content="Solanaの新しいトークンをリアルタイムで追跡。">
+  <meta name="twitter:image" content="https://haraltti.github.io/pumpsniper/icon.png">
+
+  <link rel="icon" type="image/png" href="/pumpsniper/icon.png">
+  <link rel="apple-touch-icon" href="/pumpsniper/icon.png">
+  <script src="/assets/apppages/lang.js"></script>
+
+  <style>
+    @import url('/assets/pumpsniper/fonts.css');
+
+    :root {
+      --bg: #0a0a0a;
+      --card: #111111;
+      --border: #222222;
+      --text: #f0f0f0;
+      --sub: #888888;
+      --gold: #BA7517;
+      --gold-bright: #E3A93C;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Scattered background stars, same gold used for ratings in the app */
+    .stars {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stars span {
+      position: absolute;
+      color: var(--gold);
+      opacity: 0.35;
+      font-size: 12px;
+      animation: twinkle 4s ease-in-out infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.15; }
+      50% { opacity: 0.55; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stars span { animation: none; opacity: 0.3; }
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 48px 24px 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .icon {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      margin-bottom: 28px;
+      box-shadow: 0 0 0 1px var(--border), 0 20px 60px -20px rgba(186, 117, 23, 0.35);
+    }
+
+    .wordmark {
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 34px;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+    }
+
+    .wordmark .star {
+      color: var(--gold-bright);
+      margin: 0 2px;
+    }
+
+    .tagline {
+      font-size: 17px;
+      color: var(--sub);
+      font-weight: 300;
+      max-width: 380px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      margin-bottom: 56px;
+    }
+
+    .badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 22px;
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .badge:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .badge svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      color: var(--gold-bright);
+    }
+
+    .badge-text {
+      text-align: left;
+      line-height: 1.25;
+    }
+
+    .badge-text .small {
+      display: block;
+      font-size: 10px;
+      color: var(--sub);
+      font-family: 'Space Mono', monospace;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-text .big {
+      display: block;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    /* Link to the Haraltti Apps front page, top left */
+    .hub-top { position: relative; z-index: 2; padding: 16px 20px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .hub-top .lang { display: flex; gap: 6px; }
+    .hub-top .lang a { font-family: 'Space Mono', monospace; font-size: 12px; color: var(--sub); text-decoration: none; padding: 5px 10px; border: 1px solid var(--border); border-radius: 8px; }
+    .hub-top .lang a:hover { color: var(--text); }
+    .hub-top .lang a[aria-current] { color: var(--gold-bright); border-color: rgba(186, 117, 23, 0.6); }
+    .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+    .hub-link:hover { color: var(--text); border-color: var(--border); }
+
+    /* ---- content below the hero ---- */
+    .hero { display: flex; flex-direction: column; align-items: center; padding-top: 6vh; }
+    .section { width: 100%; max-width: 920px; margin: 0 auto 72px; text-align: left; }
+    .section h2 {
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -0.3px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    .section h2 .star { color: var(--gold-bright); }
+    .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .shots figure { margin: 0; }
+    .shots img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--border); }
+    .shots figcaption { font-size: 14px; color: var(--sub); line-height: 1.5; margin-top: 10px; text-align: center; }
+    .features { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .features li { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; }
+    .features h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .features p, .plain p, .faq p { font-size: 15px; color: #b5b5b5; line-height: 1.65; }
+    .plain { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px 26px; }
+    .plain ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .plain li {
+      font-family: 'Space Mono', monospace;
+      font-size: 13px;
+      color: var(--gold-bright);
+      border: 1px solid rgba(186, 117, 23, 0.45);
+      border-radius: 999px;
+      padding: 4px 12px;
+    }
+    .plain p + p { margin-top: 10px; }
+    .faq { border-top: 1px solid var(--border); }
+    .faq div { border-bottom: 1px solid var(--border); padding: 18px 4px; }
+    .faq h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .section a { color: var(--gold-bright); }
+    @media (max-width: 640px) {
+      .shots { grid-template-columns: 1fr; max-width: 300px; margin: 0 auto; }
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--sub);
+      font-family: 'Space Mono', monospace;
+      line-height: 2;
+    }
+
+    footer a {
+      color: var(--sub);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #4ade80;
+    }
+
+    footer .current { color: #444; }
+    footer .sep { margin: 0 10px; color: #555; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "PumpSniper",
+  "description": "Solana向けのリアルタイムpump.funスキャナー。新しいトークンをすべて星で評価し、よくある危険サインにリスク警告を表示。プッシュ通知と時価総額のライブチャート。無料、ウォレット接続なし、取引機能なし。",
+  "url": "https://haraltti.github.io/pumpsniper/ja/",
+  "image": "https://haraltti.github.io/pumpsniper/icon.png",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "iOS, Android",
+  "inLanguage": ["en", "fi"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Organization", "name": "Haraltti Apps", "url": "https://haraltti.github.io/" },
+  "publisher": { "@type": "Organization", "name": "Haraltti Apps", "url": "https://haraltti.github.io/" },
+  "sameAs": ["https://apps.apple.com/app/id6763744786", "https://play.google.com/store/apps/details?id=com.haraltti.pumpsniper"],
+  "installUrl": "https://apps.apple.com/app/id6763744786"
+}
+  </script>
+</head>
+<body>
+
+  <div class="stars" aria-hidden="true">
+    <span style="top: 12%; left: 8%; font-size: 10px; animation-delay: 0s;">★</span>
+    <span style="top: 22%; left: 88%; font-size: 14px; animation-delay: 0.6s;">★</span>
+    <span style="top: 68%; left: 6%; font-size: 16px; animation-delay: 1.2s;">★</span>
+    <span style="top: 78%; left: 92%; font-size: 11px; animation-delay: 1.8s;">★</span>
+    <span style="top: 8%; left: 45%; font-size: 9px; animation-delay: 2.2s;">★</span>
+    <span style="top: 90%; left: 40%; font-size: 12px; animation-delay: 0.9s;">★</span>
+    <span style="top: 38%; left: 4%; font-size: 10px; animation-delay: 1.5s;">★</span>
+    <span style="top: 50%; left: 94%; font-size: 13px; animation-delay: 2.6s;">★</span>
+    <span style="top: 30%; left: 20%; font-size: 8px; animation-delay: 3s;">★</span>
+    <span style="top: 62%; left: 75%; font-size: 9px; animation-delay: 0.3s;">★</span>
+  </div>
+
+  <div class="hub-top"><a class="hub-link" href="/ja/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a>
+    <nav class="lang" aria-label="言語"><a href="/pumpsniper/" hreflang="en" lang="en" data-set-lang="en">English</a><a href="/pumpsniper/fi/" hreflang="fi" lang="fi" data-set-lang="fi">Suomi</a><a href="/pumpsniper/ja/" hreflang="ja" lang="ja" data-set-lang="ja" aria-current="true">日本語</a></nav>
+  </div>
+
+  <main>
+    <div class="hero">
+    <img class="icon" src="/pumpsniper/icon.png" alt="PumpSniperのアイコン">
+    <h1 class="wordmark">PumpSniper</h1>
+    <p class="tagline">Solanaの新しいpump.funトークンをリアルタイムで追跡。新しいトークンはすべてリスクをチェックします。</p>
+
+    <div class="badges">
+      <a class="badge" href="https://apps.apple.com/app/id6763744786" aria-label="App Storeからダウンロード">
+        <svg viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 8 184.8 8 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 37.3 59 128.8 107.2 127.3 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-84 102.6-121.4-65.2-30.7-65.7-90-65.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        <span class="badge-text"><span class="small">ダウンロード</span><span class="big">App Store</span></span>
+      </a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.haraltti.pumpsniper" aria-label="Google Playで手に入れよう">
+        <svg viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3L104.6 13.6c-5-3.9-11.9-4.7-17.6-1.6-5.7 3.1-9 9.3-8.4 15.7v456.6c-.6 6.4 2.7 12.6 8.4 15.7 5.7 3.1 12.6 2.3 17.6-1.6l220.7-220.7c8.6-8.6 8.6-22.7 0-31.4zm42.7-14.9l-49.8-28.7-56.4 56.3 56.4 56.3 49.9-28.8c16-10.4 16-33.7-.1-55.1z"/></svg>
+        <span class="badge-text"><span class="small">今すぐ手に入れよう</span><span class="big">Google Play</span></span>
+      </a>
+    </div>
+    </div>
+
+    <section class="section" aria-labelledby="shots">
+      <h2 id="shots">アプリの画面</h2>
+      <div class="shots">
+        <figure>
+          <img src="/pumpsniper/shot-1.jpg" alt="星の評価とリスクバッジが表示されたPumpSniperのトークン一覧" width="540" height="1173" loading="lazy">
+          <figcaption>新しいトークンをひとつのリストにリアルタイムで表示。登場した瞬間に評価します。</figcaption>
+        </figure>
+        <figure>
+          <img src="/pumpsniper/shot-2.jpg" alt="リスク警告と時価総額チャートが表示されたトークンのページ" width="540" height="1173" loading="lazy">
+          <figcaption>トークンごとにリスク警告と時価総額のチャート。</figcaption>
+        </figure>
+        <figure>
+          <img src="/pumpsniper/shot-4.jpg" alt="PumpSniperの通知設定" width="540" height="1173" loading="lazy">
+          <figcaption>強いシグナルが出たらプッシュ通知。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features">
+      <h2 id="features">PumpSniperでできること</h2>
+      <ul class="features">
+        <li><h3>リスク警告</h3><p>よくある危険サインをトークン上に直接表示します。作成者が供給量の大部分を購入した、量産されたトークンシリーズ、上昇直後の急落、勢いの衰え、信頼できない価格データ。警告の付いたトークンはスイッチひとつで非表示にできます。</p></li>
+        <li><h3>リアルタイムのトークンフィード</h3><p>新しいpump.funトークンが登場した瞬間に表示されます。時価総額、ホルダー数、SNSリンク、作成者の情報をひとつのリストでリアルタイムに確認できます。</p></li>
+        <li><h3>星の評価</h3><p>初期の動きの強さに応じて、すべてのトークンに星1〜3つの評価が付きます。ご自身で調べるための出発点であり、購入をすすめるものではありません。</p></li>
+        <li><h3>プッシュ通知</h3><p>強いシグナルが出た瞬間に通知が届きます。受け取る通知、サウンド、トークンの経過時間は自分で選べます。</p></li>
+        <li><h3>時価総額のライブチャート</h3><p>時価総額をリアルタイムで追い、トークンの今の状況とピークの時期がわかります。</p></li>
+        <li><h3>作成者の履歴、お気に入り、メモ</h3><p>作成者がこれまでに発行したトークンの数と、そのうち卒業（ボンディングカーブを完了）した数がわかります。トークンを保存してメモを付け、リストから消えたあとも追跡できます。</p></li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="plain">
+      <h2 id="plain">データだけ</h2>
+      <div class="plain">
+        <ul>
+          <li>ウォレット接続なし</li>
+          <li>取引機能なし</li>
+          <li>アカウント不要</li>
+          <li>無料</li>
+        </ul>
+        <p>PumpSniperは新しいトークンの公開データを読み取って表示するだけです。ウォレットや秘密鍵を求めることはなく、売買も一切できません。</p>
+        <p>新しいトークンの多くはすぐに価値を失います。評価、バッジ、警告は公開されたブロックチェーンデータと過去の動きに基づくもので、アプリ内のどの情報も投資助言ではありません。必ずご自身で調べてください。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <h2 id="faq">よくある質問</h2>
+      <div class="faq">
+        <div><h3>PumpSniperは無料ですか？</h3><p>はい。アプリは無料で、広告が表示されます。</p></div>
+        <div><h3>ウォレットやアカウントは必要ですか？</h3><p>いいえ。登録は不要で、アプリがウォレットに接続することもありません。</p></div>
+        <div><h3>アプリで取引できますか？</h3><p>いいえ。PumpSniperはデータを表示するだけです。取引はご自身のウォレットや取引所で、自己責任で行ってください。</p></div>
+        <div><h3>対応言語と端末は？</h3><p>アプリの表示は英語とフィンランド語です（日本語には未対応）。iPhone、iPad、Androidで使えます。</p></div>
+        <div><h3>そのほかのご質問は？</h3><p><a href="https://haraltti.github.io/pumpsniper-support/ja/">サポート</a>と<a href="https://haraltti.github.io/pumpsniper-privacy/ja/">プライバシーポリシー</a>をご覧ください。</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <span class="current" aria-current="page">PumpSniper</span><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-support/ja/">サポート</a><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-privacy/ja/">プライバシー</a><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a><span class="sep">·</span><a href="/ja/">Haraltti Apps</a>
+    </div>
+    <div>© 2026 PumpSniper · Made with 💚 in Finland（フィンランド製）</div>
+  </footer>
+
+</body>
+</html>

@@ -212,7 +212,7 @@ function page(lang) {
   const t = T[lang.code];
   // The app pages use the same language folders, where the app has that language
   // PumpSniper's page is written by hand, in English and Finnish
-  const pumpsniperPage = lang.code === 'fi' ? '/pumpsniper/fi/' : '/pumpsniper/';
+  const pumpsniperPage = lang.code === 'fi' ? '/pumpsniper/fi/' : lang.code === 'ja' ? '/pumpsniper/ja/' : '/pumpsniper/';
   const appDir = (slug) => (appLanguages(slug).includes(lang.code) ? lang.dir : '');
   const playLink = lang.code === 'en' ? '/molkkygame/play/?lang=en' : `/molkkygame/play/${lang.code}/`;
   const url = `${SITE}/${lang.dir}`;
