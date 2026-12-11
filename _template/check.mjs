@@ -18,13 +18,13 @@ const apps = fs
   .map((e) => e.name);
 
 const PAGES = ['', 'privacy/', 'support/'];
-const OPTIONAL = ['rules', 'scoring', 'faq'];
+const OPTIONAL = ['rules', 'scoring', 'faq', 'tips'];
 // Words that must appear on every language's privacy page
 const PRIVACY_MUST = ['AdMob', 'UMP', 'policies.google.com/privacy', '13', 'expo.dev/privacy'];
 
 for (const slug of apps) {
   const app = JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'app.json'), 'utf8'));
-  // The guides (rules, scoring, FAQ) are optional: checked in every language when the app's content has them
+  // The guides (rules, scoring, FAQ, tips) are optional: checked in every language when the app's content has them
   const contents = app.languages.map((c) => JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'content', `${c}.json`), 'utf8')));
   const guides = OPTIONAL.filter((id) => contents.every((c) => c[id])).map((id) => `${id}/`);
   for (const code of app.languages) {

@@ -17,7 +17,9 @@
     "getItOn": "Disponible en",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle, el oso, lanza el palo desde abajo"
+    "mascotAlt": "Nalle, el oso, lanza el palo desde abajo",
+    "navRules": "Cómo jugar",
+    "navTips": "Consejos"
   },
   "home": {
     "title": "Fifty – Mölkky juego: un reto diario",
@@ -27,7 +29,8 @@
     "intro": [
       "Fifty es un juego de tiro con las reglas del mölkky. Arrastra, apunta y suelta: el palo se desliza hacia los bolos, o pasa por encima de los de adelante con un globo. Un bolo vale su número, varios valen su cantidad, y pasarte de 50 te regresa a 25.",
       "Cada día hay un reto nuevo, el mismo para todos: llega a exactamente 50 en la menor cantidad de tiros. Después practica todo lo que quieras, o juega un juego completo desde la formación de salida, solo o entre 2 y 4 jugadores en el mismo celular.",
-      "**[Juega el reto del día en tu navegador](https://haraltti.github.io/molkkygame/play/es-MX/)**, sin instalar nada."
+      "**[Juega el reto del día en tu navegador](https://haraltti.github.io/molkkygame/play/es-MX/)**, sin instalar nada.",
+      "¿Eres nuevo? Lee [cómo jugar](page:rules) y los [consejos para el reto del día](page:tips)."
     ],
     "storesNote": "Gratis en la App Store y Google Play.",
     "featuresTitle": "Lo que obtienes",
@@ -270,6 +273,145 @@
     "contactTitle": "Contacto",
     "contactText": [
       "Preguntas, reportes de errores y comentarios: {email}. Respondemos lo antes posible."
+    ]
+  },
+  "rules": {
+    "title": "Cómo jugar Fifty – Mölkky juego",
+    "description": "Cómo jugar el juego de Mölkky Fifty: arrastra para tirar, tiro bajo o globo, puntos del Mölkky, fallos, reto del día, práctica, juego con amigos y desafíos.",
+    "heading": "Cómo jugar",
+    "updated": "2026-12-11",
+    "intro": [
+      "Fifty es un juego de lanzamiento con las reglas del Mölkky. Aquí está todo lo que necesitas saber, desde tu primer tiro hasta el reto del día."
+    ],
+    "sections": [
+      {
+        "h": "La meta",
+        "p": [
+          "Tira los bolos con el palo y llega a **exactamente 50 puntos** en la menor cantidad de tiros. Si tu puntaje pasa de 50, regresa a 25."
+        ]
+      },
+      {
+        "h": "Cómo tirar",
+        "ul": [
+          "Arrastra hacia abajo en el campo: la dirección del gesto apunta el tiro y su largo marca la fuerza.",
+          "La línea punteada muestra el camino del palo hasta el primer golpe, así ves qué bolo tocará primero.",
+          "Suelta y el palo sale."
+        ]
+      },
+      {
+        "h": "Tiro bajo y globo",
+        "ul": [
+          "**Tiro bajo:** el palo se desliza por el suelo y tira los primeros bolos de su camino.",
+          "**Globo:** el palo pasa por encima de los bolos de adelante, y mientras más largo el gesto, más lejos llega. El bolo sobre el que cae se cae, y el palo se desliza un poco más.",
+          "Elige el tiro con los dos botones junto al palo, en las esquinas de abajo del campo."
+        ]
+      },
+      {
+        "h": "Los puntos",
+        "ul": [
+          "**Cae un solo bolo:** sumas el número del bolo. Solo cae el 12: 12 puntos.",
+          "**Caen dos o más bolos:** sumas la cantidad de bolos. Caen el 12, el 11 y el 3: 3 puntos.",
+          "**Más de 50:** tu puntaje regresa a 25."
+        ],
+        "after": [
+          "Las mismas reglas valen en el Mölkky real. La [guía de puntos del Mölkky](https://haraltti.github.io/molkky/es-MX/scoring/) tiene más ejemplos."
+        ]
+      },
+      {
+        "h": "Los bolos se vuelven a levantar",
+        "p": [
+          "Después de cada tiro, los bolos caídos se levantan donde quedaron, como en el Mölkky real. Cada tiro cambia el campo para el siguiente, así que mira bien antes de cada tiro."
+        ]
+      },
+      {
+        "h": "Los fallos",
+        "p": [
+          "Si no cae ningún bolo, el tiro es un fallo. Tres fallos seguidos terminan el juego. Jugando con amigos, tres fallos seguidos dejan fuera a ese jugador."
+        ]
+      },
+      {
+        "h": "Modos de juego",
+        "ul": [
+          "**Reto del día:** una disposición nueva cada día, la misma para todos. Se juega una sola vez y la meta es una cantidad de tiros. Mira los [consejos para el reto del día](page:tips).",
+          "**Práctica:** una situación nueva de media partida cada vez, todas las veces que quieras.",
+          "**Juego completo:** la formación inicial oficial, desde cero puntos. Juega solo o con 2 a 4 jugadores por turnos en el mismo celular."
+        ]
+      },
+      {
+        "h": "Desafía a un amigo",
+        "p": [
+          "Después de una práctica, envía tu resultado como enlace. El enlace abre la misma disposición en la app, o en el navegador si tu amigo no la tiene, y al final ven quién llegó a exactamente 50 en menos tiros."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Juega el reto del día en tu navegador](https://haraltti.github.io/molkkygame/play/es-MX/)**, o descarga **[Fifty – Mölkky juego](page:home)** gratis en tu celular."
+    ]
+  },
+  "tips": {
+    "title": "Consejos de Mölkky para el reto del día: llegar a exactamente 50",
+    "description": "Consejos para el reto del día de Fifty Mölkky: planea tus tiros, tira un solo bolo, usa el globo, no te pases de 50 y supera la meta.",
+    "heading": "Consejos para el reto del día",
+    "updated": "2026-12-11",
+    "intro": [
+      "El reto del día empieza a media partida: los bolos ya están repartidos y te faltan entre 16 y 30 puntos para llegar a exactamente 50. Estos consejos te ayudan a lograrlo en la menor cantidad de tiros."
+    ],
+    "sections": [
+      {
+        "h": "Cómo funciona el reto del día",
+        "ul": [
+          "Un reto nuevo empieza a la medianoche de tu hora local. Está numerado y es el mismo para todos, así que puedes comparar resultados con tus amigos.",
+          "Se juega una sola vez. Si lo dejas a medias, sigues donde te quedaste.",
+          "La meta es una cantidad de tiros que llega a exactamente 50. Se calcula probando una serie de tiros, así que un tiro intermedio puede superarla.",
+          "Resolver el reto cada día mantiene tu racha."
+        ]
+      },
+      {
+        "h": "Cuenta antes de tirar",
+        "ul": [
+          "Mira cuántos puntos te faltan. Si faltan 12 o menos, tira solo ese bolo, o exactamente esa cantidad de bolos.",
+          "Si faltan más de 12, necesitas al menos dos tiros. Reparte los puntos entre bolos separados: para 23 puntos, primero el 12 y luego el 11, por ejemplo.",
+          "Planea primero el último tiro. Déjate un número cuyo bolo sea fácil de tirar solo."
+        ]
+      },
+      {
+        "h": "Busca bolos solos",
+        "ul": [
+          "Un bolo apartado es el más fácil de tirar solo. Los bolos en grupo suelen caer juntos y solo suman su cantidad.",
+          "Sigue la línea punteada: muestra qué bolo toca primero el palo. Gira un poco el gesto hasta que la línea termine en el bolo que quieres.",
+          "Un tiro más suave suele evitar que el palo y el bolo que cae se deslicen hacia los vecinos."
+        ]
+      },
+      {
+        "h": "Usa el globo",
+        "ul": [
+          "Cuando el bolo que necesitas está detrás de otros, el globo pasa por encima y cae sobre él.",
+          "Recuerda que el palo se desliza un poco al caer, así que deja espacio detrás del bolo objetivo."
+        ]
+      },
+      {
+        "h": "No te pases de 50",
+        "ul": [
+          "Pasarte te regresa a 25, y eso suele costar varios tiros. Al final, un tiro seguro por menos puntos muchas veces es mejor que uno arriesgado por la cifra exacta.",
+          "Cuando los bolos están juntos, tirar unos cuantos a la vez puede ser la forma más segura de sumar poco: tres bolos son 3 puntos, sin importar sus números."
+        ]
+      },
+      {
+        "h": "Cuidado con los fallos",
+        "ul": [
+          "Tres fallos seguidos terminan el reto. Después de un fallo, elige un tiro que seguro tire algo.",
+          "Cada tiro también cambia el campo: los bolos caídos se levantan donde quedaron. Mira la nueva disposición antes del siguiente tiro."
+        ]
+      },
+      {
+        "h": "Practica",
+        "p": [
+          "La práctica te da una situación nueva cada vez, todas las veces que quieras. Es la mejor forma de aprender cuánto vuela el globo y con qué fuerza tirar. Cuando logres un buen resultado, desafía a un amigo con la misma disposición."
+        ]
+      }
+    ],
+    "outro": [
+      "¿Eres nuevo? Lee [cómo jugar](page:rules). Luego **[juega el reto de hoy en tu navegador](https://haraltti.github.io/molkkygame/play/es-MX/)**, o descarga **[Fifty – Mölkky juego](page:home)** gratis en tu celular."
     ]
   }
 }

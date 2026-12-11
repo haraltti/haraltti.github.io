@@ -17,7 +17,9 @@
     "getItOn": "Get it on",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle the bear swinging the throwing stick underhand"
+    "mascotAlt": "Nalle the bear swinging the throwing stick underhand",
+    "navRules": "How to play",
+    "navTips": "Tips"
   },
   "home": {
     "title": "Fifty – Mölkky Game with a daily puzzle",
@@ -27,7 +29,8 @@
     "intro": [
       "Fifty is a throwing game with the rules of Mölkky. Drag, aim and release: the stick slides into the pins, or flies over the front ones with a lob. One pin scores its number, several score their count, and going over 50 drops you back to 25.",
       "Every day brings one new puzzle, the same for every player: reach exactly 50 in as few throws as you can. Then practise as much as you like, or play a full game from the starting formation, alone or with 2–4 players on one phone.",
-      "**[Play the daily puzzle in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)**, no installation needed."
+      "**[Play the daily puzzle in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)**, no installation needed.",
+      "New to the game? Read [how to play](page:rules) and the [tips for the daily puzzle](page:tips)."
     ],
     "storesNote": "Free on the App Store and Google Play.",
     "featuresTitle": "What you get",
@@ -270,6 +273,145 @@
     "contactTitle": "Contact",
     "contactText": [
       "Questions, bug reports and feedback: {email}. We answer as soon as we can."
+    ]
+  },
+  "rules": {
+    "title": "How to play Fifty – Mölkky Game",
+    "description": "How to play the Fifty Mölkky game: drag to throw, low throw or lob, Mölkky scoring, misses, the daily puzzle, practice, full games with friends and challenges.",
+    "heading": "How to play",
+    "updated": "2026-12-11",
+    "intro": [
+      "Fifty is a throwing game with the rules of Mölkky. Here is everything you need to know, from your first throw to the daily puzzle."
+    ],
+    "sections": [
+      {
+        "h": "The goal",
+        "p": [
+          "Knock down pins with the throwing stick and reach **exactly 50 points** in as few throws as you can. If your score goes over 50, it drops back to 25."
+        ]
+      },
+      {
+        "h": "Throwing",
+        "ul": [
+          "Drag down on the field: the direction of the drag aims the throw, and its length sets the power.",
+          "The dotted line shows the path of the stick up to its first hit, so you can see which pin it will meet first.",
+          "Release, and the stick is thrown."
+        ]
+      },
+      {
+        "h": "Low throw and lob",
+        "ul": [
+          "**Low throw:** the stick slides along the ground and knocks down the first pins in its way.",
+          "**Lob:** the stick flies over the pins in front, and the longer the drag, the further it flies. The pin it lands on falls, and the stick slides a little further.",
+          "Choose the throw with the two buttons beside the stick, in the bottom corners of the field."
+        ]
+      },
+      {
+        "h": "Scoring",
+        "ul": [
+          "**One pin down:** you score the number on the pin. Only pin 12 falls: 12 points.",
+          "**Two or more pins down:** you score the number of pins. Pins 12, 11 and 3 fall: 3 points.",
+          "**Over 50:** your score drops back to 25."
+        ],
+        "after": [
+          "The same rules apply in real Mölkky. The [Mölkky scoring guide](https://haraltti.github.io/molkky/scoring/) has more examples."
+        ]
+      },
+      {
+        "h": "Pins are stood back up",
+        "p": [
+          "After every throw the fallen pins are stood up where they slid to, as in real Mölkky. Every throw changes the field for the next one, so look again before each throw."
+        ]
+      },
+      {
+        "h": "Misses",
+        "p": [
+          "If no pin falls, the throw is a miss. Three misses in a row end the game. In a game with friends, three misses in a row put that player out."
+        ]
+      },
+      {
+        "h": "Game modes",
+        "ul": [
+          "**Daily puzzle:** a new layout every day, the same for every player. You can play it once, and the goal is a number of throws. See the [tips for the daily puzzle](page:tips).",
+          "**Practice:** a new mid-game layout every time, as often as you like.",
+          "**Full game:** the official starting formation, from zero points. Play alone or with 2–4 players taking turns on one phone."
+        ]
+      },
+      {
+        "h": "Challenge a friend",
+        "p": [
+          "After a practice round, send the result as a link. The link opens the same layout in the app, or in the browser if your friend does not have the app, and at the end you see who reached exactly 50 in fewer throws."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Play the daily puzzle in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)**, or get **[Fifty – Mölkky Game](page:home)** free on your phone."
+    ]
+  },
+  "tips": {
+    "title": "Mölkky daily puzzle tips: how to land on exactly 50",
+    "description": "Tips for the Fifty Mölkky daily puzzle: plan the throws you need, knock down single pins, use the lob, avoid going over 50 and beat the goal.",
+    "heading": "Tips for the daily puzzle",
+    "updated": "2026-12-11",
+    "intro": [
+      "The daily puzzle drops you into the middle of a game: the pins are already scattered, and you need somewhere between 16 and 30 more points to reach exactly 50. These tips help you get there in as few throws as you can."
+    ],
+    "sections": [
+      {
+        "h": "How the daily puzzle works",
+        "ul": [
+          "A new puzzle starts at midnight your time. It is numbered and the same for every player, so you can compare results with friends.",
+          "You can play it once. If you stop halfway, you continue where you left off.",
+          "The goal is a number of throws that reaches exactly 50. It is found by trying a set of throws, so a throw in between can beat it.",
+          "Solving the puzzle every day keeps your streak going."
+        ]
+      },
+      {
+        "h": "Count before you throw",
+        "ul": [
+          "Check how many points you still need. With 12 or fewer to go, knock down that pin alone, or exactly that many pins.",
+          "With more than 12 to go, you need at least two throws. Split the points between pins that stand apart: 23 to go is pin 12 and then pin 11, for example.",
+          "Plan the last throw first. Leave yourself a number whose pin is easy to hit alone."
+        ]
+      },
+      {
+        "h": "Hit single pins",
+        "ul": [
+          "A pin standing apart is the easiest to knock down alone. Pins in a group tend to fall together and score only their count.",
+          "Follow the dotted line: it shows which pin the stick meets first. Turn the drag a little until the line ends on the pin you want.",
+          "A softer throw often keeps the stick and the falling pin from sliding into the neighbours."
+        ]
+      },
+      {
+        "h": "Use the lob",
+        "ul": [
+          "When the pin you need is behind others, a lob flies over them and lands on it.",
+          "Remember that the stick slides a little after landing, so leave room behind the target pin."
+        ]
+      },
+      {
+        "h": "Don't go over 50",
+        "ul": [
+          "Going over drops you back to 25, which usually costs several throws. Near the end, a safe throw for fewer points is often better than a risky one for the exact amount.",
+          "When the pins are tightly grouped, knocking down a few at once can be the safest way to score small numbers: three pins are 3 points whatever their numbers."
+        ]
+      },
+      {
+        "h": "Mind the misses",
+        "ul": [
+          "Three misses in a row end the puzzle. After one miss, choose a throw that is sure to knock something down.",
+          "Every throw also changes the field: the fallen pins are stood up where they slid to. Look at the new layout before the next throw."
+        ]
+      },
+      {
+        "h": "Practise",
+        "p": [
+          "Practice gives you a new mid-game layout every time, as often as you like. It is the best way to learn how far a lob flies and how hard to throw. When you get a good result, challenge a friend to beat it on the same layout."
+        ]
+      }
+    ],
+    "outro": [
+      "New to the game? Read [how to play](page:rules). Then **[play today's puzzle in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)**, or get **[Fifty – Mölkky Game](page:home)** free on your phone."
     ]
   }
 }

@@ -17,7 +17,9 @@
     "getItOn": "Lataa kaupasta",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle-karhu heittää kapulaa alakautta"
+    "mascotAlt": "Nalle-karhu heittää kapulaa alakautta",
+    "navRules": "Näin pelaat",
+    "navTips": "Vinkit"
   },
   "home": {
     "title": "Fifty – Mölkkypeli ja päivän pulma",
@@ -27,7 +29,8 @@
     "intro": [
       "Fifty Mölkkypeli on heittopeli mölkyn säännöillä. Vedä, tähtää ja päästä irti: kapula liukuu keiloihin tai lentää kaariheitolla etummaisten yli. Yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän, ja yli 50 pudottaa takaisin 25:een.",
       "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: pääse tasan 50 pisteeseen mahdollisimman harvalla heitolla. Sen jälkeen voit harjoitella niin paljon kuin haluat tai pelata koko pelin aloitusasetelmasta, yksin tai 2–4 pelaajan kesken samalla puhelimella.",
-      "**[Pelaa päivän pulmaa selaimessa](https://haraltti.github.io/molkkygame/play/fi/)**, ilman asennusta."
+      "**[Pelaa päivän pulmaa selaimessa](https://haraltti.github.io/molkkygame/play/fi/)**, ilman asennusta.",
+      "Uusi pelaaja? Lue [peliohjeet](page:rules) ja [vinkit päivän pulmaan](page:tips)."
     ],
     "storesNote": "Ilmainen App Storessa ja Google Playssä.",
     "featuresTitle": "Mitä saat",
@@ -270,6 +273,145 @@
     "contactTitle": "Yhteystiedot",
     "contactText": [
       "Kysymykset, virheilmoitukset ja palaute: {email}. Vastaamme mahdollisimman pian."
+    ]
+  },
+  "rules": {
+    "title": "Näin pelaat Fifty – Mölkkypeliä",
+    "description": "Fifty-mölkkypelin ohjeet: heitto vetämällä, matala heitto tai kaariheitto, mölkyn pistelasku, ohiheitot, päivän pulma, harjoitus, peli kavereiden kanssa ja haasteet.",
+    "heading": "Näin pelaat",
+    "updated": "2026-12-11",
+    "intro": [
+      "Fifty on heittopeli mölkyn säännöillä. Tässä on kaikki, mitä tarvitset ensimmäisestä heitosta päivän pulmaan."
+    ],
+    "sections": [
+      {
+        "h": "Tavoite",
+        "p": [
+          "Kaada keiloja heittokapulalla ja kerää **tasan 50 pistettä** mahdollisimman harvalla heitolla. Jos pisteet menevät yli 50:n, ne putoavat takaisin 25:een."
+        ]
+      },
+      {
+        "h": "Heittäminen",
+        "ul": [
+          "Vedä sormella pelikentällä alaspäin: vedon suunta tähtää heiton ja sen pituus määrää voiman.",
+          "Pisteviiva näyttää kapulan reitin ensimmäiseen osumaan asti, joten näet, mihin keilaan kapula osuu ensin.",
+          "Päästä irti, niin kapula lähtee."
+        ]
+      },
+      {
+        "h": "Matala heitto ja kaariheitto",
+        "ul": [
+          "**Matala heitto:** kapula liukuu maata pitkin ja kaataa ensimmäiset keilat tieltään.",
+          "**Kaariheitto:** kapula lentää edessä olevien keilojen yli, ja mitä pidempi veto, sitä pidemmälle se lentää. Keila, jonka päälle se putoaa, kaatuu, ja kapula liukuu vielä vähän eteenpäin.",
+          "Heittotavan valitset kapulan vieressä olevista napeista kentän alakulmissa."
+        ]
+      },
+      {
+        "h": "Pistelasku",
+        "ul": [
+          "**Yksi keila kaatuu:** saat keilan numeron verran pisteitä. Pelkkä keila 12 kaatuu: 12 pistettä.",
+          "**Kaksi tai useampi keila kaatuu:** saat keilojen määrän verran pisteitä. Keilat 12, 11 ja 3 kaatuvat: 3 pistettä.",
+          "**Yli 50:** pisteet putoavat takaisin 25:een."
+        ],
+        "after": [
+          "Samat säännöt pätevät oikeassa mölkyssä. [Mölkyn pistelaskuohjeessa](https://haraltti.github.io/molkky/fi/scoring/) on lisää esimerkkejä."
+        ]
+      },
+      {
+        "h": "Keilat nostetaan pystyyn",
+        "p": [
+          "Jokaisen heiton jälkeen kaatuneet keilat nostetaan pystyyn siihen, mihin ne liukuivat, kuten oikeassa mölkyssä. Jokainen heitto muuttaa kenttää seuraavaa varten, joten katso tilanne aina uudelleen ennen heittoa."
+        ]
+      },
+      {
+        "h": "Ohiheitot",
+        "p": [
+          "Jos yksikään keila ei kaadu, heitto on ohiheitto. Kolme ohiheittoa peräkkäin päättää pelin. Kavereiden kanssa pelatessa kolme peräkkäistä ohiheittoa pudottaa pelaajan pois."
+        ]
+      },
+      {
+        "h": "Pelimuodot",
+        "ul": [
+          "**Päivän pulma:** joka päivä uusi asetelma, sama kaikille pelaajille. Sen voi pelata kerran, ja tavoitteena on heittomäärä. Katso [vinkit päivän pulmaan](page:tips).",
+          "**Harjoitus:** joka kerta uusi pelitilanne kesken pelin, niin monta kertaa kuin haluat.",
+          "**Koko peli:** virallinen aloitusmuodostelma nollasta pisteestä. Pelaa yksin tai 2–4 pelaajan kesken vuorotellen samalla puhelimella."
+        ]
+      },
+      {
+        "h": "Haasta kaveri",
+        "p": [
+          "Harjoituskierroksen jälkeen voit lähettää tuloksen linkkinä. Linkki avaa saman asetelman sovelluksessa tai selaimessa, jos kaverilla ei ole sovellusta, ja lopuksi näette, kumpi pääsi tasan 50:een harvemmalla heitolla."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Pelaa päivän pulmaa selaimessa](https://haraltti.github.io/molkkygame/play/fi/)** tai lataa **[Fifty – Mölkkypeli](page:home)** ilmaiseksi puhelimeesi."
+    ]
+  },
+  "tips": {
+    "title": "Vinkit mölkyn päivän pulmaan: näin pääset tasan 50:een",
+    "description": "Vinkit Fifty-mölkkypelin päivän pulmaan: suunnittele tarvittavat heitot, kaada yksittäisiä keiloja, käytä kaariheittoa, vältä 50:n ylitystä ja alita tavoite.",
+    "heading": "Vinkit päivän pulmaan",
+    "updated": "2026-12-11",
+    "intro": [
+      "Päivän pulma alkaa kesken pelin: keilat ovat jo levällään, ja tasan 50:een tarvitset vielä 16–30 pistettä. Näillä vinkeillä pääset perille mahdollisimman harvalla heitolla."
+    ],
+    "sections": [
+      {
+        "h": "Näin päivän pulma toimii",
+        "ul": [
+          "Uusi pulma alkaa keskiyöllä oman aikasi mukaan. Pulmat on numeroitu ja ne ovat samat kaikille, joten tuloksia voi verrata kavereiden kanssa.",
+          "Pulman voi pelata kerran. Jos lopetat kesken, jatkat siitä, mihin jäit.",
+          "Tavoite on heittomäärä, jolla pääsee tasan 50:een. Se haetaan kokeilemalla joukko heittoja, joten niiden väliin osuva heitto voi alittaa sen.",
+          "Kun ratkaiset pulman joka päivä, putkesi jatkuu."
+        ]
+      },
+      {
+        "h": "Laske ennen heittoa",
+        "ul": [
+          "Katso, montako pistettä vielä tarvitset. Kun jäljellä on 12 tai vähemmän, kaada pelkkä sen numeron keila tai tasan niin monta keilaa.",
+          "Kun jäljellä on yli 12, tarvitset vähintään kaksi heittoa. Jaa pisteet erillään seisoville keiloille: esimerkiksi 23 pistettä on ensin keila 12 ja sitten keila 11.",
+          "Suunnittele viimeinen heitto ensin. Jätä itsellesi luku, jonka keilan saa helposti kaadettua yksin."
+        ]
+      },
+      {
+        "h": "Kaada yksittäisiä keiloja",
+        "ul": [
+          "Erillään seisova keila on helpoin kaataa yksin. Ryhmässä olevat keilat kaatuvat helposti yhdessä ja tuovat vain määränsä verran pisteitä.",
+          "Seuraa pisteviivaa: se näyttää, mihin keilaan kapula osuu ensin. Käännä vetoa vähän, kunnes viiva päättyy haluamaasi keilaan.",
+          "Pehmeämpi heitto estää usein kapulaa ja kaatuvaa keilaa liukumasta naapureihin."
+        ]
+      },
+      {
+        "h": "Käytä kaariheittoa",
+        "ul": [
+          "Kun tarvitsemasi keila on muiden takana, kaariheitto lentää niiden yli ja putoaa sen päälle.",
+          "Muista, että kapula liukuu vielä vähän pudottuaan, joten jätä tilaa kohdekeilan taakse."
+        ]
+      },
+      {
+        "h": "Älä mene yli 50:n",
+        "ul": [
+          "Ylitys pudottaa pisteet takaisin 25:een, mikä maksaa yleensä monta heittoa. Lopussa varma heitto pienemmillä pisteillä on usein parempi kuin riskialtis heitto tarkalla määrällä.",
+          "Kun keilat ovat tiiviissä ryhmässä, muutaman keilan kaataminen kerralla voi olla varmin tapa saada pieniä pisteitä: kolme keilaa on 3 pistettä numeroista riippumatta."
+        ]
+      },
+      {
+        "h": "Varo ohiheittoja",
+        "ul": [
+          "Kolme ohiheittoa peräkkäin päättää pulman. Yhden ohiheiton jälkeen valitse heitto, joka kaataa varmasti jotain.",
+          "Jokainen heitto myös muuttaa kenttää: kaatuneet keilat nostetaan pystyyn siihen, mihin ne liukuivat. Katso uusi asetelma ennen seuraavaa heittoa."
+        ]
+      },
+      {
+        "h": "Harjoittele",
+        "p": [
+          "Harjoitus antaa joka kerta uuden pelitilanteen, niin monta kertaa kuin haluat. Se on paras tapa oppia, miten pitkälle kaariheitto lentää ja miten kovaa kannattaa heittää. Kun saat hyvän tuloksen, haasta kaveri yrittämään samaa asetelmaa."
+        ]
+      }
+    ],
+    "outro": [
+      "Uusi pelaaja? Lue [peliohjeet](page:rules). Sitten **[pelaa tämän päivän pulmaa selaimessa](https://haraltti.github.io/molkkygame/play/fi/)** tai lataa **[Fifty – Mölkkypeli](page:home)** ilmaiseksi puhelimeesi."
     ]
   }
 }

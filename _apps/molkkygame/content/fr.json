@@ -17,7 +17,9 @@
     "getItOn": "Disponible sur",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "mascotAlt": "Nalle, l’ours, lance le mölkky par en dessous"
+    "mascotAlt": "Nalle, l’ours, lance le mölkky par en dessous",
+    "navRules": "Comment jouer",
+    "navTips": "Astuces"
   },
   "home": {
     "title": "Fifty – Mölkky jeu : un défi par jour",
@@ -27,7 +29,8 @@
     "intro": [
       "Fifty est un jeu de lancer aux règles du mölkky. Tirez, visez et relâchez : le mölkky glisse vers les quilles, ou passe au-dessus des premières avec un lob. Une quille rapporte son numéro, plusieurs rapportent leur nombre, et dépasser 50 vous ramène à 25.",
       "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : atteindre exactement 50 en aussi peu de lancers que possible. Ensuite, entraînez-vous autant que vous voulez, ou jouez une partie complète depuis la disposition de départ, seul ou à 2 à 4 joueurs sur un même téléphone.",
-      "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/molkkygame/play/fr/)**, sans installation."
+      "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/molkkygame/play/fr/)**, sans installation.",
+      "Nouveau dans le jeu ? Lis [comment jouer](page:rules) et les [astuces pour le défi du jour](page:tips)."
     ],
     "storesNote": "Gratuite sur l’App Store et Google Play.",
     "featuresTitle": "Ce que vous obtenez",
@@ -270,6 +273,145 @@
     "contactTitle": "Contact",
     "contactText": [
       "Questions, signalements de problèmes et avis : {email}. Nous répondons dès que possible."
+    ]
+  },
+  "rules": {
+    "title": "Comment jouer à Fifty – Mölkky jeu",
+    "description": "Comment jouer au jeu de Mölkky Fifty : tirer pour lancer, lancer bas ou lob, comptage des points, lancers manqués, défi du jour, entraînement, parties entre amis et défis.",
+    "heading": "Comment jouer",
+    "updated": "2026-12-11",
+    "intro": [
+      "Fifty est un jeu de lancer aux règles du Mölkky. Voici tout ce qu’il faut savoir, du premier lancer au défi du jour."
+    ],
+    "sections": [
+      {
+        "h": "Le but",
+        "p": [
+          "Fais tomber les quilles avec le mölkky et atteins **exactement 50 points** en aussi peu de lancers que possible. Si ton score dépasse 50, il retombe à 25."
+        ]
+      },
+      {
+        "h": "Lancer",
+        "ul": [
+          "Tire vers le bas sur le terrain : la direction du geste vise, et sa longueur donne la force.",
+          "La ligne pointillée montre le trajet du mölkky jusqu’au premier contact : tu vois quelle quille il touchera en premier.",
+          "Relâche, et le mölkky part."
+        ]
+      },
+      {
+        "h": "Lancer bas et lob",
+        "ul": [
+          "**Lancer bas :** le mölkky glisse au sol et fait tomber les premières quilles sur son chemin.",
+          "**Lob :** le mölkky passe au-dessus des quilles de devant, et plus le geste est long, plus il va loin. La quille sur laquelle il retombe tombe, et le mölkky glisse encore un peu.",
+          "Choisis le lancer avec les deux boutons à côté du mölkky, dans les coins en bas du terrain."
+        ]
+      },
+      {
+        "h": "Les points",
+        "ul": [
+          "**Une seule quille tombe :** tu marques le numéro de la quille. Seule la 12 tombe : 12 points.",
+          "**Deux quilles ou plus :** tu marques le nombre de quilles. Les quilles 12, 11 et 3 tombent : 3 points.",
+          "**Plus de 50 :** ton score retombe à 25."
+        ],
+        "after": [
+          "Les mêmes règles s’appliquent au vrai Mölkky. Le [guide du comptage des points](https://haraltti.github.io/molkky/fr/scoring/) donne plus d’exemples."
+        ]
+      },
+      {
+        "h": "Les quilles sont relevées",
+        "p": [
+          "Après chaque lancer, les quilles tombées sont relevées là où elles ont glissé, comme au vrai Mölkky. Chaque lancer change le terrain pour le suivant : regarde bien avant chaque lancer."
+        ]
+      },
+      {
+        "h": "Les lancers manqués",
+        "p": [
+          "Si aucune quille ne tombe, le lancer est manqué. Trois lancers manqués d’affilée terminent la partie. Entre amis, trois lancers manqués d’affilée éliminent le joueur."
+        ]
+      },
+      {
+        "h": "Les modes de jeu",
+        "ul": [
+          "**Défi du jour :** une nouvelle disposition chaque jour, la même pour tous. Elle se joue une seule fois, et l’objectif est un nombre de lancers. Voir les [astuces pour le défi du jour](page:tips).",
+          "**Entraînement :** une nouvelle situation de milieu de partie à chaque fois, autant que tu veux.",
+          "**Partie complète :** la disposition de départ officielle, à zéro point. Seul ou à 2–4 joueurs, chacun son tour sur le même téléphone."
+        ]
+      },
+      {
+        "h": "Défier un ami",
+        "p": [
+          "Après un entraînement, envoie ton résultat sous forme de lien. Le lien ouvre la même disposition dans l’app, ou dans le navigateur si ton ami ne l’a pas, et à la fin vous voyez qui a atteint exactement 50 en moins de lancers."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/molkkygame/play/fr/)**, ou télécharge **[Fifty – Mölkky jeu](page:home)** gratuitement sur ton téléphone."
+    ]
+  },
+  "tips": {
+    "title": "Astuces Mölkky pour le défi du jour : atteindre exactement 50",
+    "description": "Astuces pour le défi du jour de Fifty Mölkky : planifier ses lancers, faire tomber une quille seule, utiliser le lob, éviter de dépasser 50 et battre l’objectif.",
+    "heading": "Astuces pour le défi du jour",
+    "updated": "2026-12-11",
+    "intro": [
+      "Le défi du jour te place en pleine partie : les quilles sont déjà dispersées, et il te manque entre 16 et 30 points pour atteindre exactement 50. Ces astuces t’aident à y arriver en un minimum de lancers."
+    ],
+    "sections": [
+      {
+        "h": "Comment fonctionne le défi du jour",
+        "ul": [
+          "Un nouveau défi commence à minuit, heure locale. Il est numéroté et identique pour tous : tu peux comparer tes résultats avec tes amis.",
+          "Il se joue une seule fois. Si tu t’arrêtes en cours de route, tu reprends là où tu en étais.",
+          "L’objectif est un nombre de lancers qui atteint exactement 50. Il est trouvé en essayant une série de lancers : un lancer entre deux peut donc faire mieux.",
+          "Réussir le défi chaque jour fait durer ta série."
+        ]
+      },
+      {
+        "h": "Compte avant de lancer",
+        "ul": [
+          "Regarde combien de points il te manque. S’il en reste 12 ou moins, fais tomber cette quille seule, ou exactement autant de quilles.",
+          "S’il en reste plus de 12, il te faut au moins deux lancers. Répartis les points sur des quilles isolées : pour 23 points, la 12 puis la 11, par exemple.",
+          "Prévois d’abord le dernier lancer. Garde un total dont la quille est facile à faire tomber seule."
+        ]
+      },
+      {
+        "h": "Vise les quilles isolées",
+        "ul": [
+          "Une quille isolée est la plus facile à faire tomber seule. Les quilles en groupe tombent souvent ensemble et ne rapportent que leur nombre.",
+          "Suis la ligne pointillée : elle montre la première quille touchée. Ajuste un peu ton geste jusqu’à ce qu’elle finisse sur la quille voulue.",
+          "Un lancer plus doux évite souvent que le mölkky et la quille qui tombe ne glissent sur les voisines."
+        ]
+      },
+      {
+        "h": "Utilise le lob",
+        "ul": [
+          "Quand la quille voulue est derrière d’autres, le lob passe par-dessus et retombe sur elle.",
+          "Le mölkky glisse encore un peu après avoir touché le sol : laisse de la place derrière la quille visée."
+        ]
+      },
+      {
+        "h": "Ne dépasse pas 50",
+        "ul": [
+          "Dépasser te renvoie à 25, ce qui coûte en général plusieurs lancers. En fin de partie, un lancer sûr pour moins de points vaut souvent mieux qu’un lancer risqué pour le compte exact.",
+          "Quand les quilles sont serrées, en faire tomber quelques-unes d’un coup peut être le moyen le plus sûr de marquer peu : trois quilles font 3 points, quels que soient leurs numéros."
+        ]
+      },
+      {
+        "h": "Attention aux lancers manqués",
+        "ul": [
+          "Trois lancers manqués d’affilée terminent le défi. Après un lancer manqué, choisis un lancer qui fera sûrement tomber quelque chose.",
+          "Chaque lancer change aussi le terrain : les quilles tombées sont relevées là où elles ont glissé. Regarde la nouvelle disposition avant le lancer suivant."
+        ]
+      },
+      {
+        "h": "Entraîne-toi",
+        "p": [
+          "L’entraînement te donne une nouvelle situation à chaque fois, autant que tu veux. C’est le meilleur moyen d’apprendre la portée du lob et la bonne force. Quand tu obtiens un bon résultat, défie un ami sur la même disposition."
+        ]
+      }
+    ],
+    "outro": [
+      "Nouveau dans le jeu ? Lis [comment jouer](page:rules). Puis **[joue au défi du jour dans ton navigateur](https://haraltti.github.io/molkkygame/play/fr/)**, ou télécharge **[Fifty – Mölkky jeu](page:home)** gratuitement sur ton téléphone."
     ]
   }
 }

@@ -34,9 +34,9 @@ The pages will be at `https://haraltti.github.io/<slug>/`, `â€¦/privacy/` and `â
 
 ## Guides, structured data, IndexNow and llms.txt
 
-- **Guides:** an app's content files may have `rules`, `scoring` and `faq`. Each is built (as
-  `rules/`, `scoring/`, `faq/`) only when every language has it, and needs its `ui.navRules`,
-  `ui.navScoring` or `ui.navFaq` label. `rules` is in the header; the others are in the footer and
+- **Guides:** an app's content files may have `rules`, `scoring`, `faq` and `tips`. Each is built (as
+  `rules/`, `scoring/`, `faq/`, `tips/`) only when every language has it, and needs its `ui.navRules`,
+  `ui.navScoring`, `ui.navFaq` or `ui.navTips` label. `rules` is in the header; the others are in the footer and
   linked from the rules page. `sections` pages are articles, `faq` pages are questions and answers.
 - **Structured data:** every page except the privacy policy gets schema.org JSON-LD from
   `build.mjs` (the app on the home page, `FAQPage` on support and FAQ pages, `Article` on guides),
