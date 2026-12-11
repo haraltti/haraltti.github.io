@@ -1,5 +1,5 @@
 // Writes the front page of the site in every language: index.html (English, the address
-// PumpSniper's store pages link to) and fi/, fr/, es-MX/. Every app is a card. Run after a change
+// PumpSniper's store pages link to) and fi/, fr/, es-MX/, ja/. Every app is a card. Run after a change
 // to the texts or the store links below:
 //
 //   node _template/hub.mjs
@@ -35,6 +35,7 @@ const LANGS = [
   { code: 'fi', name: 'Suomi', dir: 'fi/' },
   { code: 'fr', name: 'Français', dir: 'fr/' },
   { code: 'es-MX', name: 'Español', dir: 'es-MX/' },
+  { code: 'ja', name: '日本語', dir: 'ja/' },
 ];
 
 const T = {
@@ -142,6 +143,32 @@ const T = {
     madeBy: 'Haraltti Apps lo hace Harri Heikkilä en Finlandia.',
     contact: 'Contacto',
   },
+  ja: {
+    title: 'Haraltti Apps – PumpSniperとFifty',
+    description:
+      'フィンランド生まれの無料モバイルアプリ。PumpSniperはSolanaの新しいトークンをリアルタイムで追跡、Fiftyはモルックの得点を記録、Fifty – モルックゲームは毎日新しい投てきパズルを届けます。',
+    tagline: 'フィンランド生まれの、小さな無料アプリ。',
+    language: '言語',
+    pumpsniper: { text: 'Solanaの新しいトークンをリアルタイムで追跡（アプリは英語とフィンランド語）。', about: 'PumpSniperについて', icon: 'PumpSniperのアイコン' },
+    game: {
+      name: 'Fifty – モルックゲーム',
+      text: 'モルックのルールで遊ぶ投てきゲーム。毎日新しいパズルが登場：できるだけ少ない投数でぴったり50点を目指そう。',
+      play: 'ブラウザで遊ぶ',
+      about: 'ゲームについて',
+      icon: 'Fifty – モルックゲームのアイコン',
+    },
+    counter: {
+      name: 'Fifty – Mölkky Score Keeper',
+      text: '庭や公園で本物のモルックをするなら。倒れたスキットルをタップするだけで、得点を数えてルールどおりに進めてくれます（アプリは日本語未対応）。',
+      about: 'スコアアプリについて（英語）',
+      icon: 'Fifty – Mölkky Score Keeperのアイコン',
+    },
+    soonBoth: 'App StoreとGoogle Playで近日公開。',
+    soonIos: 'App Storeで近日公開。',
+    soonAndroid: 'Google Playで近日公開。',
+    madeBy: 'Haraltti Appsは、フィンランドのHarri Heikkiläが作っています。',
+    contact: 'お問い合わせ',
+  },
 };
 
 const APPLE_SVG =
@@ -178,9 +205,13 @@ function card({ slug, icon, name, href, text, actions, soon }) {
       </li>`;
 }
 
+/** The languages of an app built from _apps/<slug>/app.json. */
+const appLanguages = (slug) => JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'app.json'), 'utf8')).languages;
+
 function page(lang) {
   const t = T[lang.code];
-  const appDir = lang.dir; // the app pages use the same language folders
+  // The app pages use the same language folders, where the app has that language
+  const appDir = (slug) => (appLanguages(slug).includes(lang.code) ? lang.dir : '');
   const playLink = lang.code === 'en' ? '/molkkygame/play/?lang=en' : `/molkkygame/play/${lang.code}/`;
   const url = `${SITE}/${lang.dir}`;
   const alternates = LANGS.map((l) => `  <link rel="alternate" hreflang="${l.code}" href="${SITE}/${l.dir}">`)
@@ -205,12 +236,12 @@ function page(lang) {
       slug: 'molkkygame',
       icon: t.game.icon,
       name: t.game.name,
-      href: `/molkkygame/${appDir}`,
+      href: `/molkkygame/${appDir('molkkygame')}`,
       text: t.game.text,
       actions: [
         `<a class="btn primary" href="${playLink}">${esc(t.game.play)}</a>`,
         ...storeButtons(STORES.molkkygame),
-        `<a class="btn" href="/molkkygame/${appDir}">${esc(t.game.about)}</a>`,
+        `<a class="btn" href="/molkkygame/${appDir('molkkygame')}">${esc(t.game.about)}</a>`,
       ],
       soon: soonLine(t, STORES.molkkygame),
     }),
@@ -218,9 +249,9 @@ function page(lang) {
       slug: 'molkky',
       icon: t.counter.icon,
       name: t.counter.name,
-      href: `/molkky/${appDir}`,
+      href: `/molkky/${appDir('molkky')}`,
       text: t.counter.text,
-      actions: [...storeButtons(STORES.molkky), `<a class="btn" href="/molkky/${appDir}">${esc(t.counter.about)}</a>`],
+      actions: [...storeButtons(STORES.molkky), `<a class="btn" href="/molkky/${appDir('molkky')}">${esc(t.counter.about)}</a>`],
       soon: soonLine(t, STORES.molkky),
     }),
   ];
@@ -247,8 +278,8 @@ function page(lang) {
         name: 'Haraltti Apps',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'PumpSniper', url: `${SITE}/pumpsniper/` },
-          { '@type': 'ListItem', position: 2, name: t.game.name, url: `${SITE}/molkkygame/${appDir}` },
-          { '@type': 'ListItem', position: 3, name: t.counter.name, url: `${SITE}/molkky/${appDir}` },
+          { '@type': 'ListItem', position: 2, name: t.game.name, url: `${SITE}/molkkygame/${appDir('molkkygame')}` },
+          { '@type': 'ListItem', position: 3, name: t.counter.name, url: `${SITE}/molkky/${appDir('molkky')}` },
         ],
       },
     ],

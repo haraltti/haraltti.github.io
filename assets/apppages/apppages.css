@@ -99,6 +99,9 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .nav a:hover { background: var(--soft); }
 .nav a[aria-current='page'] { background: var(--soft); color: var(--link); }
+/* Link to the Haraltti Apps front page, at the end of the page menu row */
+.hub-link { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 8px; }
+.hub-link:hover { background: var(--soft); color: var(--link); }
 
 /* ---- main ---- */
 main { flex: 1; padding-bottom: 48px; }

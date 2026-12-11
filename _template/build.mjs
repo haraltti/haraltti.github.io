@@ -140,6 +140,12 @@ function head(ctx, page, meta) {
   <script src="/assets/apppages/lang.js"></script>`;
 }
 
+/** The Haraltti Apps front page in the page's language (hub.mjs writes it in these languages). */
+const HUB_LANGUAGES = ['fi', 'fr', 'es-MX', 'ja'];
+const hubUrl = (code) => (HUB_LANGUAGES.includes(code) ? `/${code}/` : '/');
+const GRID_SVG =
+  '<svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>';
+
 function header(ctx, page) {
   const { app, lang, code, langs } = ctx;
   const ui = lang.ui;
@@ -165,6 +171,7 @@ function header(ctx, page) {
       <nav class="nav" aria-label="${escapeHtml(appName(ctx))}">
         ${nav}
       </nav>
+      <a class="hub-link" href="${hubUrl(code)}">${GRID_SVG}Haraltti Apps</a>
     </div>
   </header>`;
 }
@@ -182,7 +189,7 @@ function footer(ctx) {
       ${links}
       </nav>
       <p>${escapeHtml(ui.contact)}${lang.htmlLang.startsWith('fr') ? ' ' : ''}: <a href="mailto:${app.contactEmail}">${app.contactEmail}</a></p>
-      <p>© ${app.copyrightYear} <a href="/">Haraltti Apps</a></p>
+      <p>© ${app.copyrightYear} <a href="${hubUrl(code)}">Haraltti Apps</a></p>
       <p class="trademark">${escapeHtml(app.trademarkNote)}</p>
     </div>
   </footer>`;
