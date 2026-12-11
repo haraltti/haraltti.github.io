@@ -1,6 +1,7 @@
 {
   "htmlLang": "en",
   "label": "English",
+  "storeName": "Fifty – Mölkky Score Keeper",
   "ui": {
     "skip": "Skip to content",
     "languageLabel": "Language",
@@ -17,7 +18,9 @@
     "appStore": "App Store",
     "googlePlay": "Google Play",
     "mascotAlt": "Nalle the bear swinging the throwing stick underhand",
-    "navRules": "Rules"
+    "navRules": "Rules",
+    "navScoring": "Scoring",
+    "navFaq": "FAQ"
   },
   "home": {
     "title": "Fifty – Mölkky Score Keeper",
@@ -341,7 +344,157 @@
         "h": "Keep score and practise",
         "p": [
           "**[Fifty – Mölkky Score Keeper](page:home)** keeps the score in your garden: tap the fallen pins and it counts the points, drops you to 25, follows the misses and tells whose turn it is. It also supports the house rules above.",
-          "**[Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/)** lets you practise the rules on your phone, with a new daily puzzle every day. You can also [play it in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)."
+          "**[Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/)** lets you practise the rules on your phone, with a new daily puzzle every day. You can also [play it in your browser](https://haraltti.github.io/molkkygame/play/?lang=en).",
+          "More: [Mölkky scoring with examples](page:scoring) and [Mölkky questions and answers](page:faq)."
+        ]
+      }
+    ]
+  },
+  "scoring": {
+    "title": "Mölkky scoring explained, with examples",
+    "description": "How Mölkky scoring works, with worked examples: one pin scores its number, several pins score their count, exactly 50 wins and going over drops you to 25.",
+    "heading": "Mölkky scoring with examples",
+    "updated": "2026-12-11",
+    "intro": [
+      "Mölkky scoring has only two rules, but they make the game surprisingly tactical. Here is how the points are counted, with examples you will meet in every game."
+    ],
+    "sections": [
+      {
+        "h": "The two scoring rules",
+        "ul": [
+          "**One pin down:** you score the number on the pin. Pin 12 alone is worth 12 points.",
+          "**Two or more pins down:** you score the number of pins that fell, whatever their numbers. Pins 11 and 12 together are worth only 2 points.",
+          "A pin counts only when it lies completely on the ground. A pin leaning on another pin or on the stick does not count."
+        ]
+      },
+      {
+        "h": "Examples",
+        "ul": [
+          "Only pin 7 falls: **7 points**.",
+          "Pins 2, 5 and 9 fall: **3 points**.",
+          "The opening throw scatters the group and 8 pins fall: **8 points**.",
+          "Pin 10 falls but leans on pin 4: **0 points**, and the throw counts as a miss.",
+          "Pin 1 falls flat and pin 6 is left leaning: **1 point**, because only pin 1 counts."
+        ]
+      },
+      {
+        "h": "Reaching exactly 50",
+        "p": [
+          "The winner is the first player or team to reach exactly 50 points. Going over drops the score back to 25, and the game goes on."
+        ],
+        "ul": [
+          "You have 44 and knock down pin 6: **50, you win**.",
+          "You have 44 and knock down pin 9: 53 is over 50, so **you drop to 25**.",
+          "You have 47 and need 3: aim at pin 3 alone, or knock down exactly three pins.",
+          "You have 49 and need 1: pin 1 alone is the only way, so every other throw is a risk."
+        ]
+      },
+      {
+        "h": "Misses",
+        "ul": [
+          "A throw that scores 0 points is a miss.",
+          "Three misses in a row and you are out of the game. Any throw that scores resets the count.",
+          "Stepping over the throwing line is a foul: the throw scores 0 and counts as a miss."
+        ]
+      },
+      {
+        "h": "Keeping score on paper",
+        "p": [
+          "Write each player's running total after every throw and mark a miss with a cross. Three crosses in a row next to a name mean that player is out. Circle the score whenever someone drops back to 25, so it is easy to check later."
+        ]
+      },
+      {
+        "h": "Tactics that follow from the scoring",
+        "ul": [
+          "Early on, aim at the group: many pins at once is the quickest way up.",
+          "From about 35 points, count before every throw what you still need.",
+          "Knocking down the pin your opponent needs can be worth more than a few points of your own.",
+          "With two misses behind you, a safe throw at a close pin is better than a risky one."
+        ]
+      }
+    ],
+    "outro": [
+      "Read the [full rules](page:rules) or the [questions and answers](page:faq). To skip the arithmetic, **[Fifty – Mölkky Score Keeper](page:home)** counts the points for you, and **[Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/)** lets you practise the endgame on your phone."
+    ]
+  },
+  "faq": {
+    "title": "Mölkky FAQ: common questions about the rules",
+    "description": "Answers to common Mölkky questions: what happens over 50, leaning pins, throwing distance, number of players, how long a game takes and playing with children.",
+    "heading": "Mölkky questions and answers",
+    "intro": [
+      "Short answers to the questions that come up most often in the garden. The [full rules](page:rules) and [scoring with examples](page:scoring) are on their own pages."
+    ],
+    "faq": [
+      {
+        "q": "What happens if you go over 50?",
+        "a": [
+          "Your score drops back to 25 and the game goes on. Some groups agree on a different penalty, such as dropping to 0."
+        ]
+      },
+      {
+        "q": "Does a pin that leans on another pin count?",
+        "a": [
+          "No. A pin counts as fallen only when it lies completely on the ground. A pin leaning on another pin, a stone or the stick still counts as standing."
+        ]
+      },
+      {
+        "q": "How far away do you throw from?",
+        "a": [
+          "Usually 3–4 metres from the pins. With children or beginners you can agree on a shorter distance."
+        ]
+      },
+      {
+        "q": "How do you set up the pins?",
+        "a": [
+          "In a tight group: 1 and 2 at the front, then 3, 10 and 4, then 5, 11, 12 and 6, and 7, 9 and 8 at the back. There is a picture on the [rules page](page:rules)."
+        ]
+      },
+      {
+        "q": "Where do the pins go after they fall?",
+        "a": [
+          "Fallen pins are stood up exactly where they landed. That is why the pins spread out during the game: only the first throw hits the tight starting group."
+        ]
+      },
+      {
+        "q": "How many players can play?",
+        "a": [
+          "Two or more players or teams. There is no upper limit, but with many players the waits get long, so it is often better to form teams."
+        ]
+      },
+      {
+        "q": "How long does a game take?",
+        "a": [
+          "Usually 15–30 minutes with two to four players. More players, more teams or a tense ending make it longer."
+        ]
+      },
+      {
+        "q": "What happens after three misses?",
+        "a": [
+          "In the official rules, three misses in a row put you out of the game. A common house rule is to drop to 0 points instead."
+        ]
+      },
+      {
+        "q": "How do you throw the mölkky?",
+        "a": [
+          "Underhand, from behind the throwing line, with your feet behind the line. How you hold the stick and whether it turns in the air is up to you."
+        ]
+      },
+      {
+        "q": "Is Mölkky suitable for children?",
+        "a": [
+          "Yes. Children and adults can play together on equal terms. A shorter throwing distance or a lower target, such as 30 points, keeps it fun for the youngest."
+        ]
+      },
+      {
+        "q": "Can you play Mölkky alone?",
+        "a": [
+          "You can practise alone, for example by trying to reach exactly 50 in as few throws as possible. [Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/) has a new practice puzzle every day."
+        ]
+      },
+      {
+        "q": "Is there an app for keeping score?",
+        "a": [
+          "Yes. **[Fifty – Mölkky Score Keeper](page:home)** is free: tap the pins that fell and it counts the points, handles going over 50 and the misses, and shows whose turn it is."
         ]
       }
     ]

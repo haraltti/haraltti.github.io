@@ -19,6 +19,7 @@ assets/apppages/                 shared stylesheet, language script and self-hos
 ```
 node _template/build.mjs          # all apps (or: node _template/build.mjs <slug>)
 node _template/check.mjs
+node _template/sitemap.mjs        # when pages were added
 ```
 
 ## Adding a new app
@@ -30,6 +31,20 @@ node _template/check.mjs
 
 The pages will be at `https://haraltti.github.io/<slug>/`, `…/privacy/` and `…/support/`
 (`/<lang>/` for the other languages), which are the URLs to give to the App Store and Google Play.
+
+## Guides, structured data, IndexNow and llms.txt
+
+- **Guides:** an app's content files may have `rules`, `scoring` and `faq`. Each is built (as
+  `rules/`, `scoring/`, `faq/`) only when every language has it, and needs its `ui.navRules`,
+  `ui.navScoring` or `ui.navFaq` label. `rules` is in the header; the others are in the footer and
+  linked from the rules page. `sections` pages are articles, `faq` pages are questions and answers.
+- **Structured data:** every page except the privacy policy gets schema.org JSON-LD from
+  `build.mjs` (the app on the home page, `FAQPage` on support and FAQ pages, `Article` on guides),
+  and the front page from `hub.mjs` (Organization and the app list). `check.mjs` validates it.
+- **IndexNow:** after a push, `node _template/indexnow.mjs` tells Bing (which ChatGPT and Copilot
+  search on) that the pages changed. The key file `<key>.txt` at the root must stay.
+- **llms.txt** at the root describes the site for AI assistants. It is written by hand: update it
+  when an app or a guide is added.
 
 ## Content files
 

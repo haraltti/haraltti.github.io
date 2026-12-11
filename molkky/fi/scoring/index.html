@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fi" data-lang="fi" data-default="false" data-alt='{"en":"/molkky/scoring/","fi":"/molkky/fi/scoring/","fr":"/molkky/fr/scoring/","es-MX":"/molkky/es-MX/scoring/"}'>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mölkyn pistelasku esimerkein: näin pisteet lasketaan</title>
+  <meta name="description" content="Näin mölkyn pisteet lasketaan esimerkein: yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän, tasan 50 voittaa ja yli menevä putoaa 25:een.">
+  <link rel="canonical" href="https://haraltti.github.io/molkky/fi/scoring/">
+  <link rel="alternate" hreflang="en" href="https://haraltti.github.io/molkky/scoring/">
+  <link rel="alternate" hreflang="fi" href="https://haraltti.github.io/molkky/fi/scoring/">
+  <link rel="alternate" hreflang="fr" href="https://haraltti.github.io/molkky/fr/scoring/">
+  <link rel="alternate" hreflang="es-MX" href="https://haraltti.github.io/molkky/es-MX/scoring/">
+  <link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/molkky/scoring/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fifty">
+  <meta property="og:title" content="Mölkyn pistelasku esimerkein: näin pisteet lasketaan">
+  <meta property="og:description" content="Näin mölkyn pisteet lasketaan esimerkein: yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän, tasan 50 voittaa ja yli menevä putoaa 25:een.">
+  <meta property="og:url" content="https://haraltti.github.io/molkky/fi/scoring/">
+  <meta property="og:image" content="https://haraltti.github.io/molkky/icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#1F4E79">
+  <link rel="icon" type="image/png" href="/molkky/icon.png">
+  <link rel="apple-touch-icon" href="/molkky/apple-touch-icon.png">
+  <link rel="preload" href="/assets/apppages/fonts/Barlow_500Medium.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/assets/apppages/apppages.css">
+  <style>:root{--primary:#1F4E79;--soft:#DCE7F2;--nalle-shirt:#1F4E79}@media (prefers-color-scheme:dark){:root{--primary:#2F6FB0;--soft:#1C2B3A;--nalle-shirt:#2F6FB0}}</style>
+  <script src="/assets/apppages/lang.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Mölkyn pistelasku esimerkein",
+  "description": "Näin mölkyn pisteet lasketaan esimerkein: yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän, tasan 50 voittaa ja yli menevä putoaa 25:een.",
+  "url": "https://haraltti.github.io/molkky/fi/scoring/",
+  "mainEntityOfPage": "https://haraltti.github.io/molkky/fi/scoring/",
+  "inLanguage": "fi",
+  "image": "https://haraltti.github.io/molkky/icon.png",
+  "dateModified": "2026-12-11",
+  "about": {
+    "@type": "Game",
+    "name": "Mölkky"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Haraltti Apps",
+    "url": "https://haraltti.github.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Haraltti Apps",
+    "url": "https://haraltti.github.io/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Siirry sisältöön</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/molkky/fi/"><img src="/molkky/icon.png" alt="" width="44" height="44"><span>Fifty</span></a>
+      <nav class="lang" aria-label="Kieli">
+        <a href="/molkky/scoring/" hreflang="en" lang="en" data-set-lang="en">English</a>
+        <a href="/molkky/fi/scoring/" hreflang="fi" lang="fi" data-set-lang="fi" aria-current="true">Suomi</a>
+        <a href="/molkky/fr/scoring/" hreflang="fr" lang="fr" data-set-lang="fr">Français</a>
+        <a href="/molkky/es-MX/scoring/" hreflang="es-MX" lang="es-MX" data-set-lang="es-MX">Español</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <nav class="nav" aria-label="Fifty">
+        <a href="/molkky/fi/">Etusivu</a>
+        <a href="/molkky/fi/privacy/">Tietosuojaseloste</a>
+        <a href="/molkky/fi/support/">Tuki</a>
+        <a href="/molkky/fi/rules/">Säännöt</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap doc">
+      <h1>Mölkyn pistelasku esimerkein</h1>
+      
+      <p>Mölkyn pistelaskussa on vain kaksi sääntöä, mutta ne tekevät pelistä yllättävän taktisen. Tässä on, miten pisteet lasketaan, ja esimerkkejä tilanteista, jotka tulevat vastaan joka pelissä.</p>
+      <section>
+      <h2>Kaksi pistesääntöä</h2>
+      
+      
+      <ul>
+        <li><strong>Yksi keila kaatuu:</strong> saat keilan numeron verran pisteitä. Pelkkä keila 12 tuo 12 pistettä.</li>
+        <li><strong>Kaksi tai useampi keila kaatuu:</strong> saat kaatuneiden keilojen määrän verran pisteitä numeroista riippumatta. Keilat 11 ja 12 yhdessä tuovat vain 2 pistettä.</li>
+        <li>Keila on kaatunut vasta, kun se on kokonaan maassa. Toisen keilan tai kapulan varaan nojaava keila ei kelpaa.</li>
+      </ul>
+      
+      
+    </section>
+    <section>
+      <h2>Esimerkkejä</h2>
+      
+      
+      <ul>
+        <li>Vain keila 7 kaatuu: <strong>7 pistettä</strong>.</li>
+        <li>Keilat 2, 5 ja 9 kaatuvat: <strong>3 pistettä</strong>.</li>
+        <li>Avausheitto hajottaa ryhmän ja 8 keilaa kaatuu: <strong>8 pistettä</strong>.</li>
+        <li>Keila 10 kaatuu mutta jää nojaamaan keilaan 4: <strong>0 pistettä</strong>, ja heitto on ohiheitto.</li>
+        <li>Keila 1 kaatuu maahan ja keila 6 jää nojalleen: <strong>1 piste</strong>, koska vain keila 1 lasketaan.</li>
+      </ul>
+      
+      
+    </section>
+    <section>
+      <h2>Tasan 50</h2>
+      <p>Voittaja on se pelaaja tai joukkue, joka pääsee ensimmäisenä tasan 50 pisteeseen. Jos menet yli, pisteesi putoavat 25:een ja peli jatkuu.</p>
+      
+      <ul>
+        <li>Sinulla on 44 ja kaadat keilan 6: <strong>50, voitit</strong>.</li>
+        <li>Sinulla on 44 ja kaadat keilan 9: 53 on yli 50, joten <strong>putoat 25:een</strong>.</li>
+        <li>Sinulla on 47 ja tarvitset 3: tähtää pelkkään keilaan 3 tai kaada tasan kolme keilaa.</li>
+        <li>Sinulla on 49 ja tarvitset 1: ainoa keino on pelkkä keila 1, joten kaikki muut heitot ovat riski.</li>
+      </ul>
+      
+      
+    </section>
+    <section>
+      <h2>Ohiheitot</h2>
+      
+      
+      <ul>
+        <li>Heitto, joka ei tuo pisteitä, on ohiheitto.</li>
+        <li>Kolme ohiheittoa peräkkäin, ja putoat pelistä. Jokainen pisteitä tuova heitto nollaa laskurin.</li>
+        <li>Heittoviivan yli astuminen on virhe: heitto ei tuo pisteitä ja lasketaan ohiheitoksi.</li>
+      </ul>
+      
+      
+    </section>
+    <section>
+      <h2>Pisteiden kirjaus paperille</h2>
+      <p>Kirjoita jokaisen pelaajan yhteispisteet jokaisen heiton jälkeen ja merkitse ohiheitto rastilla. Kolme rastia peräkkäin nimen kohdalla tarkoittaa, että pelaaja on pudonnut. Ympyröi tulos aina, kun joku putoaa 25:een, niin sen voi tarkistaa myöhemmin.</p>
+      
+      
+      
+      
+    </section>
+    <section>
+      <h2>Pistelaskusta seuraava taktiikka</h2>
+      
+      
+      <ul>
+        <li>Alussa kannattaa tähdätä ryhmään: monta keilaa kerralla on nopein tie ylöspäin.</li>
+        <li>Noin 35 pisteestä alkaen laske ennen jokaista heittoa, paljonko vielä tarvitset.</li>
+        <li>Vastustajan tarvitseman keilan kaataminen voi olla arvokkaampaa kuin muutama oma piste.</li>
+        <li>Kun takana on kaksi ohiheittoa, varma heitto lähellä olevaan keilaan on parempi kuin riskiheitto.</li>
+      </ul>
+      
+      
+    </section>
+      <section><p>Lue myös <a href="/molkky/fi/rules/">koko säännöt</a> tai <a href="/molkky/fi/faq/">kysymyksiä ja vastauksia</a>. Jos et halua laskea itse, <strong><a href="/molkky/fi/">Fifty – Mölkky-pistelaskuri</a></strong> laskee pisteet puolestasi, ja <strong><a href="https://haraltti.github.io/molkkygame/fi/" rel="noopener">Fifty – Mölkkypelillä</a></strong> voit harjoitella loppupeliä puhelimella.</p></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Alatunniste">
+      <a href="/molkky/fi/">Etusivu</a>
+      <a href="/molkky/fi/privacy/">Tietosuojaseloste</a>
+      <a href="/molkky/fi/support/">Tuki</a>
+      <a href="/molkky/fi/rules/">Säännöt</a>
+      <a href="/molkky/fi/scoring/">Pistelasku</a>
+      <a href="/molkky/fi/faq/">Kysymyksiä</a>
+      </nav>
+      <p>Yhteystiedot: <a href="mailto:haraltti.apps@gmail.com">haraltti.apps@gmail.com</a></p>
+      <p>© 2026 <a href="/">Haraltti Apps</a></p>
+      <p class="trademark">Mölkky is a trademark of Tactic Games. This app is not affiliated with Tactic Games.</p>
+    </div>
+  </footer>
+</body>
+</html>

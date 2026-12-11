@@ -229,6 +229,31 @@ function page(lang) {
   const verification =
     lang.code === 'en' ? '\n  <meta name="google-site-verification" content="BDCVcfU_uOb8fAYA-yDwdvN5z1jc4ykCGvjeMhq8YuM">' : '';
 
+  // Who publishes the apps, for search engines and AI assistants (schema.org JSON-LD).
+  const ld = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${SITE}/#org`,
+        name: 'Haraltti Apps',
+        url: `${SITE}/`,
+        logo: `${SITE}/molkkygame/icon.png`,
+        email: EMAIL,
+      },
+      { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'Haraltti Apps', url: `${SITE}/`, inLanguage: lang.code, publisher: { '@id': `${SITE}/#org` } },
+      {
+        '@type': 'ItemList',
+        name: 'Haraltti Apps',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'PumpSniper', url: `${SITE}/pumpsniper/` },
+          { '@type': 'ListItem', position: 2, name: t.game.name, url: `${SITE}/molkkygame/${appDir}` },
+          { '@type': 'ListItem', position: 3, name: t.counter.name, url: `${SITE}/molkky/${appDir}` },
+        ],
+      },
+    ],
+  }, null, 2).replace(/</g, '\\u003c');
+
   return `<!doctype html>
 <html lang="${lang.code}">
 <head>
@@ -251,6 +276,9 @@ ${alternates}
   <link rel="preload" href="/assets/apppages/fonts/Barlow_700Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/apppages/fonts/BarlowCondensed_800ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/assets/apppages/apppages.css">
+  <script type="application/ld+json">
+${ld}
+  </script>
   <!-- Made by _template/hub.mjs: edit the texts there, not here. PumpSniper comes first, because
        its store pages link to this address. -->
   <style>

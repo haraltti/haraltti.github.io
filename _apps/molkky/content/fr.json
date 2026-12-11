@@ -1,6 +1,7 @@
 {
   "htmlLang": "fr",
   "label": "Français",
+  "storeName": "Fifty – Mölkky compteur",
   "ui": {
     "skip": "Aller au contenu",
     "languageLabel": "Langue",
@@ -17,7 +18,9 @@
     "appStore": "App Store",
     "googlePlay": "Google Play",
     "mascotAlt": "Nalle, l’ours, lance le mölkky par en dessous",
-    "navRules": "Règles"
+    "navRules": "Règles",
+    "navScoring": "Points",
+    "navFaq": "FAQ"
   },
   "home": {
     "title": "Fifty – Mölkky compteur",
@@ -341,7 +344,157 @@
         "h": "Compter les points et s’entraîner",
         "p": [
           "**[Fifty – Mölkky compteur](page:home)** tient le score au jardin : touchez les quilles tombées, et l’appli compte les points, vous ramène à 25, suit les lancers manqués et indique à qui c’est le tour. Elle gère aussi les variantes ci-dessus.",
-          "**[Fifty – Mölkky jeu](https://haraltti.github.io/molkkygame/fr/)** vous permet de vous entraîner sur votre téléphone, avec un nouveau défi chaque jour. Vous pouvez aussi [y jouer dans le navigateur](https://haraltti.github.io/molkkygame/play/fr/)."
+          "**[Fifty – Mölkky jeu](https://haraltti.github.io/molkkygame/fr/)** vous permet de vous entraîner sur votre téléphone, avec un nouveau défi chaque jour. Vous pouvez aussi [y jouer dans le navigateur](https://haraltti.github.io/molkkygame/play/fr/).",
+          "Pour aller plus loin : [compter les points, avec des exemples](page:scoring) et [questions fréquentes sur le Mölkky](page:faq)."
+        ]
+      }
+    ]
+  },
+  "scoring": {
+    "title": "Compter les points au Mölkky, avec des exemples",
+    "description": "Comment se comptent les points au Mölkky, avec des exemples : une quille rapporte son numéro, plusieurs quilles leur nombre, 50 pile gagne et au-delà on retombe à 25.",
+    "heading": "Compter les points au Mölkky",
+    "updated": "2026-12-11",
+    "intro": [
+      "Le comptage des points au Mölkky tient en deux règles, mais elles rendent le jeu étonnamment tactique. Voici comment compter, avec des exemples que l’on rencontre à chaque partie."
+    ],
+    "sections": [
+      {
+        "h": "Les deux règles de comptage",
+        "ul": [
+          "**Une seule quille tombée :** vous marquez son numéro. La quille 12 seule rapporte 12 points.",
+          "**Deux quilles ou plus :** vous marquez le nombre de quilles tombées, quels que soient leurs numéros. Les quilles 11 et 12 ensemble ne rapportent que 2 points.",
+          "Une quille ne compte que si elle est entièrement couchée au sol. Une quille appuyée sur une autre quille ou sur le mölkky ne compte pas."
+        ]
+      },
+      {
+        "h": "Exemples",
+        "ul": [
+          "Seule la quille 7 tombe : **7 points**.",
+          "Les quilles 2, 5 et 9 tombent : **3 points**.",
+          "Le premier lancer disperse le groupe et 8 quilles tombent : **8 points**.",
+          "La quille 10 tombe mais reste appuyée sur la quille 4 : **0 point**, et le lancer compte comme manqué.",
+          "La quille 1 est couchée et la quille 6 reste appuyée : **1 point**, car seule la quille 1 compte."
+        ]
+      },
+      {
+        "h": "Atteindre 50 pile",
+        "p": [
+          "Le gagnant est le premier joueur ou la première équipe à atteindre exactement 50 points. Au-delà, le score retombe à 25 et la partie continue."
+        ],
+        "ul": [
+          "Vous avez 44 et faites tomber la quille 6 : **50, vous gagnez**.",
+          "Vous avez 44 et faites tomber la quille 9 : 53 dépasse 50, **vous retombez à 25**.",
+          "Vous avez 47 et il vous faut 3 : visez la quille 3 seule, ou faites tomber exactement trois quilles.",
+          "Vous avez 49 et il vous faut 1 : seule la quille 1 convient, chaque autre lancer est un risque."
+        ]
+      },
+      {
+        "h": "Lancers manqués",
+        "ul": [
+          "Un lancer qui ne rapporte aucun point est un lancer manqué.",
+          "Trois lancers manqués de suite et vous êtes éliminé. Tout lancer qui marque remet le compteur à zéro.",
+          "Mordre la ligne de lancer est une faute : le lancer ne rapporte rien et compte comme manqué."
+        ]
+      },
+      {
+        "h": "Noter les points sur papier",
+        "p": [
+          "Notez le total de chaque joueur après chaque lancer et marquez un lancer manqué d’une croix. Trois croix de suite à côté d’un nom : ce joueur est éliminé. Entourez le score chaque fois que quelqu’un retombe à 25, pour pouvoir vérifier plus tard."
+        ]
+      },
+      {
+        "h": "La tactique qui en découle",
+        "ul": [
+          "Au début, visez le groupe : beaucoup de quilles d’un coup, c’est le plus rapide pour monter.",
+          "À partir de 35 points environ, comptez avant chaque lancer ce qu’il vous manque.",
+          "Faire tomber la quille dont l’adversaire a besoin peut valoir plus que quelques points pour vous.",
+          "Avec deux lancers manqués, un lancer sûr sur une quille proche vaut mieux qu’un coup risqué."
+        ]
+      }
+    ],
+    "outro": [
+      "Lisez aussi les [règles complètes](page:rules) ou les [questions fréquentes](page:faq). Pour ne pas compter vous-même, **[Fifty – Mölkky compteur](page:home)** compte les points pour vous, et **[Fifty – Mölkky jeu](https://haraltti.github.io/molkkygame/fr/)** vous permet de vous entraîner aux fins de partie sur votre téléphone."
+    ]
+  },
+  "faq": {
+    "title": "Mölkky : questions fréquentes sur les règles",
+    "description": "Réponses aux questions courantes sur le Mölkky : dépasser 50, quilles appuyées, distance de lancer, nombre de joueurs, durée d’une partie et jeu avec les enfants.",
+    "heading": "Mölkky : questions fréquentes",
+    "intro": [
+      "Des réponses courtes aux questions qui reviennent le plus souvent au jardin. Les [règles complètes](page:rules) et le [comptage des points](page:scoring) ont leur propre page."
+    ],
+    "faq": [
+      {
+        "q": "Que se passe-t-il si on dépasse 50 ?",
+        "a": [
+          "Le score retombe à 25 et la partie continue. Certains groupes choisissent une autre pénalité, par exemple retomber à 0."
+        ]
+      },
+      {
+        "q": "Une quille appuyée sur une autre compte-t-elle ?",
+        "a": [
+          "Non. Une quille n’est tombée que si elle est entièrement couchée au sol. Une quille appuyée sur une autre quille, une pierre ou le mölkky est toujours debout."
+        ]
+      },
+      {
+        "q": "À quelle distance lance-t-on ?",
+        "a": [
+          "En général à 3 ou 4 mètres des quilles. Avec des enfants ou des débutants, on peut convenir d’une distance plus courte."
+        ]
+      },
+      {
+        "q": "Comment place-t-on les quilles ?",
+        "a": [
+          "En groupe serré : 1 et 2 devant, puis 3, 10 et 4, puis 5, 11, 12 et 6, et 7, 9 et 8 au fond. Un schéma se trouve sur la [page des règles](page:rules)."
+        ]
+      },
+      {
+        "q": "Où remet-on les quilles tombées ?",
+        "a": [
+          "On les relève exactement là où elles sont tombées. C’est pourquoi les quilles s’éparpillent pendant la partie : seul le premier lancer touche le groupe serré de départ."
+        ]
+      },
+      {
+        "q": "Combien de joueurs peuvent jouer ?",
+        "a": [
+          "Deux joueurs ou équipes ou plus. Il n’y a pas de limite, mais à beaucoup l’attente devient longue : mieux vaut alors former des équipes."
+        ]
+      },
+      {
+        "q": "Combien de temps dure une partie ?",
+        "a": [
+          "En général 15 à 30 minutes à deux, trois ou quatre joueurs. Plus de joueurs ou d’équipes, ou une fin serrée, allongent la partie."
+        ]
+      },
+      {
+        "q": "Que se passe-t-il après trois lancers manqués ?",
+        "a": [
+          "Selon les règles officielles, trois lancers manqués de suite éliminent le joueur. Une variante courante consiste plutôt à retomber à 0 point."
+        ]
+      },
+      {
+        "q": "Comment lance-t-on le mölkky ?",
+        "a": [
+          "Par en dessous, depuis l’arrière de la ligne de lancer, les pieds derrière la ligne. La prise et la rotation du bâton en l’air sont libres."
+        ]
+      },
+      {
+        "q": "Le Mölkky convient-il aux enfants ?",
+        "a": [
+          "Oui. Enfants et adultes jouent ensemble à égalité. Une distance plus courte ou un objectif plus bas, par exemple 30 points, garde le jeu amusant pour les plus petits."
+        ]
+      },
+      {
+        "q": "Peut-on jouer au Mölkky seul ?",
+        "a": [
+          "On peut s’entraîner seul, par exemple en essayant d’atteindre 50 pile en le moins de lancers possible. [Fifty – Mölkky jeu](https://haraltti.github.io/molkkygame/fr/) propose un nouveau défi d’entraînement chaque jour."
+        ]
+      },
+      {
+        "q": "Existe-t-il une appli pour compter les points ?",
+        "a": [
+          "Oui. **[Fifty – Mölkky compteur](page:home)** est gratuite : touchez les quilles tombées et elle compte les points, gère le dépassement de 50 et les lancers manqués, et indique à qui c’est le tour."
         ]
       }
     ]

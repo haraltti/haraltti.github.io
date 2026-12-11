@@ -16,13 +16,20 @@ const PAGES = [
   { id: 'home', path: '' },
   { id: 'privacy', path: 'privacy/' },
   { id: 'support', path: 'support/' },
-  // Optional: built only for an app whose every content file has "rules" (and "ui.navRules").
-  { id: 'rules', path: 'rules/' },
+  // Optional guides: built only for an app whose every content file has that key (and its
+  // "ui.nav…" label). Guides without nav: true are linked from the footer and from other pages.
+  { id: 'rules', path: 'rules/', optional: true, nav: true },
+  { id: 'scoring', path: 'scoring/', optional: true },
+  { id: 'faq', path: 'faq/', optional: true },
 ];
+const PAGE_IDS = PAGES.map((p) => p.id).join('|');
 
-/** The pages an app has: the rules page only when all its languages have one. */
-const pagesFor = (langs) => PAGES.filter((p) => p.id !== 'rules' || Object.values(langs).every((l) => l.rules));
-const navLabel = (ui, id) => ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules })[id];
+/** The pages an app has: an optional page only when all its languages have one. */
+const pagesFor = (langs) => PAGES.filter((p) => !p.optional || Object.values(langs).every((l) => l[p.id]));
+const navLabel = (ui, id) =>
+  ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules, scoring: ui.navScoring, faq: ui.navFaq })[id];
+/** The pages in the header: the fixed ones and the guides marked nav: true. */
+const inNav = (p) => !p.optional || p.nav;
 
 const read = (...p) => fs.readFileSync(path.join(root, ...p), 'utf8');
 const write = (file, text) => {
@@ -42,7 +49,7 @@ function inline(text, ctx) {
     `<a href="${url}" rel="noopener">${label}</a>`,
   );
   // [text](page:privacy) links to another page of the same app, in the same language
-  out = out.replace(/\[([^\]]+)\]\(page:(home|privacy|support|rules)\)/g, (_, label, id) =>
+  out = out.replace(new RegExp(`\\[([^\\]]+)\\]\\(page:(${PAGE_IDS})\\)`, 'g'), (_, label, id) =>
     `<a href="${pageUrl(ctx.app, ctx.code, PAGES.find((p) => p.id === id))}">${label}</a>`,
   );
   out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
@@ -141,7 +148,7 @@ function header(ctx, page) {
       return `<a href="${pageUrl(app, c, page)}" hreflang="${langs[c].htmlLang}" lang="${langs[c].htmlLang}" data-set-lang="${c}"${current}>${escapeHtml(langs[c].label)}</a>`;
     })
     .join('\n        ');
-  const nav = pagesFor(langs).map((p) => {
+  const nav = pagesFor(langs).filter(inNav).map((p) => {
     const label = navLabel(ui, p.id);
     const current = p.id === page.id ? ' aria-current="page"' : '';
     return `<a href="${pageUrl(app, code, p)}"${current}>${escapeHtml(label)}</a>`;
@@ -237,7 +244,7 @@ function docMain(ctx, page) {
   const colon = lang.htmlLang.startsWith('fr') ? ' :' : ':';
   const meta = page.id === 'privacy' ? `<p class="meta">${escapeHtml(ui.updated)}${colon} ${escapeHtml(ui.updatedDate)}</p>` : '';
   let body = '';
-  if (page.id === 'privacy' || page.id === 'rules') {
+  if (d.sections) {
     body = d.sections
       .map((s) => `<section>
       <h2>${escapeHtml(s.h)}</h2>
@@ -259,17 +266,18 @@ function docMain(ctx, page) {
         </div>
       </details>`)
         .join('\n      ')}
-    </section>
+    </section>${d.contactTitle ? `
     <section>
       <h2>${escapeHtml(d.contactTitle)}</h2>
       ${paragraphs(d.contactText, ctx)}
-    </section>`;
+    </section>` : ''}`;
   }
   return `<div class="wrap doc">
       <h1>${escapeHtml(d.heading)}</h1>
       ${meta}
       ${paragraphs(d.intro, ctx)}
       ${body}
+      ${d.outro ? `<section>${paragraphs(d.outro, ctx)}</section>` : ''}
     </div>`;
 }
 
@@ -284,6 +292,76 @@ function formation(alt) {
   return `<figure class="formation"><svg viewBox="0 0 260 200" role="img" aria-label="${escapeHtml(alt)}">${pins.join('')}</svg></figure>`;
 }
 
+// ---- structured data (schema.org JSON-LD) ----
+
+/** The content markup as plain text, for structured data. */
+function plain(text, ctx) {
+  return text
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\{email\}/g, ctx.app.contactEmail)
+    .replace(/\{app\}/g, appName(ctx));
+}
+
+const PUBLISHER = { '@type': 'Organization', name: 'Haraltti Apps', url: `${SITE}/` };
+
+/** What the page is, for search engines and AI assistants: the app on the home page, questions and
+    answers on the support and FAQ pages, an article on the guides. */
+function structuredData(ctx, page, meta) {
+  const { app, lang, code } = ctx;
+  const url = SITE + pageUrl(app, code, page);
+  const d = lang[page.id];
+  let data;
+  if (page.id === 'home') {
+    const stores = Object.values(app.stores ?? {}).filter(Boolean);
+    data = {
+      '@type': 'MobileApplication',
+      // The full store name where the content has one ("Fifty – Mölkky Score Keeper")
+      name: lang.storeName ?? appName(ctx),
+      description: meta.description,
+      url,
+      image: `${SITE}/${app.slug}/${app.icon}`,
+      applicationCategory: app.category,
+      operatingSystem: 'iOS, Android',
+      inLanguage: app.languages.map((c) => ctx.langs[c].htmlLang),
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+      author: PUBLISHER,
+      publisher: PUBLISHER,
+      ...(stores.length ? { sameAs: stores, installUrl: stores[0] } : {}),
+    };
+  } else if (d.faq) {
+    data = {
+      '@type': 'FAQPage',
+      name: meta.title,
+      url,
+      inLanguage: lang.htmlLang,
+      mainEntity: d.faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: [...f.a, ...(f.ul ?? [])].map((t) => plain(t, ctx)).join(' ') },
+      })),
+    };
+  } else if (page.id !== 'privacy') {
+    data = {
+      '@type': 'Article',
+      headline: d.heading,
+      description: meta.description,
+      url,
+      mainEntityOfPage: url,
+      inLanguage: lang.htmlLang,
+      image: `${SITE}/${app.slug}/${app.icon}`,
+      ...(d.updated ? { dateModified: d.updated } : {}),
+      about: { '@type': 'Game', name: 'Mölkky' },
+      author: PUBLISHER,
+      publisher: PUBLISHER,
+    };
+  } else {
+    return '';
+  }
+  const json = JSON.stringify({ '@context': 'https://schema.org', ...data }, null, 2).replace(/</g, '\\u003c');
+  return `\n  <script type="application/ld+json">\n${json}\n  </script>`;
+}
+
 function renderPage(ctx, page) {
   const { app, lang, code, langs } = ctx;
   const meta = page.id === 'home'
@@ -294,7 +372,7 @@ function renderPage(ctx, page) {
   return `<!doctype html>
 <html lang="${lang.htmlLang}" data-lang="${code}" data-default="${isDefault}" data-alt='${JSON.stringify(alt)}'>
 <head>
-  ${head(ctx, page, meta)}
+  ${head(ctx, page, meta)}${structuredData(ctx, page, meta)}
 </head>
 <body>
   <a class="skip" href="#main">${escapeHtml(lang.ui.skip)}</a>

@@ -1,0 +1,31 @@
+# Haraltti Apps
+
+> Small, free mobile apps by Haraltti Apps, an independent developer in Finland. Two apps for Mölkky, the Finnish throwing game (a throwing game and a score keeper), and PumpSniper, a real-time scanner for new pump.fun tokens on Solana. All apps are on the App Store and Google Play, need no account and show ads.
+
+## Mölkky apps
+
+- [Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/): a throwing game with the rules of Mölkky for iPhone and Android. Drag to throw the stick at twelve numbered pins and land on exactly 50. A new daily puzzle, the same for everyone; practice puzzles; a full game for 1–4 players on one phone; challenge a friend with a link. English, Finnish, French and Spanish.
+- [Play Fifty – Mölkky Game in the browser](https://haraltti.github.io/molkkygame/play/): the same game on the web, free, no download.
+- [Fifty – Mölkky Score Keeper](https://haraltti.github.io/molkky/): a score keeper for real Mölkky games in the garden. Tap the pins that fell and it counts the points, drops a player who goes over 50 back to 25, tracks three misses in a row and shows whose turn it is. Supports house rules and teams. Works offline. English, Finnish, French and Spanish.
+
+## Mölkky rules
+
+- [Mölkky rules](https://haraltti.github.io/molkky/rules/): equipment, the starting formation of the 12 pins, throwing, scoring, exactly 50, misses, fouls, common house rules and tips.
+- [Mölkky scoring with examples](https://haraltti.github.io/molkky/scoring/): one pin scores its number, two or more pins score the number of pins, exactly 50 wins, over 50 drops to 25, with worked examples.
+- [Mölkky questions and answers](https://haraltti.github.io/molkky/faq/): going over 50, leaning pins, throwing distance, number of players, game length, playing with children.
+- The same guides in Finnish, French and Spanish: [/molkky/fi/rules/](https://haraltti.github.io/molkky/fi/rules/), [/molkky/fr/rules/](https://haraltti.github.io/molkky/fr/rules/), [/molkky/es-MX/rules/](https://haraltti.github.io/molkky/es-MX/rules/) (and scoring/, faq/ in each).
+
+## PumpSniper
+
+- [PumpSniper](https://haraltti.github.io/pumpsniper/): real-time scanner for new pump.fun tokens on Solana for iPhone and Android. Star ratings, risk warnings on common red flags, creator history, push alerts and live market cap charts. No wallet connection and no trading; nothing in the app is financial advice. English and Finnish.
+
+## Store links
+
+- Fifty – Mölkky Game: [App Store](https://apps.apple.com/app/id6821687734), [Google Play](https://play.google.com/store/apps/details?id=com.haraltti.molkkygame)
+- Fifty – Mölkky Score Keeper: [App Store](https://apps.apple.com/app/id6818517936), [Google Play](https://play.google.com/store/apps/details?id=com.haraltti.fifty)
+- PumpSniper: [App Store](https://apps.apple.com/app/id6763744786), [Google Play](https://play.google.com/store/apps/details?id=com.haraltti.pumpsniper)
+
+## Notes
+
+- Mölkky is a trademark of Tactic Games. These apps are not affiliated with Tactic Games.
+- Contact: haraltti.apps@gmail.com

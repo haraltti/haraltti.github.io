@@ -2,7 +2,7 @@
 //  - every page exists in every language and links to its translations
 //  - the trademark note, contact e-mail and required privacy topics are present
 //  - all internal links and assets exist, and nothing is loaded from other websites
-//  - one <h1> per page, images have alt text
+//  - one <h1> per page, images have alt text, structured data is valid JSON
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,15 +18,17 @@ const apps = fs
   .map((e) => e.name);
 
 const PAGES = ['', 'privacy/', 'support/'];
+const OPTIONAL = ['rules', 'scoring', 'faq'];
 // Words that must appear on every language's privacy page
 const PRIVACY_MUST = ['AdMob', 'UMP', 'policies.google.com/privacy', '13', 'expo.dev/privacy'];
 
 for (const slug of apps) {
   const app = JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'app.json'), 'utf8'));
-  // The rules page is optional: checked in every language when the app's content has one
-  const hasRules = app.languages.every((c) => JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'content', `${c}.json`), 'utf8')).rules);
+  // The guides (rules, scoring, FAQ) are optional: checked in every language when the app's content has them
+  const contents = app.languages.map((c) => JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'content', `${c}.json`), 'utf8')));
+  const guides = OPTIONAL.filter((id) => contents.every((c) => c[id])).map((id) => `${id}/`);
   for (const code of app.languages) {
-    for (const p of hasRules ? [...PAGES, 'rules/'] : PAGES) {
+    for (const p of [...PAGES, ...guides]) {
       const rel = (code === app.defaultLanguage ? `${slug}/` : `${slug}/${code}/`) + p;
       const file = path.join(root, rel, 'index.html');
       const label = `${rel}index.html`;
@@ -43,6 +45,16 @@ for (const slug of apps) {
       if ((html.match(/<h1[ >]/g) ?? []).length !== 1) fail(`${label}: needs exactly one <h1>`);
       if (!/<html lang="[^"]+"/.test(html)) fail(`${label}: no lang attribute`);
       if (!html.includes('rel="canonical"')) fail(`${label}: no canonical link`);
+      // Structured data must be valid JSON with a schema.org type
+      for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+        try {
+          const data = JSON.parse(m[1]);
+          if (data['@context'] !== 'https://schema.org' || !(data['@type'] || data['@graph'])) fail(`${label}: structured data without schema.org type`);
+        } catch {
+          fail(`${label}: structured data is not valid JSON`);
+        }
+      }
+      if (p !== 'privacy/' && !html.includes('application/ld+json')) fail(`${label}: no structured data`);
       for (const c of app.languages) {
         const tag = JSON.parse(fs.readFileSync(path.join(root, '_apps', slug, 'content', `${c}.json`), 'utf8')).htmlLang;
         if (!html.includes(`hreflang="${tag}"`)) fail(`${label}: no hreflang for ${c}`);
