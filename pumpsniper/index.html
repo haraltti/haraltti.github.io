@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PumpSniper — Track new Solana tokens in real time</title>
-  <meta name="description" content="PumpSniper tracks new Solana tokens in real time. Free iOS and Android app.">
+  <meta name="description" content="PumpSniper is a free real-time scanner for new pump.fun tokens on Solana: star ratings, risk warnings on common red flags, push alerts and live market cap charts. No wallet, no trading.">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="PumpSniper">
@@ -81,9 +81,8 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
       text-align: center;
-      padding: 48px 24px;
+      padding: 48px 24px 24px;
       position: relative;
       z-index: 1;
     }
@@ -175,6 +174,45 @@
     .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
     .hub-link:hover { color: var(--text); border-color: var(--border); }
 
+    /* ---- content below the hero ---- */
+    .hero { display: flex; flex-direction: column; align-items: center; padding-top: 6vh; }
+    .section { width: 100%; max-width: 920px; margin: 0 auto 72px; text-align: left; }
+    .section h2 {
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -0.3px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    .section h2 .star { color: var(--gold-bright); }
+    .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .shots figure { margin: 0; }
+    .shots img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--border); }
+    .shots figcaption { font-size: 14px; color: var(--sub); line-height: 1.5; margin-top: 10px; text-align: center; }
+    .features { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .features li { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; }
+    .features h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .features p, .plain p, .faq p { font-size: 15px; color: #b5b5b5; line-height: 1.65; }
+    .plain { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px 26px; }
+    .plain ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .plain li {
+      font-family: 'Space Mono', monospace;
+      font-size: 13px;
+      color: var(--gold-bright);
+      border: 1px solid rgba(186, 117, 23, 0.45);
+      border-radius: 999px;
+      padding: 4px 12px;
+    }
+    .plain p + p { margin-top: 10px; }
+    .faq { border-top: 1px solid var(--border); }
+    .faq div { border-bottom: 1px solid var(--border); padding: 18px 4px; }
+    .faq h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .section a { color: var(--gold-bright); }
+    @media (max-width: 640px) {
+      .shots { grid-template-columns: 1fr; max-width: 300px; margin: 0 auto; }
+    }
+
     footer {
       position: relative;
       z-index: 1;
@@ -236,9 +274,10 @@
   <nav class="hub-top" aria-label="Haraltti Apps"><a class="hub-link" href="https://haraltti.github.io/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a></nav>
 
   <main>
+    <div class="hero">
     <img class="icon" src="icon.png" alt="PumpSniper icon">
     <h1 class="wordmark">PumpSniper</h1>
-    <p class="tagline">Track new Solana tokens in real time.</p>
+    <p class="tagline">Track new pump.fun tokens on Solana in real time, with a risk warning on every launch.</p>
 
     <div class="badges">
       <a class="badge" href="https://apps.apple.com/app/id6763744786" aria-label="Download on the App Store">
@@ -250,6 +289,62 @@
         <span class="badge-text"><span class="small">GET IT ON</span><span class="big">Google Play</span></span>
       </a>
     </div>
+    </div>
+
+    <section class="section" aria-labelledby="shots">
+      <h2 id="shots">Inside the app</h2>
+      <div class="shots">
+        <figure>
+          <img src="shot-1.jpg" alt="PumpSniper token list with star ratings and risk badges" width="540" height="1173" loading="lazy">
+          <figcaption>Every new token in one live list, rated the moment it launches.</figcaption>
+        </figure>
+        <figure>
+          <img src="shot-2.jpg" alt="A token page with risk warnings and a market cap chart" width="540" height="1173" loading="lazy">
+          <figcaption>Risk warnings and the market cap chart on each token.</figcaption>
+        </figure>
+        <figure>
+          <img src="shot-4.jpg" alt="Notification settings in PumpSniper" width="540" height="1173" loading="lazy">
+          <figcaption>Push alerts when a strong signal appears.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features">
+      <h2 id="features">What PumpSniper does</h2>
+      <ul class="features">
+        <li><h3>Risk warnings</h3><p>Common warning signs are flagged right on the token: the creator bought a large share of the supply, mass-produced token series, a sharp dump after launch, fading momentum and unreliable price data. Hide flagged tokens with one switch.</p></li>
+        <li><h3>Real-time token feed</h3><p>New pump.fun tokens appear the moment they launch, with market cap, holders, social links and creator data in one live list.</p></li>
+        <li><h3>Star ratings</h3><p>Every token gets one to three stars based on how strong its early activity looks. A starting point for your own research, not a recommendation to buy.</p></li>
+        <li><h3>Push alerts</h3><p>Get notified the moment a strong signal appears, and choose which alerts, sounds and token ages you care about.</p></li>
+        <li><h3>Live market cap charts</h3><p>Follow the market cap in real time and see how a token is doing right now, and when it peaked.</p></li>
+        <li><h3>Creator history, favorites and notes</h3><p>See how many tokens a creator has launched and how many graduated. Save tokens, add notes and keep tracking them after they leave the list.</p></li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="plain">
+      <h2 id="plain">Just data</h2>
+      <div class="plain">
+        <ul>
+          <li>No wallet connection</li>
+          <li>No trading</li>
+          <li>No account</li>
+          <li>Free</li>
+        </ul>
+        <p>PumpSniper reads public data about new tokens and shows it to you. It never asks for your wallet or keys, and it cannot buy or sell anything.</p>
+        <p>Most new tokens lose their value quickly. Ratings, badges and warnings are based on public blockchain data and past activity, and nothing in the app is financial advice. Always do your own research.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <h2 id="faq">Questions</h2>
+      <div class="faq">
+        <div><h3>Is PumpSniper free?</h3><p>Yes. The app is free and shows ads.</p></div>
+        <div><h3>Do I need a wallet or an account?</h3><p>No. There is no sign-up, and the app never connects to a wallet.</p></div>
+        <div><h3>Can I trade in the app?</h3><p>No. PumpSniper only shows data. To trade, you use your own wallet or exchange, at your own risk.</p></div>
+        <div><h3>Which languages and devices?</h3><p>English and Finnish, on iPhone, iPad and Android.</p></div>
+        <div><h3>Something else?</h3><p>See the <a href="https://haraltti.github.io/pumpsniper-support/">support page</a> or the <a href="https://haraltti.github.io/pumpsniper-privacy/">privacy policy</a>.</p></div>
+      </div>
+    </section>
   </main>
 
   <footer>
