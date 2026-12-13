@@ -48,6 +48,10 @@
         "text": "Exactamente 50 gana, pasarte de 50 te regresa a 25 y tres fallos seguidos te sacan del juego. Deshaz cualquier tiro, incluso después de ganar."
       },
       {
+        "title": "Sigue por los lugares",
+        "text": "Cuando alguien gana, los demás pueden seguir por el 2.º y el 3.er lugar. Al final hay un podio con oro, plata y bronce."
+      },
+      {
         "title": "“¿Qué necesitas?”",
         "text": "Mira siempre cuántos puntos le faltan al jugador para ganar y cómo conseguirlos con un solo bolo o con varios."
       },
@@ -212,7 +216,8 @@
         "ul": [
           "el puntaje objetivo (de 20 a 100),",
           "si pasarte te regresa a un puntaje anterior y a cuál,",
-          "el límite de fallos (de 2 a 5, o desactivado) y qué pasa al llegar a él (queda fuera del juego o su puntaje vuelve a cero),",
+          "el límite de fallos (de 2 a 5, o desactivado) y qué pasa al llegar a él (queda fuera del juego, puntaje a cero, puntaje a la mitad o −15 puntos),",
+          "el alcance: un tiro que deja exactamente los mismos puntos que otro jugador hace que ese jugador baje a 0 o a 25,",
           "el orden de inicio y el orden de inicio de la revancha.",
           "Las reglas oficiales vienen preseleccionadas y la app recuerda las últimas reglas que usaste."
         ]
@@ -337,6 +342,9 @@
           "Pasarse de la meta baja el puntaje a 0, o a otro número distinto de 25.",
           "Tres fallos seguidos bajan el puntaje a 0 en lugar de eliminar al jugador.",
           "Sin límite de fallos, para que nadie quede fuera antes de tiempo.",
+          "Tres fallos reducen los puntos a la mitad o quitan 15 puntos.",
+          "Alcance: un tiro que deja exactamente los mismos puntos que otro jugador lo regresa a 0 (en Francia se llama “50 Zap”).",
+          "Seguir jugando después del ganador hasta decidir también el 2.º y el 3.er lugar.",
           "Una distancia de lanzamiento más corta para los niños."
         ]
       },
@@ -486,7 +494,7 @@
       {
         "q": "¿Qué pasa después de tres fallos?",
         "a": [
-          "Según las reglas oficiales, tres fallos seguidos te dejan fuera del juego. Una variante común es regresar a 0 puntos en lugar de quedar fuera."
+          "Según las reglas oficiales, tres fallos seguidos te dejan fuera del juego. Una variante común es regresar a 0 puntos en lugar de quedar fuera. Otras opciones son reducir los puntos a la mitad o quitar 15 puntos."
         ]
       },
       {
@@ -535,7 +543,8 @@
           "**Fallos:** tres fallos seguidos sacan al jugador del juego.",
           "**Turnos:** la app siempre muestra a quién le toca.",
           "**Corregir errores:** deshaz cualquier tiro mal anotado, incluso después de ganar.",
-          "**Historial y estadísticas:** las partidas terminadas se guardan, y cada jugador tiene sus propias estadísticas."
+          "**Historial y estadísticas:** las partidas terminadas se guardan, y cada jugador tiene sus propias estadísticas.",
+          "**Seguir jugando y podio:** después del ganador, los demás pueden jugar por el 2.º y el 3.er lugar, y la partida termina con un podio."
         ],
         "after": [
           "Las reglas con ejemplos: [Cómo se cuentan los puntos](page:scoring)."
@@ -555,7 +564,7 @@
         "h": "Equipos y reglas propias",
         "p": [
           "En el juego por equipos, los jugadores de cada equipo tiran por turnos, y los puntos y los fallos son del equipo. Los equipos se pueden sortear y ponerles nombre.",
-          "Si tu grupo juega a su manera, puedes cambiar los puntos para ganar, los puntos a los que regresa quien se pasa, el límite de fallos y si al llegar a él el jugador sale del juego o sus puntos regresan a cero. También puedes elegir el orden de salida y el orden de la revancha."
+          "Si tu grupo juega a su manera, puedes cambiar los puntos para ganar, los puntos a los que regresa quien se pasa, el límite de fallos y qué pasa al llegar a él: el jugador sale del juego, o sus puntos vuelven a cero, se reducen a la mitad o pierden 15. También está el alcance: un tiro que deja exactamente los mismos puntos que otro jugador hace que ese jugador baje a 0 o a 25. También puedes elegir el orden de salida y el orden de la revancha."
         ]
       },
       {

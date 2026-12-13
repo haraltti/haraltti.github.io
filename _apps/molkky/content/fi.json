@@ -48,6 +48,10 @@
         "text": "Tasan 50 voittaa, yli 50 pudottaa 25:een ja kolme ohiheittoa putoaa pelistä. Voit kumota minkä tahansa heiton, myös voiton jälkeen."
       },
       {
+        "title": "Jatka sijoista",
+        "text": "Kun joku voittaa, muut voivat jatkaa peliä 2. ja 3. sijasta. Lopuksi palkintokoroke kulta-, hopea- ja pronssisijoineen."
+      },
+      {
         "title": "”Mitä tarvitset?”",
         "text": "Näet aina, montako pistettä pelaajalta puuttuu voittoon ja miten ne saa yhdellä keilalla tai usealla."
       },
@@ -212,7 +216,8 @@
         "ul": [
           "tavoitepisteet (20–100),",
           "putoaako yli menevä takaisin ja mihin pisteisiin,",
-          "ohiheittorajan (2–5 tai pois) ja mitä rajan täyttyessä tapahtuu (putoaa pelistä tai pisteet nollaan),",
+          "ohiheittorajan (2–5 tai pois) ja mitä rajan täyttyessä tapahtuu (putoaa pelistä, pisteet nollaan, pisteet puoleen tai −15 pistettä),",
+          "kiinnioton: jos heitto vie tasan toisen pelaajan pisteisiin, toisen pisteet putoavat nollaan tai 25:een,",
           "aloitusjärjestyksen sekä uusinnan aloitusjärjestyksen.",
           "Viralliset säännöt ovat valmiiksi valittuina, ja appi muistaa viimeksi käyttämäsi säännöt."
         ]
@@ -337,6 +342,9 @@
           "Tavoitteen ylittäminen pudottaa pisteet nollaan tai johonkin muuhun lukuun kuin 25:een.",
           "Kolme ohiheittoa peräkkäin pudottaa pisteet nollaan sen sijaan, että pelaaja putoaa pelistä.",
           "Ei ohiheittorajaa lainkaan, jolloin kukaan ei putoa pelistä kesken.",
+          "Kolme ohiheittoa puolittaa pisteet tai vie niistä 15 pistettä.",
+          "Kiinniotto: jos heitto vie tasan toisen pelaajan pisteisiin, toisen pisteet putoavat nollaan (Ranskassa ”50 Zap”).",
+          "Peliä jatketaan voittajan jälkeen, kunnes myös 2. ja 3. sija on ratkennut.",
           "Lyhyempi heittomatka lapsille."
         ]
       },
@@ -486,7 +494,7 @@
       {
         "q": "Mitä tapahtuu kolmen ohiheiton jälkeen?",
         "a": [
-          "Virallisten sääntöjen mukaan kolme ohiheittoa peräkkäin pudottaa pelistä. Yleinen talon sääntö on pudottaa pisteet sen sijaan nollaan."
+          "Virallisten sääntöjen mukaan kolme ohiheittoa peräkkäin pudottaa pelistä. Yleinen talon sääntö on pudottaa pisteet sen sijaan nollaan. Muita tapoja ovat pisteiden puolittaminen tai 15 pisteen vähentäminen."
         ]
       },
       {
@@ -535,7 +543,8 @@
           "**Ohiheitot:** kolme ohiheittoa peräkkäin pudottaa pelaajan pelistä.",
           "**Vuorot:** sovellus näyttää aina, kenen vuoro on.",
           "**Virheiden korjaus:** väärin kirjatun heiton voi kumota, myös voiton jälkeen.",
-          "**Historia ja tilastot:** pelatut pelit tallentuvat, ja jokaiselle pelaajalle kertyvät omat tilastot."
+          "**Historia ja tilastot:** pelatut pelit tallentuvat, ja jokaiselle pelaajalle kertyvät omat tilastot.",
+          "**Jatkopeli ja palkintokoroke:** voittajan jälkeen muut voivat pelata 2. ja 3. sijasta, ja lopuksi näet palkintokorokkeen."
         ],
         "after": [
           "Säännöt esimerkkeineen: [Mölkyn pistelasku](page:scoring)."
@@ -555,7 +564,7 @@
         "h": "Joukkueet ja talon säännöt",
         "p": [
           "Joukkuepelissä joukkueen pelaajat heittävät vuorotellen, ja pisteet ja ohiheitot ovat yhteiset. Joukkueet voi arpoa ja nimetä.",
-          "Jos porukka pelaa omilla säännöillä, voit muuttaa tavoitepisteitä, pistemäärää, johon yli menevä putoaa, ohiheittojen rajaa ja sitä, putoaako pelaaja pelistä vai nollautuvatko pisteet. Myös aloitusjärjestyksen ja uusinnan aloitusjärjestyksen voi valita."
+          "Jos porukka pelaa omilla säännöillä, voit muuttaa tavoitepisteitä, pistemäärää, johon yli menevä putoaa, ohiheittojen rajaa ja sitä, mitä rajan täyttyessä tapahtuu: pelaaja putoaa pelistä, pisteet nollautuvat, puolittuvat tai niistä lähtee 15. Mukana on myös kiinniotto: jos heitto vie tasan toisen pelaajan pisteisiin, toisen pisteet putoavat nollaan tai 25:een. Myös aloitusjärjestyksen ja uusinnan aloitusjärjestyksen voi valita."
         ]
       },
       {

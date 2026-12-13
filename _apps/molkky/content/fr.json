@@ -48,6 +48,10 @@
         "text": "50 pile, c’est gagné ; au-delà de 50, retour à 25 ; trois lancers ratés d’affilée, c’est l’élimination. Annulez n’importe quel lancer, même après une victoire."
       },
       {
+        "title": "Jouer pour les places",
+        "text": "Quand quelqu’un gagne, les autres peuvent continuer pour la 2e et la 3e place. À la fin, un podium avec l’or, l’argent et le bronze."
+      },
+      {
         "title": "« Que faut-il ? »",
         "text": "Voyez toujours combien de points il manque au joueur pour gagner, et comment les obtenir avec une seule quille ou plusieurs."
       },
@@ -212,7 +216,8 @@
         "ul": [
           "le score à atteindre (20 à 100),",
           "si le dépassement fait revenir en arrière, et à quel score,",
-          "la limite de lancers ratés (2 à 5, ou désactivée) et ce qui se passe quand elle est atteinte (éliminé, ou score remis à zéro),",
+          "la limite de lancers ratés (2 à 5, ou désactivée) et ce qui se passe quand elle est atteinte (éliminé, score remis à zéro, score divisé par deux ou −15 points),",
+          "le rattrapage (le « 50 Zap ») : un lancer qui amène exactement au score d’un autre joueur le fait retomber à 0 ou à 25,",
           "l’ordre de départ, ainsi que l’ordre de départ de la revanche.",
           "Les règles officielles sont présélectionnées et l’application retient les dernières règles utilisées."
         ]
@@ -337,6 +342,9 @@
           "Dépasser l’objectif fait retomber le score à 0, ou à un autre nombre que 25.",
           "Trois lancers manqués d’affilée remettent le score à 0 au lieu d’éliminer le joueur.",
           "Pas de limite de lancers manqués, pour que personne ne soit éliminé.",
+          "Trois lancers ratés divisent le score par deux ou retirent 15 points.",
+          "Le « 50 Zap » : un lancer qui amène exactement au score d’un adversaire le fait retomber à 0.",
+          "Continuer après le gagnant jusqu’à ce que la 2e et la 3e place soient aussi décidées.",
           "Une distance de lancer plus courte pour les enfants."
         ]
       },
@@ -486,7 +494,7 @@
       {
         "q": "Que se passe-t-il après trois lancers manqués ?",
         "a": [
-          "Selon les règles officielles, trois lancers manqués de suite éliminent le joueur. Une variante courante consiste plutôt à retomber à 0 point."
+          "Selon les règles officielles, trois lancers manqués de suite éliminent le joueur. Une variante courante consiste plutôt à retomber à 0 point. On peut aussi diviser le score par deux ou retirer 15 points."
         ]
       },
       {
@@ -535,7 +543,8 @@
           "**Lancers ratés :** trois ratés d’affilée éliminent le joueur.",
           "**Tours :** l’application indique toujours à qui c’est le tour.",
           "**Corriger une erreur :** annulez n’importe quel lancer mal saisi, même après une victoire.",
-          "**Historique et statistiques :** les parties terminées sont enregistrées, et chaque joueur a ses propres statistiques."
+          "**Historique et statistiques :** les parties terminées sont enregistrées, et chaque joueur a ses propres statistiques.",
+          "**Partie prolongée et podium :** après le gagnant, les autres peuvent jouer pour la 2e et la 3e place, et la partie se termine sur un podium."
         ],
         "after": [
           "Les règles avec des exemples : [Compter les points au Mölkky](page:scoring)."
@@ -555,7 +564,7 @@
         "h": "Équipes et règles maison",
         "p": [
           "En équipe, les joueurs d’une équipe lancent à tour de rôle, et les points et les lancers ratés sont communs. Les équipes peuvent être tirées au sort et nommées.",
-          "Si votre groupe a ses propres règles, vous pouvez changer le score à atteindre, le score auquel on retombe au-delà, la limite de lancers ratés et ce qui se passe quand elle est atteinte (élimination ou retour à zéro). Vous pouvez aussi choisir l’ordre de départ et l’ordre pour la revanche."
+          "Si votre groupe a ses propres règles, vous pouvez changer le score à atteindre, le score auquel on retombe au-delà, la limite de lancers ratés et ce qui se passe quand elle est atteinte : élimination, retour à zéro, score divisé par deux ou 15 points en moins. Il y a aussi le rattrapage : un lancer qui amène exactement au score d’un autre joueur fait retomber celui-ci à 0 ou à 25. Vous pouvez aussi choisir l’ordre de départ et l’ordre pour la revanche."
         ]
       },
       {

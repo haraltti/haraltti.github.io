@@ -48,6 +48,10 @@
         "text": "Exactly 50 wins, over 50 drops you to 25, three misses in a row are out. Undo any throw, even after a win."
       },
       {
+        "title": "Play on for places",
+        "text": "When someone wins, the others can play on for 2nd and 3rd place. At the end there is a podium with gold, silver and bronze."
+      },
+      {
         "title": "“What do you need?”",
         "text": "Always see how many points the player needs to win, and how to get them with one pin or a few."
       },
@@ -212,7 +216,8 @@
         "ul": [
           "the target score (20–100),",
           "whether going over drops you back, and to what score,",
-          "the miss limit (2–5, or off) and what happens when it is reached (out of the game, or score to zero),",
+          "the miss limit (2–5, or off) and what happens when it is reached (out of the game, score to zero, score halved, or −15 points),",
+          "catching up: a throw that lands exactly on another player’s score sends that player down to 0 or 25,",
           "the starting order, and the order for a rematch.",
           "The official rules are preselected, and the app remembers the rules you used last."
         ]
@@ -337,6 +342,9 @@
           "Going over the target drops the score to 0, or to some other number than 25.",
           "Three misses in a row drop the score to 0 instead of putting you out.",
           "No miss limit at all, so nobody drops out early.",
+          "Three misses halve the score or take 15 points off.",
+          "Catching up: a throw that lands exactly on another player’s score sends that player back to 0 (called “50 Zap” in France).",
+          "Play on after the winner until 2nd and 3rd place are decided too.",
           "A shorter throwing distance for children."
         ]
       },
@@ -486,7 +494,7 @@
       {
         "q": "What happens after three misses?",
         "a": [
-          "In the official rules, three misses in a row put you out of the game. A common house rule is to drop to 0 points instead."
+          "In the official rules, three misses in a row put you out of the game. A common house rule is to drop to 0 points instead. Other options are halving the score or taking 15 points off."
         ]
       },
       {
@@ -535,7 +543,8 @@
           "**Misses:** three misses in a row knock the player out.",
           "**Turns:** the app always shows whose turn it is.",
           "**Fixing mistakes:** undo any throw that was entered wrong, even after a win.",
-          "**History and stats:** finished games are saved, and every player builds up their own stats."
+          "**History and stats:** finished games are saved, and every player builds up their own stats.",
+          "**Play on and podium:** after the winner, the others can play for 2nd and 3rd place, and the game ends with a podium."
         ],
         "after": [
           "The rules with examples: [Mölkky scoring](page:scoring)."
@@ -555,7 +564,7 @@
         "h": "Teams and house rules",
         "p": [
           "In a team game the players of a team take turns, and the team shares its points and misses. Teams can be drawn at random and named.",
-          "If your group plays its own way, you can change the target score, the score a player drops to after going over, the miss limit and whether reaching it knocks the player out or resets the score to zero. You can also choose the starting order and the order for rematches."
+          "If your group plays its own way, you can change the target score, the score a player drops to after going over, the miss limit and what happens when it is reached: the player is out, or the score goes to zero, is halved or loses 15 points. There is also catching up: a throw that lands exactly on another player’s score sends that player down to 0 or 25. You can also choose the starting order and the order for rematches."
         ]
       },
       {
