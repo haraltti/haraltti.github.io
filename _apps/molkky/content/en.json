@@ -20,7 +20,8 @@
     "mascotAlt": "Nalle the bear swinging the throwing stick underhand",
     "navRules": "Rules",
     "navScoring": "Scoring",
-    "navFaq": "FAQ"
+    "navFaq": "FAQ",
+    "navApp": "Score keeper app"
   },
   "home": {
     "title": "Fifty – Mölkky Score Keeper",
@@ -495,6 +496,72 @@
         "q": "Is there an app for keeping score?",
         "a": [
           "Yes. **[Fifty – Mölkky Score Keeper](page:home)** is free: tap the pins that fell and it counts the points, handles going over 50 and the misses, and shows whose turn it is."
+        ]
+      }
+    ]
+  },
+  "app": {
+    "title": "Mölkky score keeper app for iPhone and Android – Fifty",
+    "description": "Fifty is a free Mölkky score keeper app for iPhone and Android. Tap the fallen pins and it counts the points, applies the rules and shows whose turn it is. Works offline.",
+    "heading": "Mölkky score keeper app",
+    "intro": [
+      "You can keep Mölkky scores on paper, but a phone does it faster and without adding mistakes. Fifty is an app made for keeping score in Mölkky, for iPhone and Android: tap the pins that fell, and it counts the points, applies the rules and shows whose turn it is.",
+      "The app is free and shows ads. No account is needed. Languages: English, Finnish, French, Spanish and Japanese."
+    ],
+    "sections": [
+      {
+        "h": "What a good Mölkky score keeper does",
+        "p": [
+          "Mölkky scoring is easy until the game gets long: a player who goes over 50 drops back to 25, three misses in a row knocks a player out, and someone has to remember whose turn it is. A good app takes care of all of it."
+        ],
+        "ul": [
+          "**Correct points:** one fallen pin scores its number, two or more score the number of pins that fell.",
+          "**Exactly 50 wins:** going over drops the player to 25.",
+          "**Misses:** three misses in a row knock the player out.",
+          "**Turns:** the app always shows whose turn it is.",
+          "**Fixing mistakes:** undo any throw that was entered wrong, even after a win."
+        ],
+        "after": [
+          "The rules with examples: [Mölkky scoring](page:scoring)."
+        ]
+      },
+      {
+        "h": "How Fifty works",
+        "ol": [
+          "Pick the players or make teams. Players are saved for next time.",
+          "Check the rules. The official rules are set by default, and you can choose house rules.",
+          "Tap the fallen pins and confirm the throw. The 12 pins are laid out as in the real game.",
+          "Fifty counts the points, moves to the next turn and shows how many points each player needs to win and how to get them.",
+          "At the end you see the results and can start a rematch with the same players."
+        ]
+      },
+      {
+        "h": "Teams and house rules",
+        "p": [
+          "In a team game the players of a team take turns, and the team shares its points and misses. Teams can be drawn at random and named.",
+          "If your group plays its own way, you can change the target score, the score a player drops to after going over, the miss limit and whether reaching it knocks the player out or resets the score to zero. You can also choose the starting order and the order for rematches."
+        ]
+      },
+      {
+        "h": "Made for the garden",
+        "ul": [
+          "Big buttons, easy to use with one hand.",
+          "A high-contrast sun mode for bright daylight.",
+          "The screen stays on during the game.",
+          "The game is saved after every throw, so a phone call or closing the app won’t lose it.",
+          "No internet connection is needed to play."
+        ]
+      },
+      {
+        "h": "At a glance",
+        "ul": [
+          "**Price:** free, with ads.",
+          "**Devices:** iPhone and Android phones.",
+          "**Languages:** English, Finnish, French, Spanish and Japanese.",
+          "**Account:** none needed. Your games and players stay on your phone."
+        ],
+        "after": [
+          "Get Fifty on the [App Store](https://apps.apple.com/app/id6818517936) or [Google Play](https://play.google.com/store/apps/details?id=com.haraltti.fifty)."
         ]
       }
     ]

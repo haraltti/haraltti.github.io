@@ -20,7 +20,8 @@
     "mascotAlt": "Nalle, el oso, lanza el palo desde abajo",
     "navRules": "Reglas",
     "navScoring": "Puntos",
-    "navFaq": "Preguntas"
+    "navFaq": "Preguntas",
+    "navApp": "App"
   },
   "home": {
     "title": "Fifty – Mölkky marcador",
@@ -495,6 +496,72 @@
         "q": "¿Hay una app para llevar los puntos?",
         "a": [
           "Sí. **[Fifty – Mölkky marcador](page:home)** es gratis: toca los bolos que cayeron y suma los puntos, maneja cuando te pasas de 50 y los fallos, y muestra a quién le toca."
+        ]
+      }
+    ]
+  },
+  "app": {
+    "title": "App para llevar los puntos del Mölkky en iPhone y Android – Fifty",
+    "description": "Fifty es una app gratis para llevar los puntos del Mölkky en iPhone y Android. Toca los bolos que cayeron y la app suma los puntos, aplica las reglas y dice a quién le toca. Funciona sin internet.",
+    "heading": "App para llevar los puntos del Mölkky",
+    "intro": [
+      "Puedes llevar los puntos del Mölkky en papel, pero el celular lo hace más rápido y sin errores de suma. Fifty es una app hecha para llevar los puntos del Mölkky, para iPhone y Android: tocas los bolos que cayeron y la app suma los puntos, aplica las reglas y te dice a quién le toca.",
+      "La app es gratis y tiene anuncios. No necesitas cuenta. Idiomas: español, inglés, finés, francés y japonés."
+    ],
+    "sections": [
+      {
+        "h": "Qué hace un buen marcador de Mölkky",
+        "p": [
+          "Llevar los puntos del Mölkky es fácil hasta que el juego se alarga: quien se pasa de 50 regresa a 25, tres fallos seguidos te sacan del juego y alguien tiene que acordarse de a quién le toca. Una buena app se encarga de todo eso."
+        ],
+        "ul": [
+          "**Puntos correctos:** un solo bolo vale su número; si caen varios, valen la cantidad que cayó.",
+          "**Exactamente 50 gana:** si te pasas, regresas a 25.",
+          "**Fallos:** tres fallos seguidos sacan al jugador del juego.",
+          "**Turnos:** la app siempre muestra a quién le toca.",
+          "**Corregir errores:** deshaz cualquier tiro mal anotado, incluso después de ganar."
+        ],
+        "after": [
+          "Las reglas con ejemplos: [Cómo se cuentan los puntos](page:scoring)."
+        ]
+      },
+      {
+        "h": "Cómo funciona Fifty",
+        "ol": [
+          "Elige a los jugadores o arma equipos. Los jugadores se guardan para la próxima vez.",
+          "Revisa las reglas. Las reglas oficiales vienen elegidas, y puedes escoger tus propias reglas.",
+          "Toca los bolos que cayeron y confirma el tiro. Los 12 bolos están acomodados como en el juego real.",
+          "Fifty suma los puntos, pasa el turno y muestra cuántos puntos le faltan a cada quien para ganar y cómo conseguirlos.",
+          "Al final ves los resultados y puedes empezar la revancha con los mismos jugadores."
+        ]
+      },
+      {
+        "h": "Equipos y reglas propias",
+        "p": [
+          "En el juego por equipos, los jugadores de cada equipo tiran por turnos, y los puntos y los fallos son del equipo. Los equipos se pueden sortear y ponerles nombre.",
+          "Si tu grupo juega a su manera, puedes cambiar los puntos para ganar, los puntos a los que regresa quien se pasa, el límite de fallos y si al llegar a él el jugador sale del juego o sus puntos regresan a cero. También puedes elegir el orden de salida y el orden de la revancha."
+        ]
+      },
+      {
+        "h": "Hecha para el jardín",
+        "ul": [
+          "Botones grandes, fáciles de usar con una mano.",
+          "Un modo sol de alto contraste para la luz fuerte del día.",
+          "La pantalla se queda encendida durante el juego.",
+          "La partida se guarda después de cada tiro, así que una llamada o cerrar la app no te hace perderla.",
+          "No necesitas internet para jugar."
+        ]
+      },
+      {
+        "h": "En resumen",
+        "ul": [
+          "**Precio:** gratis, con anuncios.",
+          "**Dispositivos:** iPhone y celulares Android.",
+          "**Idiomas:** español, inglés, finés, francés y japonés.",
+          "**Cuenta:** no hace falta. Tus partidas y tus jugadores se quedan en tu celular."
+        ],
+        "after": [
+          "Descarga Fifty en la [App Store](https://apps.apple.com/app/id6818517936) o en [Google Play](https://play.google.com/store/apps/details?id=com.haraltti.fifty)."
         ]
       }
     ]

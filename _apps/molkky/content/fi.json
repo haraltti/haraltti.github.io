@@ -20,7 +20,8 @@
     "mascotAlt": "Nalle-karhu heittää kapulaa alakautta",
     "navRules": "Säännöt",
     "navScoring": "Pistelasku",
-    "navFaq": "Kysymyksiä"
+    "navFaq": "Kysymyksiä",
+    "navApp": "Pistelaskusovellus"
   },
   "home": {
     "title": "Fifty – Mölkky-pistelaskuri",
@@ -495,6 +496,72 @@
         "q": "Onko pisteiden laskuun sovellusta?",
         "a": [
           "On. **[Fifty – Mölkky-pistelaskuri](page:home)** on ilmainen: napauta kaatuneet keilat, niin se laskee pisteet, hoitaa yli menemisen ja ohiheitot ja näyttää, kenen vuoro on."
+        ]
+      }
+    ]
+  },
+  "app": {
+    "title": "Mölkyn pistelaskusovellus iPhonelle ja Androidille – Fifty",
+    "description": "Fifty on ilmainen, suomenkielinen mölkyn pistelaskusovellus iPhonelle ja Androidille. Napauta kaatuneet keilat, niin sovellus laskee pisteet, valvoo säännöt ja kertoo vuoron. Toimii ilman nettiä.",
+    "heading": "Mölkyn pistelaskusovellus",
+    "intro": [
+      "Mölkyn pisteet voi laskea paperilla, mutta puhelin tekee sen nopeammin ja ilman laskuvirheitä. Fifty on mölkyn pistelaskuun tehty sovellus iPhonelle ja Androidille: napautat kaatuneet keilat, ja sovellus laskee pisteet, valvoo säännöt ja kertoo, kenen vuoro on.",
+      "Sovellus on ilmainen, ja siinä on mainoksia. Tiliä ei tarvita. Kielet: suomi, englanti, ranska, espanja ja japani."
+    ],
+    "sections": [
+      {
+        "h": "Mitä hyvä mölkyn pistelaskuri tekee",
+        "p": [
+          "Mölkyn pistelasku on helppoa, kunnes peli venyy: yli 50:n mennyt pelaaja putoaa 25 pisteeseen, kolme ohiheittoa peräkkäin pudottaa pelistä, ja jonkun pitää muistaa, kenen vuoro on. Hyvä sovellus hoitaa nämä puolestasi."
+        ],
+        "ul": [
+          "**Oikeat pisteet:** yksi kaatunut keila antaa numeronsa verran pisteitä, useampi keila kaatuneiden keilojen määrän.",
+          "**Tasan 50 voittaa:** yli menevä putoaa 25 pisteeseen.",
+          "**Ohiheitot:** kolme ohiheittoa peräkkäin pudottaa pelaajan pelistä.",
+          "**Vuorot:** sovellus näyttää aina, kenen vuoro on.",
+          "**Virheiden korjaus:** väärin kirjatun heiton voi kumota, myös voiton jälkeen."
+        ],
+        "after": [
+          "Säännöt esimerkkeineen: [Mölkyn pistelasku](page:scoring)."
+        ]
+      },
+      {
+        "h": "Näin Fifty toimii",
+        "ol": [
+          "Valitse pelaajat tai tee joukkueet. Pelaajat tallentuvat seuraavaa kertaa varten.",
+          "Tarkista säännöt. Viralliset säännöt ovat valmiina, ja talon säännöt voi valita itse.",
+          "Napauta kaatuneet keilat ja vahvista heitto. Ruudulla on 12 keilaa samassa järjestyksessä kuin oikeassa pelissä.",
+          "Fifty laskee pisteet, vaihtaa vuoron ja näyttää, montako pistettä kultakin puuttuu voittoon ja miten ne saa.",
+          "Pelin lopussa näet tulokset ja voit aloittaa uusinnan samoilla pelaajilla."
+        ]
+      },
+      {
+        "h": "Joukkueet ja talon säännöt",
+        "p": [
+          "Joukkuepelissä joukkueen pelaajat heittävät vuorotellen, ja pisteet ja ohiheitot ovat yhteiset. Joukkueet voi arpoa ja nimetä.",
+          "Jos porukka pelaa omilla säännöillä, voit muuttaa tavoitepisteitä, pistemäärää, johon yli menevä putoaa, ohiheittojen rajaa ja sitä, putoaako pelaaja pelistä vai nollautuvatko pisteet. Myös aloitusjärjestyksen ja uusinnan aloitusjärjestyksen voi valita."
+        ]
+      },
+      {
+        "h": "Tehty pihalle",
+        "ul": [
+          "Isot painikkeet, joita on helppo käyttää yhdellä kädellä.",
+          "Korkeakontrastinen aurinkotila kirkkaaseen päivänvaloon.",
+          "Näyttö pysyy päällä pelin aikana.",
+          "Peli tallentuu jokaisen heiton jälkeen, joten puhelu tai sovelluksen sulkeminen ei hävitä peliä.",
+          "Pelaaminen ei vaadi verkkoyhteyttä."
+        ]
+      },
+      {
+        "h": "Lyhyesti",
+        "ul": [
+          "**Hinta:** ilmainen, sisältää mainoksia.",
+          "**Laitteet:** iPhone ja Android-puhelimet.",
+          "**Kielet:** suomi, englanti, ranska, espanja ja japani.",
+          "**Tili:** ei tarvita. Pelit ja pelaajat pysyvät puhelimessasi."
+        ],
+        "after": [
+          "Lataa Fifty [App Storesta](https://apps.apple.com/app/id6818517936) tai [Google Playstä](https://play.google.com/store/apps/details?id=com.haraltti.fifty)."
         ]
       }
     ]

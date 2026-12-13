@@ -18,7 +18,7 @@ const apps = fs
   .map((e) => e.name);
 
 const PAGES = ['', 'privacy/', 'support/'];
-const OPTIONAL = ['rules', 'scoring', 'faq', 'tips'];
+const OPTIONAL = ['rules', 'scoring', 'faq', 'tips', 'app'];
 // Words that must appear on every language's privacy page
 const PRIVACY_MUST = ['AdMob', 'UMP', 'policies.google.com/privacy', '13', 'expo.dev/privacy'];
 

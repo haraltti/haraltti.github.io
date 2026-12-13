@@ -20,7 +20,8 @@
     "mascotAlt": "Nalle, l’ours, lance le mölkky par en dessous",
     "navRules": "Règles",
     "navScoring": "Points",
-    "navFaq": "FAQ"
+    "navFaq": "FAQ",
+    "navApp": "Application"
   },
   "home": {
     "title": "Fifty – Mölkky compteur",
@@ -495,6 +496,72 @@
         "q": "Existe-t-il une appli pour compter les points ?",
         "a": [
           "Oui. **[Fifty – Mölkky compteur](page:home)** est gratuite : touchez les quilles tombées et elle compte les points, gère le dépassement de 50 et les lancers manqués, et indique à qui c’est le tour."
+        ]
+      }
+    ]
+  },
+  "app": {
+    "title": "Application pour compter les points au Mölkky (iPhone et Android) – Fifty",
+    "description": "Fifty est une application gratuite pour compter les points au Mölkky, sur iPhone et Android. Touchez les quilles tombées : elle compte les points, applique les règles et indique à qui c’est le tour. Fonctionne hors connexion.",
+    "heading": "Application pour compter les points au Mölkky",
+    "intro": [
+      "On peut compter les points du Mölkky sur papier, mais un téléphone le fait plus vite et sans erreur de calcul. Fifty est une application faite pour compter les points au Mölkky, sur iPhone et Android : vous touchez les quilles tombées, et elle compte les points, applique les règles et indique à qui c’est le tour.",
+      "L’application est gratuite et affiche des publicités. Aucun compte n’est nécessaire. Langues : français, anglais, finnois, espagnol et japonais."
+    ],
+    "sections": [
+      {
+        "h": "Ce que fait un bon compteur de Mölkky",
+        "p": [
+          "Compter les points au Mölkky est simple, jusqu’à ce que la partie s’allonge : au-delà de 50, on retombe à 25 ; trois lancers ratés d’affilée, c’est l’élimination ; et il faut se souvenir de qui doit lancer. Une bonne application s’occupe de tout cela."
+        ],
+        "ul": [
+          "**Des points justes :** une seule quille tombée rapporte son numéro, plusieurs quilles rapportent leur nombre.",
+          "**50 pile pour gagner :** au-delà, on retombe à 25.",
+          "**Lancers ratés :** trois ratés d’affilée éliminent le joueur.",
+          "**Tours :** l’application indique toujours à qui c’est le tour.",
+          "**Corriger une erreur :** annulez n’importe quel lancer mal saisi, même après une victoire."
+        ],
+        "after": [
+          "Les règles avec des exemples : [Compter les points au Mölkky](page:scoring)."
+        ]
+      },
+      {
+        "h": "Comment fonctionne Fifty",
+        "ol": [
+          "Choisissez les joueurs ou formez des équipes. Les joueurs sont enregistrés pour la prochaine fois.",
+          "Vérifiez les règles. Les règles officielles sont choisies par défaut, et vous pouvez choisir vos règles maison.",
+          "Touchez les quilles tombées et validez le lancer. Les 12 quilles sont disposées comme dans le vrai jeu.",
+          "Fifty compte les points, passe au joueur suivant et montre combien de points il manque à chacun pour gagner, et comment les obtenir.",
+          "À la fin, vous voyez les résultats et pouvez lancer une revanche avec les mêmes joueurs."
+        ]
+      },
+      {
+        "h": "Équipes et règles maison",
+        "p": [
+          "En équipe, les joueurs d’une équipe lancent à tour de rôle, et les points et les lancers ratés sont communs. Les équipes peuvent être tirées au sort et nommées.",
+          "Si votre groupe a ses propres règles, vous pouvez changer le score à atteindre, le score auquel on retombe au-delà, la limite de lancers ratés et ce qui se passe quand elle est atteinte (élimination ou retour à zéro). Vous pouvez aussi choisir l’ordre de départ et l’ordre pour la revanche."
+        ]
+      },
+      {
+        "h": "Conçue pour le jardin",
+        "ul": [
+          "De grands boutons, faciles à utiliser d’une seule main.",
+          "Un mode soleil très contrasté pour la pleine lumière.",
+          "L’écran reste allumé pendant la partie.",
+          "La partie est enregistrée après chaque lancer : un appel ou la fermeture de l’application ne fait rien perdre.",
+          "Pas besoin de connexion internet pour jouer."
+        ]
+      },
+      {
+        "h": "En bref",
+        "ul": [
+          "**Prix :** gratuit, avec publicités.",
+          "**Appareils :** iPhone et téléphones Android.",
+          "**Langues :** français, anglais, finnois, espagnol et japonais.",
+          "**Compte :** aucun. Vos parties et vos joueurs restent sur votre téléphone."
+        ],
+        "after": [
+          "Téléchargez Fifty sur l’[App Store](https://apps.apple.com/app/id6818517936) ou [Google Play](https://play.google.com/store/apps/details?id=com.haraltti.fifty)."
         ]
       }
     ]

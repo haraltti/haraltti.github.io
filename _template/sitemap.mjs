@@ -20,7 +20,7 @@ for (const slug of fs.readdirSync(path.join(root, '_apps'))) {
     const base = code === app.defaultLanguage ? `${SITE}/${slug}/` : `${SITE}/${slug}/${code}/`;
     for (const p of PAGES) urls.push(base + p);
     // The optional guides (rules, scoring, FAQ, tips), where the app has them
-    for (const guide of ['rules', 'scoring', 'faq', 'tips']) {
+    for (const guide of ['rules', 'scoring', 'faq', 'tips', 'app']) {
       if (fs.existsSync(path.join(root, base.slice(SITE.length + 1), guide, 'index.html'))) urls.push(base + guide + '/');
     }
   }
@@ -37,9 +37,16 @@ if (fs.existsSync(path.join(play, 'index.html'))) {
   }
 }
 
+// Keep the <lastmod> dates already in sitemap.xml (they are set by hand when a page changes)
+const lastmod = {};
+const sitemapFile = path.join(root, 'sitemap.xml');
+if (fs.existsSync(sitemapFile)) {
+  for (const m of fs.readFileSync(sitemapFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) lastmod[m[1]] = m[2];
+}
+
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}
+${urls.map((u) => `  <url><loc>${u}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(root, 'sitemap.xml'), xml);

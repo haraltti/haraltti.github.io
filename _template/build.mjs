@@ -22,13 +22,14 @@ const PAGES = [
   { id: 'scoring', path: 'scoring/', optional: true },
   { id: 'faq', path: 'faq/', optional: true },
   { id: 'tips', path: 'tips/', optional: true },
+  { id: 'app', path: 'app/', optional: true },
 ];
 const PAGE_IDS = PAGES.map((p) => p.id).join('|');
 
 /** The pages an app has: an optional page only when all its languages have one. */
 const pagesFor = (langs) => PAGES.filter((p) => !p.optional || Object.values(langs).every((l) => l[p.id]));
 const navLabel = (ui, id) =>
-  ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules, scoring: ui.navScoring, faq: ui.navFaq, tips: ui.navTips })[id];
+  ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules, scoring: ui.navScoring, faq: ui.navFaq, tips: ui.navTips, app: ui.navApp })[id];
 /** The pages in the header: the fixed ones and the guides marked nav: true. */
 const inNav = (p) => !p.optional || p.nav;
 
@@ -359,7 +360,17 @@ function structuredData(ctx, page, meta) {
       inLanguage: lang.htmlLang,
       image: `${SITE}/${app.slug}/${app.icon}`,
       ...(d.updated ? { dateModified: d.updated } : {}),
-      about: { '@type': 'Game', name: 'Mölkky' },
+      // The "app" page is about the app itself; the other guides are about the game
+      about: page.id === 'app'
+        ? {
+            '@type': 'MobileApplication',
+            name: lang.storeName ?? appName(ctx),
+            url: SITE + pageUrl(app, code, PAGES[0]),
+            operatingSystem: 'iOS, Android',
+            applicationCategory: app.category,
+            offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+          }
+        : { '@type': 'Game', name: 'Mölkky' },
       author: PUBLISHER,
       publisher: PUBLISHER,
     };
