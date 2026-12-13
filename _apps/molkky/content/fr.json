@@ -25,12 +25,12 @@
   },
   "home": {
     "title": "Fifty – Mölkky compteur",
-    "description": "Fifty compte les points du Mölkky : touchez les quilles tombées et l’application calcule les points et applique les règles. Sans compte, utilisable hors connexion, conçue pour le jardin.",
+    "description": "Fifty compte les points du Mölkky : touchez les quilles tombées et l’application additionne les points et applique les règles. Historique et statistiques, sans compte, hors connexion.",
     "heading": "Fifty",
     "tagline": "Touchez les quilles, on compte les points.",
     "intro": [
       "Fifty est un compteur de points pour le Mölkky, le jeu de plein air finlandais. Vous touchez les quilles tombées et l’application s’occupe du reste : elle additionne les points, vous ramène à 25 quand vous dépassez 50, élimine un joueur après trois lancers ratés d’affilée et indique à qui c’est le tour.",
-      "Jouez seul ou par équipes, avec les règles officielles ou vos règles maison. L’application est pensée pour le jardin : grands boutons, lisible en plein soleil et facile à utiliser d’une seule main."
+      "Jouez seul ou par équipes, avec les règles officielles ou vos règles maison. L’application est pensée pour le jardin : grands boutons, lisible en plein soleil et facile à utiliser d’une seule main. Les parties terminées restent dans l’historique, et chaque joueur a ses propres statistiques."
     ],
     "storesNote": "Gratuite sur l’App Store et Google Play.",
     "featuresTitle": "Ce que vous obtenez",
@@ -46,6 +46,10 @@
       {
         "title": "« Que faut-il ? »",
         "text": "Voyez toujours combien de points il manque au joueur pour gagner, et comment les obtenir avec une seule quille ou plusieurs."
+      },
+      {
+        "title": "Historique et statistiques",
+        "text": "Les parties terminées sont enregistrées dans l’historique, et chaque joueur a ses statistiques : victoires, pourcentage de victoires, points par lancer, lancers ratés et réussite des lancers de finition."
       },
       {
         "title": "Conçue pour l’extérieur",
@@ -502,7 +506,7 @@
   },
   "app": {
     "title": "Application pour compter les points au Mölkky (iPhone et Android) – Fifty",
-    "description": "Fifty est une application gratuite pour compter les points au Mölkky, sur iPhone et Android. Touchez les quilles tombées : elle compte les points, applique les règles et indique à qui c’est le tour. Fonctionne hors connexion.",
+    "description": "Fifty est une application gratuite pour compter les points au Mölkky, sur iPhone et Android. Touchez les quilles tombées : elle compte les points, applique les règles et indique à qui c’est le tour. Historique et statistiques, hors connexion.",
     "heading": "Application pour compter les points au Mölkky",
     "intro": [
       "On peut compter les points du Mölkky sur papier, mais un téléphone le fait plus vite et sans erreur de calcul. Fifty est une application faite pour compter les points au Mölkky, sur iPhone et Android : vous touchez les quilles tombées, et elle compte les points, applique les règles et indique à qui c’est le tour.",
@@ -519,7 +523,8 @@
           "**50 pile pour gagner :** au-delà, on retombe à 25.",
           "**Lancers ratés :** trois ratés d’affilée éliminent le joueur.",
           "**Tours :** l’application indique toujours à qui c’est le tour.",
-          "**Corriger une erreur :** annulez n’importe quel lancer mal saisi, même après une victoire."
+          "**Corriger une erreur :** annulez n’importe quel lancer mal saisi, même après une victoire.",
+          "**Historique et statistiques :** les parties terminées sont enregistrées, et chaque joueur a ses propres statistiques."
         ],
         "after": [
           "Les règles avec des exemples : [Compter les points au Mölkky](page:scoring)."
@@ -532,7 +537,7 @@
           "Vérifiez les règles. Les règles officielles sont choisies par défaut, et vous pouvez choisir vos règles maison.",
           "Touchez les quilles tombées et validez le lancer. Les 12 quilles sont disposées comme dans le vrai jeu.",
           "Fifty compte les points, passe au joueur suivant et montre combien de points il manque à chacun pour gagner, et comment les obtenir.",
-          "À la fin, vous voyez les résultats et pouvez lancer une revanche avec les mêmes joueurs."
+          "À la fin, vous voyez les résultats et pouvez lancer une revanche avec les mêmes joueurs. La partie est enregistrée dans l’historique."
         ]
       },
       {
@@ -540,6 +545,22 @@
         "p": [
           "En équipe, les joueurs d’une équipe lancent à tour de rôle, et les points et les lancers ratés sont communs. Les équipes peuvent être tirées au sort et nommées.",
           "Si votre groupe a ses propres règles, vous pouvez changer le score à atteindre, le score auquel on retombe au-delà, la limite de lancers ratés et ce qui se passe quand elle est atteinte (élimination ou retour à zéro). Vous pouvez aussi choisir l’ordre de départ et l’ordre pour la revanche."
+        ]
+      },
+      {
+        "h": "Historique des parties et statistiques des joueurs",
+        "p": [
+          "Chaque partie terminée est enregistrée dans l’historique : date, joueurs, gagnant, classement final, nombre de lancers et durée. Les statistiques des joueurs sont calculées sur toutes les parties jouées :"
+        ],
+        "ul": [
+          "parties, victoires et pourcentage de victoires",
+          "points par lancer et part de lancers ratés",
+          "combien de fois le joueur a dépassé 50 ou a été éliminé sur des lancers ratés",
+          "victoire la plus rapide et nombre moyen de lancers pour gagner",
+          "lancers de finition : à quelle fréquence le lancer a réussi quand une seule quille suffisait pour gagner"
+        ],
+        "after": [
+          "En équipe, chaque lancer compte pour le joueur qui l’a lancé. L’historique et les statistiques restent sur votre téléphone."
         ]
       },
       {

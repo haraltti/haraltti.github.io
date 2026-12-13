@@ -25,12 +25,12 @@
   },
   "home": {
     "title": "Fifty – Mölkky marcador",
-    "description": "Fifty lleva el marcador del Mölkky: toca los bolos que cayeron y la app cuenta los puntos y aplica las reglas. Sin cuenta, funciona sin internet y está hecha para el jardín.",
+    "description": "Fifty lleva los puntos del Mölkky: toca los bolos que cayeron y la app suma los puntos y aplica las reglas. Historial y estadísticas, sin cuenta, funciona sin internet.",
     "heading": "Fifty",
     "tagline": "Toca los bolos, nosotros contamos los puntos.",
     "intro": [
       "Fifty es un marcador para el Mölkky, el juego finlandés para jugar al aire libre. Tocas los bolos que cayeron y la app hace el resto: suma los puntos, te regresa a 25 cuando te pasas de 50, saca del juego a quien falla tres tiros seguidos y te dice a quién le toca.",
-      "Juega solo o por equipos, con las reglas oficiales o con tus propias reglas. Está pensada para el jardín: botones grandes, se lee con el sol fuerte y es fácil de usar con una sola mano."
+      "Juega solo o por equipos, con las reglas oficiales o con tus propias reglas. Está pensada para el jardín: botones grandes, se lee con el sol fuerte y es fácil de usar con una sola mano. Las partidas terminadas quedan en el historial, y cada jugador tiene sus propias estadísticas."
     ],
     "storesNote": "Gratis en la App Store y Google Play.",
     "featuresTitle": "Lo que obtienes",
@@ -46,6 +46,10 @@
       {
         "title": "“¿Qué necesitas?”",
         "text": "Mira siempre cuántos puntos le faltan al jugador para ganar y cómo conseguirlos con un solo bolo o con varios."
+      },
+      {
+        "title": "Historial y estadísticas",
+        "text": "Las partidas terminadas se guardan en el historial, y cada jugador tiene estadísticas: victorias, porcentaje de victorias, puntos por tiro, fallos y qué tan seguido acierta el tiro para cerrar."
       },
       {
         "title": "Hecha para el aire libre",
@@ -502,7 +506,7 @@
   },
   "app": {
     "title": "App para llevar los puntos del Mölkky en iPhone y Android – Fifty",
-    "description": "Fifty es una app gratis para llevar los puntos del Mölkky en iPhone y Android. Toca los bolos que cayeron y la app suma los puntos, aplica las reglas y dice a quién le toca. Funciona sin internet.",
+    "description": "Fifty es una app gratis para llevar los puntos del Mölkky en iPhone y Android. Toca los bolos que cayeron y la app suma los puntos, aplica las reglas y dice a quién le toca. Historial y estadísticas, funciona sin internet.",
     "heading": "App para llevar los puntos del Mölkky",
     "intro": [
       "Puedes llevar los puntos del Mölkky en papel, pero el celular lo hace más rápido y sin errores de suma. Fifty es una app hecha para llevar los puntos del Mölkky, para iPhone y Android: tocas los bolos que cayeron y la app suma los puntos, aplica las reglas y te dice a quién le toca.",
@@ -519,7 +523,8 @@
           "**Exactamente 50 gana:** si te pasas, regresas a 25.",
           "**Fallos:** tres fallos seguidos sacan al jugador del juego.",
           "**Turnos:** la app siempre muestra a quién le toca.",
-          "**Corregir errores:** deshaz cualquier tiro mal anotado, incluso después de ganar."
+          "**Corregir errores:** deshaz cualquier tiro mal anotado, incluso después de ganar.",
+          "**Historial y estadísticas:** las partidas terminadas se guardan, y cada jugador tiene sus propias estadísticas."
         ],
         "after": [
           "Las reglas con ejemplos: [Cómo se cuentan los puntos](page:scoring)."
@@ -532,7 +537,7 @@
           "Revisa las reglas. Las reglas oficiales vienen elegidas, y puedes escoger tus propias reglas.",
           "Toca los bolos que cayeron y confirma el tiro. Los 12 bolos están acomodados como en el juego real.",
           "Fifty suma los puntos, pasa el turno y muestra cuántos puntos le faltan a cada quien para ganar y cómo conseguirlos.",
-          "Al final ves los resultados y puedes empezar la revancha con los mismos jugadores."
+          "Al final ves los resultados y puedes empezar la revancha con los mismos jugadores. La partida se guarda en el historial."
         ]
       },
       {
@@ -540,6 +545,22 @@
         "p": [
           "En el juego por equipos, los jugadores de cada equipo tiran por turnos, y los puntos y los fallos son del equipo. Los equipos se pueden sortear y ponerles nombre.",
           "Si tu grupo juega a su manera, puedes cambiar los puntos para ganar, los puntos a los que regresa quien se pasa, el límite de fallos y si al llegar a él el jugador sale del juego o sus puntos regresan a cero. También puedes elegir el orden de salida y el orden de la revancha."
+        ]
+      },
+      {
+        "h": "Historial de partidas y estadísticas de jugadores",
+        "p": [
+          "Cada partida terminada se guarda en el historial: fecha, jugadores, ganador, posiciones finales, número de tiros y duración. Las estadísticas de cada jugador se calculan con todas las partidas jugadas:"
+        ],
+        "ul": [
+          "partidas, victorias y porcentaje de victorias",
+          "puntos por tiro y porcentaje de fallos",
+          "cuántas veces se pasó de 50 o quedó fuera por fallos",
+          "victoria más rápida y tiros para ganar en promedio",
+          "tiros para cerrar: qué tan seguido acertó cuando un solo bolo bastaba para ganar"
+        ],
+        "after": [
+          "En el juego por equipos, cada tiro cuenta para quien lo tiró. El historial y las estadísticas se quedan en tu celular."
         ]
       },
       {

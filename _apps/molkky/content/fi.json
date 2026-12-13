@@ -25,12 +25,12 @@
   },
   "home": {
     "title": "Fifty – Mölkky-pistelaskuri",
-    "description": "Fifty laskee mölkyn pisteet: napauta kaatuneet keilat, niin appi laskee pisteet ja noudattaa sääntöjä. Ei tiliä, toimii ilman verkkoa, tehty pihapelaamiseen.",
+    "description": "Fifty laskee mölkyn pisteet: napauta kaatuneet keilat, niin appi laskee pisteet ja noudattaa sääntöjä. Pelihistoria ja pelaajatilastot, ei tiliä, toimii ilman verkkoa.",
     "heading": "Fifty",
     "tagline": "Napauta keilat, me lasketaan pisteet.",
     "intro": [
       "Fifty on mölkyn pistelaskuri. Napautat kaatuneet keilat, ja appi hoitaa loput: se laskee pisteet, pudottaa pisteesi 25:een, kun menet yli 50:n, pudottaa pelaajan pelistä kolmen ohiheiton jälkeen ja kertoo, kenen vuoro on.",
-      "Pelaa yksin tai joukkueissa, virallisilla säännöillä tai omilla talon säännöillä. Appi on tehty pihalle: isot painikkeet, luettavissa kirkkaassa auringossa ja helppo käyttää yhdellä kädellä."
+      "Pelaa yksin tai joukkueissa, virallisilla säännöillä tai omilla talon säännöillä. Appi on tehty pihalle: isot painikkeet, luettavissa kirkkaassa auringossa ja helppo käyttää yhdellä kädellä. Pelatut pelit jäävät pelihistoriaan, ja jokaiselle pelaajalle kertyy omat tilastot."
     ],
     "storesNote": "Ilmainen App Storessa ja Google Playssä.",
     "featuresTitle": "Mitä saat",
@@ -46,6 +46,10 @@
       {
         "title": "”Mitä tarvitset?”",
         "text": "Näet aina, montako pistettä pelaajalta puuttuu voittoon ja miten ne saa yhdellä keilalla tai usealla."
+      },
+      {
+        "title": "Pelihistoria ja tilastot",
+        "text": "Pelatut pelit tallentuvat historiaan, ja jokaiselle pelaajalle lasketaan tilastot: voitot, voittoprosentti, pisteet heittoa kohden, ohiheitot ja lopetusheittojen osumat."
       },
       {
         "title": "Tehty ulkokäyttöön",
@@ -502,7 +506,7 @@
   },
   "app": {
     "title": "Mölkyn pistelaskusovellus iPhonelle ja Androidille – Fifty",
-    "description": "Fifty on ilmainen, suomenkielinen mölkyn pistelaskusovellus iPhonelle ja Androidille. Napauta kaatuneet keilat, niin sovellus laskee pisteet, valvoo säännöt ja kertoo vuoron. Toimii ilman nettiä.",
+    "description": "Fifty on ilmainen, suomenkielinen mölkyn pistelaskusovellus iPhonelle ja Androidille. Napauta kaatuneet keilat, niin sovellus laskee pisteet, valvoo säännöt ja kertoo vuoron. Pelihistoria ja pelaajatilastot, toimii ilman nettiä.",
     "heading": "Mölkyn pistelaskusovellus",
     "intro": [
       "Mölkyn pisteet voi laskea paperilla, mutta puhelin tekee sen nopeammin ja ilman laskuvirheitä. Fifty on mölkyn pistelaskuun tehty sovellus iPhonelle ja Androidille: napautat kaatuneet keilat, ja sovellus laskee pisteet, valvoo säännöt ja kertoo, kenen vuoro on.",
@@ -519,7 +523,8 @@
           "**Tasan 50 voittaa:** yli menevä putoaa 25 pisteeseen.",
           "**Ohiheitot:** kolme ohiheittoa peräkkäin pudottaa pelaajan pelistä.",
           "**Vuorot:** sovellus näyttää aina, kenen vuoro on.",
-          "**Virheiden korjaus:** väärin kirjatun heiton voi kumota, myös voiton jälkeen."
+          "**Virheiden korjaus:** väärin kirjatun heiton voi kumota, myös voiton jälkeen.",
+          "**Historia ja tilastot:** pelatut pelit tallentuvat, ja jokaiselle pelaajalle kertyvät omat tilastot."
         ],
         "after": [
           "Säännöt esimerkkeineen: [Mölkyn pistelasku](page:scoring)."
@@ -532,7 +537,7 @@
           "Tarkista säännöt. Viralliset säännöt ovat valmiina, ja talon säännöt voi valita itse.",
           "Napauta kaatuneet keilat ja vahvista heitto. Ruudulla on 12 keilaa samassa järjestyksessä kuin oikeassa pelissä.",
           "Fifty laskee pisteet, vaihtaa vuoron ja näyttää, montako pistettä kultakin puuttuu voittoon ja miten ne saa.",
-          "Pelin lopussa näet tulokset ja voit aloittaa uusinnan samoilla pelaajilla."
+          "Pelin lopussa näet tulokset ja voit aloittaa uusinnan samoilla pelaajilla. Peli tallentuu pelihistoriaan."
         ]
       },
       {
@@ -540,6 +545,22 @@
         "p": [
           "Joukkuepelissä joukkueen pelaajat heittävät vuorotellen, ja pisteet ja ohiheitot ovat yhteiset. Joukkueet voi arpoa ja nimetä.",
           "Jos porukka pelaa omilla säännöillä, voit muuttaa tavoitepisteitä, pistemäärää, johon yli menevä putoaa, ohiheittojen rajaa ja sitä, putoaako pelaaja pelistä vai nollautuvatko pisteet. Myös aloitusjärjestyksen ja uusinnan aloitusjärjestyksen voi valita."
+        ]
+      },
+      {
+        "h": "Pelihistoria ja pelaajatilastot",
+        "p": [
+          "Jokainen päättynyt peli tallentuu pelihistoriaan: päivä, pelaajat, voittaja, lopputilanne, heittojen määrä ja kesto. Pelaajatilastot lasketaan kaikista pelatuista peleistä:"
+        ],
+        "ul": [
+          "pelit, voitot ja voittoprosentti",
+          "pisteet heittoa kohden ja ohiheittojen osuus",
+          "kuinka usein pelaaja on mennyt yli 50:n tai pudonnut pelistä ohiheittojen takia",
+          "nopein voitto ja heitot voittoon keskimäärin",
+          "lopetusheitot: kuinka usein heitto osui, kun voittoon riitti yksi keila"
+        ],
+        "after": [
+          "Joukkuepeleissä jokainen heitto lasketaan sille, joka sen heitti. Historia ja tilastot pysyvät puhelimessasi."
         ]
       },
       {
