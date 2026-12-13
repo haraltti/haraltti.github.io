@@ -40,6 +40,10 @@
         "text": "12 keilaa on asetettu kuten oikeassa pelissä. Napauta kaatuneet keilat ja vahvista: yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän."
       },
       {
+        "title": "Pelaajat nopeasti",
+        "text": "Kirjoita nimi, niin pelaaja on heti mukana omalla värillään. Pelaajat tallentuvat, joten ensi kerralla heidät valitaan yhdellä napautuksella. Heittojärjestyksen voi arpoa tai vetää haluamakseen."
+      },
+      {
         "title": "Säännöt hoituvat itsestään",
         "text": "Tasan 50 voittaa, yli 50 pudottaa 25:een ja kolme ohiheittoa putoaa pelistä. Voit kumota minkä tahansa heiton, myös voiton jälkeen."
       },
@@ -467,6 +471,13 @@
         ]
       },
       {
+        "q": "Miten heittojärjestys päätetään?",
+        "a": [
+          "Ensimmäisessä pelissä järjestys yleensä arvotaan. Seuraavissa peleissä pienimmät pisteet saanut aloittaa ja voittaja heittää viimeisenä.",
+          "[Fifty-pistelaskurissa](page:app) heittojärjestyksen voi arpoa yhdellä napilla tai vetää haluamakseen. Uusinnan järjestyksen voi valita: tulosten mukaan, voittaja ensin, kierrätys, sama järjestys tai arvonta."
+        ]
+      },
+      {
         "q": "Kauanko yksi peli kestää?",
         "a": [
           "Yleensä 15–30 minuuttia kahdella–neljällä pelaajalla. Useampi pelaaja tai joukkue tai jännittävä loppu pidentää peliä."
@@ -533,7 +544,7 @@
       {
         "h": "Näin Fifty toimii",
         "ol": [
-          "Valitse pelaajat tai tee joukkueet. Pelaajat tallentuvat seuraavaa kertaa varten.",
+          "Valitse pelaajat tai tee joukkueet. Uusi pelaaja lisätään kirjoittamalla nimi, ja tallennetut pelaajat valitaan napauttamalla. Heittojärjestyksen voi arpoa yhdellä napilla tai vetää haluamakseen, ja joukkueet voi arpoa.",
           "Tarkista säännöt. Viralliset säännöt ovat valmiina, ja talon säännöt voi valita itse.",
           "Napauta kaatuneet keilat ja vahvista heitto. Ruudulla on 12 keilaa samassa järjestyksessä kuin oikeassa pelissä.",
           "Fifty laskee pisteet, vaihtaa vuoron ja näyttää, montako pistettä kultakin puuttuu voittoon ja miten ne saa.",

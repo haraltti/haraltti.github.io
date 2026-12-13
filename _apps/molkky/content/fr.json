@@ -40,6 +40,10 @@
         "text": "Les 12 quilles sont disposées comme les vraies. Touchez celles qui sont tombées et validez : une seule quille rapporte son numéro, plusieurs rapportent leur nombre."
       },
       {
+        "title": "Joueurs en un instant",
+        "text": "Tapez un nom et le joueur est ajouté, avec sa propre couleur. Les joueurs sont enregistrés : la prochaine fois, un simple toucher suffit pour les choisir. Tirez l’ordre de passage au sort ou réorganisez-le en le faisant glisser."
+      },
+      {
         "title": "Les règles, c’est automatique",
         "text": "50 pile, c’est gagné ; au-delà de 50, retour à 25 ; trois lancers ratés d’affilée, c’est l’élimination. Annulez n’importe quel lancer, même après une victoire."
       },
@@ -467,6 +471,13 @@
         ]
       },
       {
+        "q": "Comment l’ordre de passage est-il décidé ?",
+        "a": [
+          "Pour la première partie, l’ordre est généralement tiré au sort. Pour les suivantes, le joueur qui a le moins de points commence et le gagnant lance en dernier.",
+          "Dans [l’application Fifty](page:app), un bouton tire l’ordre de passage au sort, et vous pouvez aussi le réorganiser en le faisant glisser. Pour la revanche, vous choisissez l’ordre : selon les résultats, gagnant en premier, rotation, même ordre ou au hasard."
+        ]
+      },
+      {
         "q": "Combien de temps dure une partie ?",
         "a": [
           "En général 15 à 30 minutes à deux, trois ou quatre joueurs. Plus de joueurs ou d’équipes, ou une fin serrée, allongent la partie."
@@ -533,7 +544,7 @@
       {
         "h": "Comment fonctionne Fifty",
         "ol": [
-          "Choisissez les joueurs ou formez des équipes. Les joueurs sont enregistrés pour la prochaine fois.",
+          "Choisissez les joueurs ou formez des équipes. Ajoutez un joueur en tapant son nom, et touchez les joueurs enregistrés pour les choisir. Tirez l’ordre de passage au sort d’un seul bouton ou faites-le glisser, et les équipes peuvent être tirées au sort.",
           "Vérifiez les règles. Les règles officielles sont choisies par défaut, et vous pouvez choisir vos règles maison.",
           "Touchez les quilles tombées et validez le lancer. Les 12 quilles sont disposées comme dans le vrai jeu.",
           "Fifty compte les points, passe au joueur suivant et montre combien de points il manque à chacun pour gagner, et comment les obtenir.",

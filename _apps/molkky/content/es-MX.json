@@ -40,6 +40,10 @@
         "text": "Los 12 bolos están acomodados como los de verdad. Toca los que cayeron y confirma: un solo bolo vale su número y varios valen la cantidad que cayó."
       },
       {
+        "title": "Jugadores en segundos",
+        "text": "Escribe un nombre y el jugador ya está, con su propio color. Los jugadores se guardan, así que la próxima vez los eliges con un toque. Sortea el orden de tiro o arrástralo como quieras."
+      },
+      {
         "title": "Las reglas, automáticas",
         "text": "Exactamente 50 gana, pasarte de 50 te regresa a 25 y tres fallos seguidos te sacan del juego. Deshaz cualquier tiro, incluso después de ganar."
       },
@@ -467,6 +471,13 @@
         ]
       },
       {
+        "q": "¿Cómo se decide el orden de tiro?",
+        "a": [
+          "En la primera partida el orden normalmente se sortea. En las siguientes empieza quien tiene menos puntos y el ganador tira al último.",
+          "En [la app Fifty](page:app) puedes sortear el orden de tiro con un botón o arrastrarlo a su lugar. Para la revancha eliges el orden: según los resultados, el ganador primero, rotación, el mismo orden o al azar."
+        ]
+      },
+      {
         "q": "¿Cuánto dura una partida?",
         "a": [
           "Normalmente de 15 a 30 minutos con dos a cuatro jugadores. Más jugadores, más equipos o un final reñido la hacen más larga."
@@ -533,7 +544,7 @@
       {
         "h": "Cómo funciona Fifty",
         "ol": [
-          "Elige a los jugadores o arma equipos. Los jugadores se guardan para la próxima vez.",
+          "Elige a los jugadores o arma equipos. Agrega un jugador nuevo escribiendo su nombre y toca a los jugadores guardados para elegirlos. Sortea el orden de tiro con un botón o arrástralo a su lugar; los equipos también se pueden sortear.",
           "Revisa las reglas. Las reglas oficiales vienen elegidas, y puedes escoger tus propias reglas.",
           "Toca los bolos que cayeron y confirma el tiro. Los 12 bolos están acomodados como en el juego real.",
           "Fifty suma los puntos, pasa el turno y muestra cuántos puntos le faltan a cada quien para ganar y cómo conseguirlos.",

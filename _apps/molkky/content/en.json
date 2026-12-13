@@ -40,6 +40,10 @@
         "text": "The 12 pins are laid out like the real ones. Tap the pins that fell and confirm: one pin scores its number, several score their count."
       },
       {
+        "title": "Players in seconds",
+        "text": "Type a name and the player is in, with their own colour. Players are saved, so next time you pick them with one tap. Shuffle the throwing order or drag it the way you want."
+      },
+      {
         "title": "Rules done for you",
         "text": "Exactly 50 wins, over 50 drops you to 25, three misses in a row are out. Undo any throw, even after a win."
       },
@@ -467,6 +471,13 @@
         ]
       },
       {
+        "q": "How is the throwing order decided?",
+        "a": [
+          "In the first game the order is usually drawn at random. In the next games the player with the fewest points starts and the winner throws last.",
+          "In the [Fifty score keeper](page:app) you can shuffle the throwing order with one button or drag it into place. For rematches you choose the order: by results, winner first, rotate, same order or random."
+        ]
+      },
+      {
         "q": "How long does a game take?",
         "a": [
           "Usually 15–30 minutes with two to four players. More players, more teams or a tense ending make it longer."
@@ -533,7 +544,7 @@
       {
         "h": "How Fifty works",
         "ol": [
-          "Pick the players or make teams. Players are saved for next time.",
+          "Pick the players or make teams. Add a new player by typing a name, and tap saved players to pick them. Shuffle the throwing order with one button or drag it into place, and teams can be drawn at random.",
           "Check the rules. The official rules are set by default, and you can choose house rules.",
           "Tap the fallen pins and confirm the throw. The 12 pins are laid out as in the real game.",
           "Fifty counts the points, moves to the next turn and shows how many points each player needs to win and how to get them.",
