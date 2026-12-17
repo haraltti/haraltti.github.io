@@ -11,7 +11,7 @@
     "footerNav": "Pied de page",
     "contact": "Contact",
     "updated": "Dernière mise à jour",
-    "updatedDate": "2 octobre 2026",
+    "updatedDate": "17 décembre 2026",
     "comingSoon": "Bientôt disponible",
     "downloadOn": "Télécharger sur l’",
     "getItOn": "Disponible sur",
@@ -58,6 +58,14 @@
       {
         "title": "Historique et statistiques",
         "text": "Les parties terminées sont enregistrées dans l’historique, et chaque joueur a ses statistiques : victoires, pourcentage de victoires, points par lancer, lancers ratés et réussite des lancers de finition."
+      },
+      {
+        "title": "Partagez le résultat",
+        "text": "Partagez le résultat final en image : le gagnant ou le podium, et le classement final. Envoyez-le à vos amis ou enregistrez-le dans vos photos."
+      },
+      {
+        "title": "Écoutez le score",
+        "text": "Les annonces vocales donnent les points de chaque lancer et qui lance ensuite, sans regarder le téléphone. Choisissez la voix, la vitesse et la hauteur, ou ajoutez des effets sonores."
       },
       {
         "title": "Conçue pour l’extérieur",
@@ -109,8 +117,12 @@
         "ul": [
           "les parties en cours et terminées (scores et lancers),",
           "les joueurs que vous ajoutez (noms et couleurs),",
-          "vos réglages (langue, thème, couleur d’accent, dernières règles utilisées, état du consentement publicitaire),",
+          "vos réglages (langue, thème, couleur d’accent, dernières règles utilisées, choix des sons et de la voix, état du consentement publicitaire),",
           "une image d’arrière-plan, si vous en choisissez une. Vous la sélectionnez avec le sélecteur de photos du système, et l’application en garde une copie privée dans son propre espace de stockage."
+        ],
+        "after": [
+          "Si vous partagez un résultat, l’application crée une image sur votre téléphone. Elle ne quitte le téléphone que lorsque vous choisissez où l’envoyer ou l’enregistrer.",
+          "Les annonces vocales sont prononcées par le service vocal de votre téléphone. Sur Android, certaines de ses voix peuvent nécessiter une connexion internet. Le service vocal traite alors la phrase prononcée, qui peut contenir le nom d’un joueur, selon sa propre politique de confidentialité. Nous ne la recevons pas."
         ]
       },
       {
@@ -226,6 +238,19 @@
         "q": "À quoi sert le bouton Faute ?",
         "a": [
           "Utilisez-le quand un lancer enfreint les règles, par exemple si vous dépassez la ligne de lancer. Il rapporte 0 point et compte comme un lancer raté."
+        ]
+      },
+      {
+        "q": "L’application peut-elle annoncer les points à voix haute ?",
+        "a": [
+          "Oui. Activez **Paramètres → Sons → Annonces vocales**. Le téléphone annonce alors les points de chaque lancer et qui lance ensuite.",
+          "Sur iPhone, le mode silencieux coupe les sons. Les voix viennent du téléphone : certains appareils n’en ont qu’une seule en français."
+        ]
+      },
+      {
+        "q": "Comment partager le résultat ?",
+        "a": [
+          "À la fin de la partie, touchez **Partager le résultat**. L’application crée une image du résultat, et vous choisissez où l’envoyer ou l’enregistrer. Vous pouvez aussi partager une ancienne partie depuis l’historique."
         ]
       },
       {
@@ -544,7 +569,9 @@
           "**Tours :** l’application indique toujours à qui c’est le tour.",
           "**Corriger une erreur :** annulez n’importe quel lancer mal saisi, même après une victoire.",
           "**Historique et statistiques :** les parties terminées sont enregistrées, et chaque joueur a ses propres statistiques.",
-          "**Partie prolongée et podium :** après le gagnant, les autres peuvent jouer pour la 2e et la 3e place, et la partie se termine sur un podium."
+          "**Partie prolongée et podium :** après le gagnant, les autres peuvent jouer pour la 2e et la 3e place, et la partie se termine sur un podium.",
+          "**Partage :** le résultat final peut être partagé en image.",
+          "**Annonces vocales :** le téléphone annonce les points et qui lance ensuite."
         ],
         "after": [
           "Les règles avec des exemples : [Compter les points au Mölkky](page:scoring)."
@@ -557,7 +584,7 @@
           "Vérifiez les règles. Les règles officielles sont choisies par défaut, et vous pouvez choisir vos règles maison.",
           "Touchez les quilles tombées et validez le lancer. Les 12 quilles sont disposées comme dans le vrai jeu.",
           "Fifty compte les points, passe au joueur suivant et montre combien de points il manque à chacun pour gagner, et comment les obtenir.",
-          "À la fin, vous voyez les résultats et pouvez lancer une revanche avec les mêmes joueurs. La partie est enregistrée dans l’historique."
+          "À la fin, vous voyez les résultats et pouvez lancer une revanche avec les mêmes joueurs. La partie est enregistrée dans l’historique. Vous pouvez aussi partager le résultat en image."
         ]
       },
       {
@@ -581,6 +608,21 @@
         ],
         "after": [
           "En équipe, chaque lancer compte pour le joueur qui l’a lancé. L’historique et les statistiques restent sur votre téléphone."
+        ]
+      },
+      {
+        "h": "Annonces vocales et sons",
+        "p": [
+          "Activez les annonces vocales dans **Paramètres → Sons**, et le téléphone annonce après chaque lancer :"
+        ],
+        "ul": [
+          "les points du lancer et le total du joueur",
+          "combien de points il manque quand la victoire est proche",
+          "les lancers ratés, les retours à 25 et les éliminations",
+          "qui lance ensuite"
+        ],
+        "after": [
+          "Vous pouvez choisir la voix, la vitesse et la hauteur. Les voix sont celles du téléphone, leur nombre dépend donc de l’appareil. Les effets sonores ont leur propre réglage. Les deux sont désactivés tant que vous ne les activez pas."
         ]
       },
       {

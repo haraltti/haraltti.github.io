@@ -11,7 +11,7 @@
     "footerNav": "Pie de página",
     "contact": "Contacto",
     "updated": "Última actualización",
-    "updatedDate": "2 de octubre de 2026",
+    "updatedDate": "17 de diciembre de 2026",
     "comingSoon": "Próximamente",
     "downloadOn": "Descárgala en la",
     "getItOn": "Disponible en",
@@ -58,6 +58,14 @@
       {
         "title": "Historial y estadísticas",
         "text": "Las partidas terminadas se guardan en el historial, y cada jugador tiene estadísticas: victorias, porcentaje de victorias, puntos por tiro, fallos y qué tan seguido acierta el tiro para cerrar."
+      },
+      {
+        "title": "Comparte el resultado",
+        "text": "Comparte el resultado final como imagen: el ganador o el podio, y las posiciones finales. Mándala a tus amigos o guárdala en tus fotos."
+      },
+      {
+        "title": "Escucha el marcador",
+        "text": "Los anuncios de voz dicen los puntos de cada tiro y quién tira después, sin tener que ver el celular. Elige la voz, la velocidad y el tono, o agrega efectos de sonido."
       },
       {
         "title": "Hecha para el aire libre",
@@ -109,8 +117,12 @@
         "ul": [
           "las partidas en curso y las terminadas (puntajes y tiros),",
           "los jugadores que agregas (nombres y colores),",
-          "tus ajustes (idioma, tema, color de acento, las últimas reglas que usaste, el estado del consentimiento de anuncios),",
+          "tus ajustes (idioma, tema, color de acento, las últimas reglas que usaste, las opciones de sonido y voz, el estado del consentimiento de anuncios),",
           "una imagen de fondo, si eliges una. La seleccionas con el selector de fotos del sistema y la app guarda una copia privada en su propio almacenamiento."
+        ],
+        "after": [
+          "Si compartes un resultado, la app crea una imagen en tu celular. Solo sale del celular cuando eliges dónde enviarla o guardarla.",
+          "Los anuncios de voz los dice el servicio de voz de tu celular. En Android, algunas de sus voces pueden necesitar internet. En ese caso, el servicio de voz procesa la frase, que puede incluir el nombre de un jugador, según su propia política de privacidad. Nosotros no la recibimos."
         ]
       },
       {
@@ -226,6 +238,19 @@
         "q": "¿Qué hace el botón Falta?",
         "a": [
           "Úsalo cuando un tiro rompe las reglas, por ejemplo si pisas la línea de tiro. Vale 0 puntos y cuenta como fallo."
+        ]
+      },
+      {
+        "q": "¿La app puede decir los puntos en voz alta?",
+        "a": [
+          "Sí. Activa **Configuración → Sonidos → Anuncios de voz**. El celular dirá los puntos de cada tiro y quién tira después.",
+          "En iPhone, el modo silencio apaga los sonidos. Las voces son del celular, así que algunos equipos solo tienen una en español."
+        ]
+      },
+      {
+        "q": "¿Cómo comparto el resultado?",
+        "a": [
+          "Al final de la partida, toca **Compartir resultado**. La app crea una imagen del resultado y tú eliges dónde enviarla o guardarla. También puedes compartir una partida anterior desde el historial."
         ]
       },
       {
@@ -544,7 +569,9 @@
           "**Turnos:** la app siempre muestra a quién le toca.",
           "**Corregir errores:** deshaz cualquier tiro mal anotado, incluso después de ganar.",
           "**Historial y estadísticas:** las partidas terminadas se guardan, y cada jugador tiene sus propias estadísticas.",
-          "**Seguir jugando y podio:** después del ganador, los demás pueden jugar por el 2.º y el 3.er lugar, y la partida termina con un podio."
+          "**Seguir jugando y podio:** después del ganador, los demás pueden jugar por el 2.º y el 3.er lugar, y la partida termina con un podio.",
+          "**Compartir:** el resultado final se puede compartir como imagen.",
+          "**Anuncios de voz:** el celular dice los puntos y quién tira después."
         ],
         "after": [
           "Las reglas con ejemplos: [Cómo se cuentan los puntos](page:scoring)."
@@ -557,7 +584,7 @@
           "Revisa las reglas. Las reglas oficiales vienen elegidas, y puedes escoger tus propias reglas.",
           "Toca los bolos que cayeron y confirma el tiro. Los 12 bolos están acomodados como en el juego real.",
           "Fifty suma los puntos, pasa el turno y muestra cuántos puntos le faltan a cada quien para ganar y cómo conseguirlos.",
-          "Al final ves los resultados y puedes empezar la revancha con los mismos jugadores. La partida se guarda en el historial."
+          "Al final ves los resultados y puedes empezar la revancha con los mismos jugadores. La partida se guarda en el historial. También puedes compartir el resultado como imagen."
         ]
       },
       {
@@ -581,6 +608,21 @@
         ],
         "after": [
           "En el juego por equipos, cada tiro cuenta para quien lo tiró. El historial y las estadísticas se quedan en tu celular."
+        ]
+      },
+      {
+        "h": "Anuncios de voz y sonidos",
+        "p": [
+          "Activa los anuncios de voz en **Configuración → Sonidos** y el celular dirá después de cada tiro:"
+        ],
+        "ul": [
+          "los puntos del tiro y el total del jugador",
+          "cuántos puntos faltan cuando la victoria está cerca",
+          "los fallos, los regresos a 25 y las eliminaciones",
+          "quién tira después"
+        ],
+        "after": [
+          "Puedes elegir la voz, la velocidad y el tono. Las voces son las del celular, así que la cantidad depende del equipo. Los efectos de sonido tienen su propio interruptor. Ambos están apagados hasta que los actives."
         ]
       },
       {

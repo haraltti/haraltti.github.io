@@ -11,7 +11,7 @@
     "footerNav": "Alatunniste",
     "contact": "Yhteystiedot",
     "updated": "Päivitetty viimeksi",
-    "updatedDate": "2. lokakuuta 2026",
+    "updatedDate": "17. joulukuuta 2026",
     "comingSoon": "Tulossa pian",
     "downloadOn": "Lataa kaupasta",
     "getItOn": "Lataa kaupasta",
@@ -58,6 +58,14 @@
       {
         "title": "Pelihistoria ja tilastot",
         "text": "Pelatut pelit tallentuvat historiaan, ja jokaiselle pelaajalle lasketaan tilastot: voitot, voittoprosentti, pisteet heittoa kohden, ohiheitot ja lopetusheittojen osumat."
+      },
+      {
+        "title": "Jaa tulos",
+        "text": "Jaa lopputulos kuvana: voittaja tai palkintokoroke ja lopputilanne. Lähetä se kavereille tai tallenna kuviin."
+      },
+      {
+        "title": "Kuule pisteet",
+        "text": "Ääni-ilmoitukset kertovat heiton pisteet ja kuka heittää seuraavaksi, joten puhelinta ei tarvitse katsoa. Valitse ääni, nopeus ja korkeus tai ota mukaan ääniefektit."
       },
       {
         "title": "Tehty ulkokäyttöön",
@@ -109,8 +117,12 @@
         "ul": [
           "keskeneräiset ja päättyneet pelit (pisteet ja heitot),",
           "lisäämäsi pelaajat (nimet ja värit),",
-          "asetukset (kieli, teema, korostusväri, viimeksi käyttämäsi säännöt, mainossuostumuksen tila),",
+          "asetukset (kieli, teema, korostusväri, viimeksi käyttämäsi säännöt, äänivalinnat, mainossuostumuksen tila),",
           "taustakuva, jos valitset sellaisen. Valitset kuvan järjestelmän kuvavalitsimella, ja appi säilyttää siitä yksityisen kopion omassa tallennustilassaan."
+        ],
+        "after": [
+          "Jos jaat tuloksen, appi tekee kuvan puhelimessasi. Kuva lähtee puhelimesta vasta, kun valitset, minne lähetät tai tallennat sen.",
+          "Ääni-ilmoitukset puhuu puhelimesi oma puhepalvelu. Androidilla osa sen äänistä voi tarvita nettiyhteyden. Silloin puhepalvelu käsittelee puhuttavan lauseen, jossa voi olla pelaajan nimi, oman tietosuojakäytäntönsä mukaisesti. Me emme saa sitä."
         ]
       },
       {
@@ -226,6 +238,19 @@
         "q": "Mitä Virhe-nappi tekee?",
         "a": [
           "Käytä sitä, kun heitto rikkoo sääntöjä, esimerkiksi astut heittolinjan yli. Heitosta saa 0 pistettä, ja se lasketaan ohiheitoksi."
+        ]
+      },
+      {
+        "q": "Voiko appi kertoa pisteet ääneen?",
+        "a": [
+          "Voi. Laita päälle **Asetukset → Äänet → Ääni-ilmoitukset**. Puhelin kertoo silloin heiton pisteet ja kuka heittää seuraavaksi.",
+          "iPhonella äänetön tila hiljentää äänet. Puheäänet tulevat puhelimesta, joten joissakin puhelimissa niitä on suomeksi vain yksi."
+        ]
+      },
+      {
+        "q": "Miten jaan tuloksen?",
+        "a": [
+          "Napauta pelin lopussa **Jaa tulos**. Appi tekee tuloksesta kuvan, ja valitset itse, minne lähetät tai tallennat sen. Myös vanhemman pelin tuloksen voi jakaa pelihistoriasta."
         ]
       },
       {
@@ -544,7 +569,9 @@
           "**Vuorot:** sovellus näyttää aina, kenen vuoro on.",
           "**Virheiden korjaus:** väärin kirjatun heiton voi kumota, myös voiton jälkeen.",
           "**Historia ja tilastot:** pelatut pelit tallentuvat, ja jokaiselle pelaajalle kertyvät omat tilastot.",
-          "**Jatkopeli ja palkintokoroke:** voittajan jälkeen muut voivat pelata 2. ja 3. sijasta, ja lopuksi näet palkintokorokkeen."
+          "**Jatkopeli ja palkintokoroke:** voittajan jälkeen muut voivat pelata 2. ja 3. sijasta, ja lopuksi näet palkintokorokkeen.",
+          "**Jakaminen:** lopputuloksen voi jakaa kuvana.",
+          "**Ääni-ilmoitukset:** puhelin kertoo pisteet ja kuka heittää seuraavaksi."
         ],
         "after": [
           "Säännöt esimerkkeineen: [Mölkyn pistelasku](page:scoring)."
@@ -557,7 +584,7 @@
           "Tarkista säännöt. Viralliset säännöt ovat valmiina, ja talon säännöt voi valita itse.",
           "Napauta kaatuneet keilat ja vahvista heitto. Ruudulla on 12 keilaa samassa järjestyksessä kuin oikeassa pelissä.",
           "Fifty laskee pisteet, vaihtaa vuoron ja näyttää, montako pistettä kultakin puuttuu voittoon ja miten ne saa.",
-          "Pelin lopussa näet tulokset ja voit aloittaa uusinnan samoilla pelaajilla. Peli tallentuu pelihistoriaan."
+          "Pelin lopussa näet tulokset ja voit aloittaa uusinnan samoilla pelaajilla. Peli tallentuu pelihistoriaan. Tuloksen voi myös jakaa kuvana."
         ]
       },
       {
@@ -581,6 +608,21 @@
         ],
         "after": [
           "Joukkuepeleissä jokainen heitto lasketaan sille, joka sen heitti. Historia ja tilastot pysyvät puhelimessasi."
+        ]
+      },
+      {
+        "h": "Ääni-ilmoitukset ja äänet",
+        "p": [
+          "Kun laitat ääni-ilmoitukset päälle kohdasta **Asetukset → Äänet**, puhelin kertoo jokaisen heiton jälkeen:"
+        ],
+        "ul": [
+          "heiton pisteet ja pelaajan kokonaispisteet",
+          "montako pistettä puuttuu, kun voitto on lähellä",
+          "ohiheitot, putoamiset 25:een ja pelistä putoamiset",
+          "kuka heittää seuraavaksi"
+        ],
+        "after": [
+          "Voit valita puheäänen, puhenopeuden ja äänenkorkeuden. Äänet ovat puhelimen omia, joten niiden määrä riippuu puhelimesta. Ääniefekteillä on oma kytkin. Molemmat ovat pois päältä, kunnes otat ne käyttöön."
         ]
       },
       {

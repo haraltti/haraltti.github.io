@@ -11,7 +11,7 @@
     "footerNav": "Footer",
     "contact": "Contact",
     "updated": "Last updated",
-    "updatedDate": "2 October 2026",
+    "updatedDate": "17 December 2026",
     "comingSoon": "Coming soon",
     "downloadOn": "Download on the",
     "getItOn": "Get it on",
@@ -58,6 +58,14 @@
       {
         "title": "Game history and stats",
         "text": "Finished games are saved in the history, and each player gets stats: wins, win rate, points per throw, misses and how often they hit the winning throw."
+      },
+      {
+        "title": "Share the result",
+        "text": "Share the final result as a picture: the winner or the podium, and the final standings. Send it to friends or save it to your photos."
+      },
+      {
+        "title": "Hear the score",
+        "text": "Voice announcements say the points of each throw and who throws next, so nobody has to look at the phone. Choose the voice, speed and pitch, or add sound effects."
       },
       {
         "title": "Made for the outdoors",
@@ -109,8 +117,12 @@
         "ul": [
           "games in progress and finished games (scores and throws),",
           "the players you add (names and colours),",
-          "your settings (language, theme, accent colour, the rules you used last, ad consent state),",
+          "your settings (language, theme, accent colour, the rules you used last, sound and voice choices, ad consent state),",
           "a background picture, if you choose one. You pick it with the system’s photo picker, and the app keeps a private copy inside its own storage."
+        ],
+        "after": [
+          "If you share a result, the app makes a picture on your phone. It leaves the phone only when you choose where to send or save it.",
+          "Voice announcements are spoken by your phone’s own speech service. On Android, some of its voices may need an internet connection. The speech service then handles the spoken sentence, which can include a player’s name, under its own privacy policy. We do not receive it."
         ]
       },
       {
@@ -226,6 +238,19 @@
         "q": "What does the Foul button do?",
         "a": [
           "Use it when a throw breaks the rules, for example when you step over the throwing line. It scores 0 points and counts as a miss."
+        ]
+      },
+      {
+        "q": "Can the app say the score out loud?",
+        "a": [
+          "Yes. Turn on **Settings → Sounds → Voice announcements**. The phone then says the points of each throw and who throws next.",
+          "On iPhone, silent mode mutes the sounds. The voices come from the phone itself, so some phones have only one for your language."
+        ]
+      },
+      {
+        "q": "How do I share the result?",
+        "a": [
+          "At the end of a game, tap **Share the result**. The app makes a picture of the result, and you choose where to send or save it. You can also share an older game from the game history."
         ]
       },
       {
@@ -544,7 +569,9 @@
           "**Turns:** the app always shows whose turn it is.",
           "**Fixing mistakes:** undo any throw that was entered wrong, even after a win.",
           "**History and stats:** finished games are saved, and every player builds up their own stats.",
-          "**Play on and podium:** after the winner, the others can play for 2nd and 3rd place, and the game ends with a podium."
+          "**Play on and podium:** after the winner, the others can play for 2nd and 3rd place, and the game ends with a podium.",
+          "**Sharing:** the final result can be shared as a picture.",
+          "**Voice announcements:** the phone says the points and who throws next."
         ],
         "after": [
           "The rules with examples: [Mölkky scoring](page:scoring)."
@@ -557,7 +584,7 @@
           "Check the rules. The official rules are set by default, and you can choose house rules.",
           "Tap the fallen pins and confirm the throw. The 12 pins are laid out as in the real game.",
           "Fifty counts the points, moves to the next turn and shows how many points each player needs to win and how to get them.",
-          "At the end you see the results and can start a rematch with the same players. The game is saved in the game history."
+          "At the end you see the results and can start a rematch with the same players. The game is saved in the game history. You can also share the result as a picture."
         ]
       },
       {
@@ -581,6 +608,21 @@
         ],
         "after": [
           "In team games every throw counts for the player who threw it. The history and stats stay on your phone."
+        ]
+      },
+      {
+        "h": "Voice announcements and sounds",
+        "p": [
+          "Turn on voice announcements in **Settings → Sounds**, and the phone says after each throw:"
+        ],
+        "ul": [
+          "the points and the player’s total",
+          "how many points are missing when the win is close",
+          "misses, drops to 25 and knockouts",
+          "who throws next"
+        ],
+        "after": [
+          "You can choose the voice, the speed and the pitch. The voices are the phone’s own, so how many there are depends on the phone. Sound effects have their own switch. Both are off until you turn them on."
         ]
       },
       {
