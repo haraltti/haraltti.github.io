@@ -28,6 +28,8 @@ const STORES = {
     ios: 'https://apps.apple.com/app/id6818517936',
     android: 'https://play.google.com/store/apps/details?id=com.haraltti.fifty',
   },
+  // false: not coming to that store for now.
+  cornhole: { ios: null, android: false },
 };
 
 const LANGS = [
@@ -59,6 +61,12 @@ const T = {
       about: 'About the score keeper',
       icon: 'Fifty – Mölkky Score Keeper app icon',
     },
+    cornhole: {
+      text: 'A cornhole puzzle every day: toss bags at the board and land on exactly 21. With a score counter for real games.',
+      play: 'Play in your browser',
+      about: 'About the game',
+      icon: 'Cornhole Daily app icon',
+    },
     soonBoth: 'Coming soon to the App Store and Google Play.',
     soonIos: 'Coming soon to the App Store.',
     soonAndroid: 'Coming soon to Google Play.',
@@ -84,6 +92,12 @@ const T = {
       text: 'Pelaatko oikeaa mölkkyä pihalla? Napauta kaatuneet keilat, ja appi laskee pisteet ja hoitaa säännöt.',
       about: 'Lisää pistelaskurista',
       icon: 'Fifty – Mölkky-pistelaskurin kuvake',
+    },
+    cornhole: {
+      text: 'Joka päivä uusi cornhole-pulma: heitä pusseja laudalle ja pääse tasan 21:een. Mukana pistelaskuri oikeisiin peleihin.',
+      play: 'Pelaa selaimessa',
+      about: 'Lisää pelistä',
+      icon: 'Cornhole Dailyn kuvake',
     },
     soonBoth: 'Tulossa pian App Storeen ja Google Playhin.',
     soonIos: 'Tulossa pian App Storeen.',
@@ -111,6 +125,12 @@ const T = {
       about: 'En savoir plus sur le compteur',
       icon: 'Icône de Fifty – Mölkky compteur',
     },
+    cornhole: {
+      text: 'Un défi de cornhole chaque jour : lance des sacs sur la planche et atteins 21 pile. Avec un compteur de points pour les vraies parties.',
+      play: 'Jouer dans le navigateur',
+      about: 'À propos du jeu',
+      icon: 'Icône de l’app Cornhole Daily',
+    },
     soonBoth: 'Bientôt sur l’App Store et Google Play.',
     soonIos: 'Bientôt sur l’App Store.',
     soonAndroid: 'Bientôt sur Google Play.',
@@ -136,6 +156,12 @@ const T = {
       text: '¿Juegas mölkky de verdad en el jardín? Toca los bolos caídos y la app lleva los puntos y aplica las reglas.',
       about: 'Más sobre el marcador',
       icon: 'Ícono de Fifty – Mölkky marcador',
+    },
+    cornhole: {
+      text: 'Un reto de cornhole cada día: lanza bolsas a la tabla y llega a 21 exactos. Con marcador para partidas reales.',
+      play: 'Juega en el navegador',
+      about: 'Sobre el juego',
+      icon: 'Ícono de la app Cornhole Daily',
     },
     soonBoth: 'Pronto en la App Store y en Google Play.',
     soonIos: 'Pronto en la App Store.',
@@ -163,6 +189,12 @@ const T = {
       about: 'スコアアプリについて',
       icon: 'Fifty – Mölkky Score Keeperのアイコン',
     },
+    cornhole: {
+      text: '毎日新しいコーンホールパズル。バッグをボードに投げて、ぴったり21点を目指そう。本物の試合用のスコア計算付き。',
+      play: 'ブラウザで遊ぶ',
+      about: 'ゲームについて',
+      icon: 'Cornhole Dailyのアイコン',
+    },
     soonBoth: 'App StoreとGoogle Playで近日公開。',
     soonIos: 'App Storeで近日公開。',
     soonAndroid: 'Google Playで近日公開。',
@@ -186,6 +218,7 @@ function storeButtons(stores) {
 }
 
 function soonLine(t, stores) {
+  if (!stores.ios && stores.android === false) return `\n        <p class="soon">${esc(t.soonIos)}</p>`;
   if (!stores.ios && !stores.android) return `\n        <p class="soon">${esc(t.soonBoth)}</p>`;
   if (!stores.ios) return `\n        <p class="soon">${esc(t.soonIos)}</p>`;
   if (!stores.android) return `\n        <p class="soon">${esc(t.soonAndroid)}</p>`;
@@ -215,6 +248,7 @@ function page(lang) {
   const pumpsniperPage = lang.code === 'fi' ? '/pumpsniper/fi/' : lang.code === 'ja' ? '/pumpsniper/ja/' : lang.code === 'fr' ? '/pumpsniper/fr/' : '/pumpsniper/';
   const appDir = (slug) => (appLanguages(slug).includes(lang.code) ? lang.dir : '');
   const playLink = lang.code === 'en' ? '/molkkygame/play/?lang=en' : `/molkkygame/play/${lang.code}/`;
+  const cornholePlay = lang.code === 'en' ? '/cornhole/play/?lang=en' : `/cornhole/play/${lang.code}/`;
   const url = `${SITE}/${lang.dir}`;
   const alternates = LANGS.map((l) => `  <link rel="alternate" hreflang="${l.code}" href="${SITE}/${l.dir}">`)
     .concat(`  <link rel="alternate" hreflang="x-default" href="${SITE}/">`)
@@ -256,6 +290,19 @@ function page(lang) {
       actions: [...storeButtons(STORES.molkky), `<a class="btn" href="/molkky/${appDir('molkky')}">${esc(t.counter.about)}</a>`],
       soon: soonLine(t, STORES.molkky),
     }),
+    card({
+      slug: 'cornhole',
+      icon: t.cornhole.icon,
+      name: 'Cornhole Daily',
+      href: `/cornhole/${appDir('cornhole')}`,
+      text: t.cornhole.text,
+      actions: [
+        `<a class="btn primary" href="${cornholePlay}">${esc(t.cornhole.play)}</a>`,
+        ...storeButtons(STORES.cornhole),
+        `<a class="btn" href="/cornhole/${appDir('cornhole')}">${esc(t.cornhole.about)}</a>`,
+      ],
+      soon: soonLine(t, STORES.cornhole),
+    }),
   ];
 
   // Search Console verifies the site with this tag on the root page; it must stay there.
@@ -282,6 +329,7 @@ function page(lang) {
           { '@type': 'ListItem', position: 1, name: 'PumpSniper', url: `${SITE}${pumpsniperPage}` },
           { '@type': 'ListItem', position: 2, name: t.game.name, url: `${SITE}/molkkygame/${appDir('molkkygame')}` },
           { '@type': 'ListItem', position: 3, name: t.counter.name, url: `${SITE}/molkky/${appDir('molkky')}` },
+          { '@type': 'ListItem', position: 4, name: 'Cornhole Daily', url: `${SITE}/cornhole/${appDir('cornhole')}` },
         ],
       },
     ],

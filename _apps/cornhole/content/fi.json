@@ -1,0 +1,339 @@
+{
+  "htmlLang": "fi",
+  "label": "Suomi",
+  "appName": "Cornhole Daily",
+  "ui": {
+    "skip": "Siirry sisältöön",
+    "languageLabel": "Kieli",
+    "navHome": "Etusivu",
+    "navPrivacy": "Tietosuojaseloste",
+    "navSupport": "Tuki",
+    "footerNav": "Alatunniste",
+    "contact": "Yhteystiedot",
+    "updated": "Päivitetty viimeksi",
+    "updatedDate": "18. joulukuuta 2026",
+    "comingSoon": "Tulossa pian",
+    "downloadOn": "Lataa kaupasta",
+    "getItOn": "Lataa kaupasta",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "mascotAlt": "Bagsy, hymyilevä sininen cornhole-pussi, ja sen punainen kilpakumppani",
+    "navRules": "Näin pelaat"
+  },
+  "home": {
+    "title": "Cornhole Daily – päivän cornhole-pulma",
+    "description": "Heitä pusseja laudalle ja pääse tasan 21 pisteeseen. Uusi cornhole-pulma joka päivä, sama kaikille, ja par, jonka voit alittaa. Lisäksi pistelaskuri oikeisiin peleihin. Ei tiliä.",
+    "heading": "Cornhole Daily",
+    "tagline": "Pääse tasan 21:een.",
+    "intro": [
+      "Cornhole Daily on cornhole-pulmapeli. Vedä alas, tähtää ja päästä irti: liuku laskeutuu lyhyeksi ja liukuu laudalla, kaari lentää korkealta ja pysähtyy lähes siihen, mihin laskeutuu. Pussi reiässä tuo 3 pistettä, laudalla 1, ja yli 21:n menevä heitto pudottaa takaisin 13:een.",
+      "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: punaiset estepussit vartioivat lautaa, ja sinulla on valmiiksi pisteitä. Pääse tasan 21:een ja yritä alittaa par, eli pussimäärä, jonka taitava pelaaja tarvitsee. Harjoitella voit niin paljon kuin haluat.",
+      "**Pelaatteko oikeaa cornholea?** Apissa on myös pistelaskuri kahdelle joukkueelle: se pitää pisteet kierros kierrokselta, näyttää kumman vuoro on heittää ja hoitaa kumoavan pistelaskun, tavoitteena 11, 15 tai 21.",
+      "**[Pelaa päivän pulma selaimessa](https://haraltti.github.io/cornhole/play/?lang=fi)**, ei asennusta.",
+      "Uusi pelaaja? Lue [näin pelaat](page:rules)."
+    ],
+    "storesNote": "Ilmainen App Storessa. Tulossa pian.",
+    "featuresTitle": "Mitä saat",
+    "features": [
+      {
+        "title": "Päivän pulma",
+        "text": "Yksi uusi asetelma päivässä, sama kaikille. Yksi yritys ja par, jonka voit alittaa."
+      },
+      {
+        "title": "Liuku ja kaari",
+        "text": "Liuku laskeutuu lyhyeksi ja liukuu eteenpäin. Kaari lentää esteiden yli ja pysähtyy lähes paikalleen."
+      },
+      {
+        "title": "Pussit tönivät toisiaan",
+        "text": "Tönäise este pois tieltä tai oma pussisi reikään. Pisteet lasketaan sen mukaan, mihin pussit pysähtyvät."
+      },
+      {
+        "title": "Par ja tilastot",
+        "text": "Näet, miten päiväsi menivät pariin verrattuna, sekä putkesi, parhaan putkesi ja voittoprosenttisi."
+      },
+      {
+        "title": "Haasta kaveri",
+        "text": "Lähetä harjoituksen tulos kaverille. Linkki avaa saman asetelman, ja lopuksi näet, kumpi tarvitsi vähemmän pusseja."
+      },
+      {
+        "title": "Pistelaskuri",
+        "text": "Pelaatteko oikeaa cornholea? Laskuri pitää kahden joukkueen pisteet kierros kierrokselta, näyttää kumman vuoro on ja hoitaa kumoavan pistelaskun."
+      },
+      {
+        "title": "Bagsy",
+        "text": "Sininen pussi kasvoineen hurraa hyville heitoille ja murjottaa huonoille. Sen punainen kilpakumppani virnistää, kun esteet voittavat."
+      },
+      {
+        "title": "Ei tiliä, toimii ilman verkkoa",
+        "text": "Ei rekisteröitymistä eikä kirjautumista. Pulmat tehdään puhelimessasi, ja tuloksesi pysyvät siellä."
+      }
+    ],
+    "related": {
+      "title": "Myös Haraltti Appsilta",
+      "items": [
+        {
+          "slug": "molkkygame",
+          "name": "Fifty – Mölkkypeli",
+          "text": "Päivittäinen heittopulma mölkyn säännöillä: kaada keiloja ja pääse tasan 50 pisteeseen."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "heading": "Tietosuojaseloste",
+    "description": "Näin Cornhole Daily -appi käsittelee tietoja: ei käyttäjätilejä, tiedot pysyvät laitteellasi, mainokset Google AdMobin kautta, suostumusvalinnat ja tietojen poistaminen.",
+    "intro": [
+      "Tässä selosteessa kerrotaan, mitä Cornhole Daily -appi (”appi”) tekee tiedoilla. Appi on tehty tarkoituksella yksinkertaiseksi: käyttäjätilejä ei ole, eikä meillä ole palvelinta, joka keräisi tietojasi.",
+      "Peliä voi pelata myös selaimessa osoitteessa haraltti.github.io/cornhole/play. Selainversio ei näytä mainoksia eikä kerää tietoja: tuloksesi tallentuvat vain selaimeesi."
+    ],
+    "sections": [
+      {
+        "h": "Lyhyesti",
+        "ul": [
+          "Ei käyttäjätilejä eikä rekisteröitymistä.",
+          "Päivän pulmien tulokset, asetukset ja taustakuva tallentuvat vain laitteellesi.",
+          "Appi on ilmainen ja näyttää mainoksia Google AdMobin kautta. Google käsittelee joitakin tietoja mainosten näyttämiseksi ja mittaamiseksi (ks. alla).",
+          "Euroopassa appi kysyy ensin suostumustasi, ja iPhonella se voi kysyä myös seurantalupaa.",
+          "Appia ei ole suunnattu alle 13-vuotiaille.",
+          "Kun poistat apin, kaikki apin tallentamat tiedot poistuvat."
+        ]
+      },
+      {
+        "h": "Mitä jää laitteellesi",
+        "p": [
+          "Appi tallentaa seuraavat tiedot vain puhelimeesi. Emme näe niitä, eikä niitä koskaan lähetetä minnekään:"
+        ],
+        "ul": [
+          "pelaamasi päivän pulmat (heitot, tulos ja putki),",
+          "pistelaskurin peli ja joukkueiden nimet,",
+          "asetukset (kieli, teema, korostusväri, värinä, äänet, mainossuostumuksen tila),",
+          "taustakuva, jos valitset sellaisen. Valitset kuvan järjestelmän kuvavalitsimella, ja appi säilyttää siitä yksityisen kopion omassa tallennustilassaan."
+        ]
+      },
+      {
+        "h": "Mainokset ja Google AdMob",
+        "p": [
+          "Appi on ilmainen, ja sitä rahoittavat mainokset. Mainokset tuottaa Google AdMob (Google). Mainosten näyttämistä, mittaamista ja suojaamista varten Google voi kerätä ja käyttää:"
+        ],
+        "ul": [
+          "laitetunnisteita, kuten mainostunnusta,",
+          "IP-osoitettasi ja siitä johdettua likimääräistä sijaintia,",
+          "apin ja mainosten käyttö- ja diagnostiikkatietoja, kuten mainosten katselu- ja vuorovaikutustietoja, laitemallia ja käyttöjärjestelmän versiota."
+        ],
+        "after": [
+          "Google kerää ja käsittelee nämä tiedot omien käytäntöjensä mukaisesti. Emme saa niitä itse, vaan näemme vain yhteenvetotilastoja, kuten mainosnäyttöjen määrän. Lue lisää: [Miten Google käyttää tietoja sivustoilta tai sovelluksista, joissa sen palveluita käytetään](https://policies.google.com/technologies/partner-sites) ja [Googlen tietosuojakäytäntö](https://policies.google.com/privacy).",
+          "Mainokset näkyvät bannerina peliruudussa, koko ruudun mainoksena pelin jälkeen ja mainoksena apin avautuessa. Mainosta ei koskaan näytetä kesken heiton."
+        ]
+      },
+      {
+        "h": "Suostumusvalintasi",
+        "p": [
+          "Euroopan talousalueella, Isossa-Britanniassa ja muilla alueilla, joilla laki sitä vaatii, appi näyttää Googlen suostumuslomakkeen (UMP, User Messaging Platform) ennen ensimmäistä mainospyyntöä. Valintasi ratkaisee, saako mainoksia personoida.",
+          "Voit tarkistaa tai muuttaa valintaasi milloin tahansa apissa: **Asetukset → Mainokset ja tietosuoja → Mainosten tietosuoja-asetukset** (näkyy alueilla, joilla suostumus koskee sinua)."
+        ]
+      },
+      {
+        "h": "Seurantalupa iPhonella",
+        "p": [
+          "Suostumuslomakkeen jälkeen appi voi pyytää lupaa seurata sinua muiden yritysten appien ja verkkosivustojen välillä (Applen App Tracking Transparency). Jos kieltäydyt, voit silti käyttää koko appia ja näet edelleen mainoksia, mutta niitä ei personoida tällaisen seurannan avulla.",
+          "Voit muuttaa valintaa myöhemmin iOS:n **Asetukset → Tietosuoja ja turvallisuus → Seuranta** -kohdassa tai apin omalla asetussivulla iOS:n Asetuksissa."
+        ]
+      },
+      {
+        "h": "Apin päivitykset",
+        "p": [
+          "Appi voi saada koodinsa päivityksiä langattomasti Expon EAS Update -palvelun kautta. Kun appi käynnistyy, se ottaa yhteyden Expon palvelimiin tarkistaakseen päivitykset. Kuten jokainen internet-yhteys, tämä kertoo Expolle teknisiä tietoja, kuten IP-osoitteesi, alustan ja apin version. Emme saa tätä kautta henkilötietoja. Katso [Expon tietosuojakäytäntö](https://expo.dev/privacy)."
+        ]
+      },
+      {
+        "h": "Lapset",
+        "p": [
+          "Appi on tarkoitettu koko perheelle, mutta sitä ei ole suunnattu alle 13-vuotiaille, emmekä tietoisesti kerää henkilötietoja alle 13-vuotiailta lapsilta. Appi ilmoittaa Googlelle, ettei se ole lapsille suunnattu, ja rajaa mainokset PG-luokituksen tai lievemmän sisältöön.",
+          "Jos uskot, että lapsi on antanut meille henkilötietoja, ota yhteyttä, niin autamme."
+        ]
+      },
+      {
+        "h": "Tietojesi poistaminen",
+        "p": [
+          "Emme säilytä tietojasi palvelimella, joten meillä ei ole mitään poistettavaa. Kun poistat apin puhelimestasi, kaikki tulokset, asetukset ja taustakuva poistuvat sen mukana.",
+          "Googlen mainoksia varten säilyttämiä tietoja hallitaan Google-tililläsi, [Omat mainoskeskus](https://myadcenter.google.com/) -palvelussa."
+        ]
+      },
+      {
+        "h": "Oikeutesi",
+        "p": [
+          "Koska emme käsittele henkilötietojasi itse, mainoksiin käytettyjä tietoja koskevat pyynnöt kannattaa osoittaa Googlelle, joka on niiden itsenäinen rekisterinpitäjä. Kaikessa muussa voit ottaa meihin yhteyttä, niin vastaamme."
+        ]
+      },
+      {
+        "h": "Muutokset selosteeseen",
+        "p": [
+          "Jos appi muuttuu tavalla, joka vaikuttaa tietoihisi, päivitämme tämän sivun ja yläreunan päivämäärän."
+        ]
+      },
+      {
+        "h": "Yhteystiedot",
+        "p": [
+          "Julkaisija ja rekisterinpitäjä: Harri Heikkilä, Suomi. Kysymykset tietosuojasta: {email}."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "heading": "Tuki",
+    "description": "Apua Cornhole Dailyyn: miten heitetään, pisteet, par, päivän pulma, pistelaskuri, puhelimen vaihto ja mainosten tietosuoja-asetukset.",
+    "intro": [
+      "Vastauksia yleisiin kysymyksiin Cornhole Dailysta. Jos et löydä omaasi, kirjoita meille."
+    ],
+    "faq": [
+      {
+        "q": "Miten heitän pussin?",
+        "a": [
+          "Vedä laudalla alaspäin ja päästä irti, kuin vetäisit ritsaa. Vedon suunta ratkaisee, minne pussi lentää, ja vedon pituus, kuinka kovaa heität.",
+          "Valitse **Liuku** matalaan heittoon, joka laskeutuu lyhyeksi ja liukuu, tai **Kaari** korkeaan heittoon, joka pysähtyy lähes siihen, mihin laskeutuu."
+        ]
+      },
+      {
+        "q": "Miten pisteet lasketaan?",
+        "a": [
+          "Pulmassa käytetään cornholen pistelaskua tarkalla tavoitteella:"
+        ],
+        "ul": [
+          "Pussi reiässä tuo 3 pistettä, pussi laudalla 1 pisteen, pussi nurmella ei mitään.",
+          "Pisteet lasketaan sen mukaan, mihin pussit jäävät, kun kaikki on pysähtynyt, joten myöhemmin reikään tönäisty pussi tuo silti 3 pistettä.",
+          "Voitat, kun pääset tasan 21:een. Yli 21 pudottaa takaisin 13:een ja päättää kierroksen.",
+          "Sinulla on kolme neljän pussin kierrosta. Jokaisen kierroksen jälkeen pisteet kirjataan ja lauta tyhjennetään."
+        ]
+      },
+      {
+        "q": "Mikä on par?",
+        "a": [
+          "Par on pussimäärä, jonka taitava ja huolellinen pelaaja tarvitsee pulmaan. Appi laskee sen pelaamalla pulman itse. Jos ratkaiset pulman vähemmillä pusseilla, olet alle parin."
+        ]
+      },
+      {
+        "q": "Miksi päivän pulman voi pelata vain kerran?",
+        "a": [
+          "Päivän pulma on sama kaikille, joten jokainen saa yhden yrityksen. Heittosi tallentuvat pelatessa, ja pulma jatkuu siitä, mihin jäit, jos suljet apin. **Harjoittele**-tilaa voit pelata niin usein kuin haluat."
+        ]
+      },
+      {
+        "q": "Miten haastan kaverin?",
+        "a": [
+          "Pelaa **Harjoittele**-peli loppuun ja paina tulosnäkymässä **Haasta kaveri**. Kaverisi saa linkin, joka avaa täsmälleen saman asetelman selaimessa ilman asennusta. Lopuksi näette, kumpi tarvitsi vähemmän pusseja."
+        ]
+      },
+      {
+        "q": "Miten pistelaskuri toimii?",
+        "a": [
+          "Avaa **Pistelaskuri**, nimeä joukkueet ja valitse, kumpi heittää ensin, tavoite ja lasketaanko kierroksesta vain erotus (kumoava pistelasku).",
+          "Vuorokortti näyttää, kenen pussi on seuraavana: joukkueet heittävät vuorotellen pussi kerrallaan, ja pisteitä saanut joukkue aloittaa seuraavan kierroksen. Kun kaikki 8 pussia on heitetty, merkitse, mihin kunkin joukkueen pussit jäivät, myös ne, jotka toinen joukkue tönäisi reikään tai laudalta."
+        ]
+      },
+      {
+        "q": "Tarvitseeko appi verkkoyhteyden?",
+        "a": [
+          "Ei. Kaikki toimii ilman verkkoa, myös säännöt. Verkkoyhteyttä käytetään vain mainosten näyttämiseen ja päivitysten tarkistamiseen."
+        ]
+      },
+      {
+        "q": "Mitä tuloksilleni tapahtuu, kun vaihdan puhelinta?",
+        "a": [
+          "Tiliä tai pilvisynkronointia ei ole, joten appi ei siirrä tietojasi uuteen puhelimeen itsestään. Tulokset, putki, pistelaskuri ja asetukset tallentuvat vain laitteelle.",
+          "Jos palautat vanhan puhelimesi täyden varmuuskopion (iCloud-varmuuskopio), apin tiedot voivat tulla mukana varmuuskopiointiasetuksistasi riippuen. Muuten aloitat uudessa puhelimessa alusta."
+        ]
+      },
+      {
+        "q": "Miten muutan mainosten tietosuoja-asetuksia?",
+        "a": [
+          "Avaa apissa **Asetukset → Mainokset ja tietosuoja**. Siellä, missä suostumusta tarvitaan (esimerkiksi EU:ssa), on **Mainosten tietosuoja-asetukset** -painike, joka avaa Googlen suostumuslomakkeen uudelleen.",
+          "iPhonella voit muuttaa seurantalupaa myös iOS:n Asetuksissa → Tietosuoja ja suojaus → Seuranta. Lisätietoja on [tietosuojaselosteessa](page:privacy)."
+        ]
+      },
+      {
+        "q": "Miten poistan tietoni?",
+        "a": [
+          "Poista appi puhelimestasi. Kaikki tulokset, asetukset ja taustakuva poistuvat sen mukana."
+        ]
+      },
+      {
+        "q": "Teksti ei mahdu tai jokin näyttää väärältä.",
+        "a": [
+          "Kerro meille, mitä puhelinta ja kieltä käytät ja mitä näit. Kuvakaappaus auttaa."
+        ]
+      }
+    ],
+    "contactTitle": "Yhteystiedot",
+    "contactText": [
+      "Kysymykset, virheilmoitukset ja palaute: {email}. Vastaamme niin pian kuin voimme."
+    ]
+  },
+  "rules": {
+    "title": "Näin pelaat Cornhole Dailya",
+    "description": "Näin pelaat Cornhole Dailya: vedä ja heitä, liuku tai kaari, pisteet reiästä ja laudalta, tasan 21, par, esteet ja päivän pulma.",
+    "heading": "Näin pelaat",
+    "updated": "2026-12-18",
+    "intro": [
+      "Cornhole Daily on pulmapeli cornholen pistelaskulla. Tässä on kaikki, mitä tarvitset ensimmäisestä heitosta parin alittamiseen."
+    ],
+    "sections": [
+      {
+        "h": "Tavoite",
+        "p": [
+          "Jokaisessa pulmassa sinulla on valmiiksi pisteitä. Heitä sinisiä pussejasi niin, että pääset **tasan 21 pisteeseen**. Par kertoo, montako pussia taitava pelaaja tarvitsee: yritä päästä alle sen."
+        ]
+      },
+      {
+        "h": "Pisteet",
+        "p": [
+          "Pussi reiässä tuo **3 pistettä** ja pussi laudalla **1 pisteen**. Nurmella oleva pussi ei tuo mitään. Pisteet lasketaan sen mukaan, mihin pussit pysähtyvät, joten myöhemmin reikään tönäisty pussi tuo silti 3 pistettä, ja laudalta tönäisty pussi menettää pisteensä."
+        ]
+      },
+      {
+        "h": "Yli 21",
+        "p": [
+          "Jos menet yli 21:n, putoat takaisin **13 pisteeseen**, ja kierros päättyy."
+        ]
+      },
+      {
+        "h": "Kierrokset",
+        "p": [
+          "Sinulla on **kolme neljän pussin kierrosta**. Jokaisen kierroksen jälkeen pussiesi pisteet kirjataan ja lauta tyhjennetään. Jos et ole päässyt 21:een kolmannen kierroksen jälkeen, peli päättyy."
+        ]
+      },
+      {
+        "h": "Heittäminen",
+        "p": [
+          "Vedä laudalla alaspäin mistä kohtaa tahansa ja päästä irti, kuin vetäisit ritsaa. Nuoli näyttää suunnan ja palkki heiton voiman."
+        ]
+      },
+      {
+        "h": "Liuku ja kaari",
+        "p": [
+          "**Liuku** laskeutuu lyhyeksi ja liukuu laudalla eteenpäin: hyvä, kun tie reikään on vapaa. **Kaari** lentää korkealta ja pysähtyy lähes siihen, mihin laskeutuu: hyvä esteiden yli. Toisen pussin päälle laskeutuva pussi jää kiinni eikä juuri liu'u."
+        ]
+      },
+      {
+        "h": "Esteet",
+        "p": [
+          "Punaiset pussit ovat tielläsi. Kaksi niistä vartioi reiän edustaa. Pussit tönivät toisiaan: voit tönäistä esteen sivuun tai oman pussisi reikään."
+        ]
+      },
+      {
+        "h": "Päivän pulma",
+        "p": [
+          "Kaikki saavat joka päivä saman asetelman, numeroituna ensimmäisestä pulmasta. Sen voi pelata kerran, ja putkesi kasvaa jokaisena päivänä, kun pääset tasan 21:een. Harjoitella voit niin paljon kuin haluat uusilla asetelmilla, ja niilläkin on par."
+        ]
+      },
+      {
+        "h": "Pistelaskuri",
+        "p": [
+          "Pelaatteko oikeaa cornholea pihalla? Avaa **Pistelaskuri**, nimeä joukkueet ja valitse, kumpi heittää ensin. Joukkueet heittävät vuorotellen pussi kerrallaan, ja laskuri näyttää, kenen pussi on seuraavana. Kun kaikki 8 pussia on heitetty, merkitse, mihin kunkin joukkueen pussit jäivät: reiässä 3, laudalla 1, myös toisen joukkueen reikään tai laudalta tönäisemät. Kumoavassa pistelaskussa vain kierroksen erotus lasketaan. Pelatkaa 21:een, 15:een tai 11:een, ja valitse, putoaako yli menevä takaisin."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Pelaa päivän pulma selaimessa](https://haraltti.github.io/cornhole/play/?lang=fi)**, ei asennusta."
+    ]
+  }
+}

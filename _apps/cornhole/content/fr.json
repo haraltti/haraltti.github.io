@@ -1,0 +1,339 @@
+{
+  "htmlLang": "fr",
+  "label": "Français",
+  "appName": "Cornhole Daily",
+  "ui": {
+    "skip": "Aller au contenu",
+    "languageLabel": "Langue",
+    "navHome": "Accueil",
+    "navPrivacy": "Confidentialité",
+    "navSupport": "Assistance",
+    "footerNav": "Pied de page",
+    "contact": "Contact",
+    "updated": "Dernière mise à jour",
+    "updatedDate": "18 décembre 2026",
+    "comingSoon": "Bientôt disponible",
+    "downloadOn": "Télécharger sur l’",
+    "getItOn": "Disponible sur",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "mascotAlt": "Bagsy, un sac de cornhole bleu souriant, à côté de son rival rouge",
+    "navRules": "Comment jouer"
+  },
+  "home": {
+    "title": "Cornhole Daily : un défi de cornhole par jour",
+    "description": "Lance tes sacs sur la planche et atteins 21 pile. Un nouveau défi de cornhole chaque jour, le même pour tous, avec un par à battre. Et un compteur de points pour les vraies parties. Sans compte.",
+    "heading": "Cornhole Daily",
+    "tagline": "Atteins 21 pile.",
+    "intro": [
+      "Cornhole Daily est un jeu de réflexion autour du cornhole. Tire vers le bas, vise et relâche : un lancer glissé atterrit court et glisse sur la planche, un lob vole haut et s’arrête presque là où il atterrit. Un sac dans le trou vaut 3 points, un sac sur la planche 1 point, et dépasser 21 te ramène à 13.",
+      "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : des sacs rouges font obstacle sur la planche, et tu pars avec quelques points. Atteins 21 pile et essaie de battre le par, le nombre de sacs dont un bon joueur a besoin. Ensuite, entraîne-toi autant que tu veux.",
+      "**Tu joues au vrai cornhole ?** L’appli a aussi un compteur de points pour deux équipes : il tient le score manche par manche, montre à qui c’est le tour de lancer et gère les points annulés, avec un objectif de 11, 15 ou 21.",
+      "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/cornhole/play/?lang=fr)**, sans installation.",
+      "Nouveau dans le jeu ? Lis [comment jouer](page:rules)."
+    ],
+    "storesNote": "Gratuite sur l’App Store. Bientôt disponible.",
+    "featuresTitle": "Ce que tu obtiens",
+    "features": [
+      {
+        "title": "Un défi par jour",
+        "text": "Une nouvelle donne par jour, la même pour tous. Tu as un seul essai, et un par à battre."
+      },
+      {
+        "title": "Glissé et lob",
+        "text": "Le lancer glissé atterrit court et continue sur la planche. Le lob passe au-dessus des obstacles et s’arrête presque net."
+      },
+      {
+        "title": "Des sacs qui se poussent",
+        "text": "Écarte un obstacle de ton chemin, ou pousse ton propre sac dans le trou. Les points comptent là où les sacs s’arrêtent."
+      },
+      {
+        "title": "Par et statistiques",
+        "text": "Vois comment se sont passés tes jours par rapport au par, avec ta série, ta meilleure série et ton pourcentage de victoires."
+      },
+      {
+        "title": "Défie un ami",
+        "text": "Envoie un résultat d’entraînement à un ami. Le lien ouvre la même donne, et à la fin vous voyez qui a eu besoin de moins de sacs."
+      },
+      {
+        "title": "Compteur de points",
+        "text": "Tu joues au vrai cornhole ? Le compteur tient le score de deux équipes manche par manche, montre à qui le tour et gère les points annulés."
+      },
+      {
+        "title": "Bagsy",
+        "text": "Un sac bleu avec une bouille applaudit tes bons lancers et boude après les mauvais. Son rival rouge, lui, sourit quand les obstacles l’emportent."
+      },
+      {
+        "title": "Sans compte, hors connexion",
+        "text": "Aucune inscription, aucune connexion. Les défis sont créés sur ton téléphone, et tes résultats y restent."
+      }
+    ],
+    "related": {
+      "title": "Aussi de Haraltti Apps",
+      "items": [
+        {
+          "slug": "molkkygame",
+          "name": "Fifty – Mölkky jeu",
+          "text": "Un défi de lancer par jour aux règles du mölkky : fais tomber les quilles et atteins 50 pile."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "heading": "Politique de confidentialité",
+    "description": "Comment l’application Cornhole Daily traite les données : aucun compte, données conservées sur votre appareil, publicités via Google AdMob, choix de consentement et suppression des données.",
+    "intro": [
+      "Cette politique explique ce que fait l’application Cornhole Daily (« l’application ») des informations. Nous l’avons volontairement gardée simple : il n’y a aucun compte utilisateur et nous n’exploitons aucun serveur qui collecterait vos données.",
+      "Le jeu se joue aussi dans un navigateur, à l’adresse haraltti.github.io/cornhole/play. La version navigateur n’affiche aucune publicité et ne collecte aucune donnée : vos résultats restent uniquement dans votre navigateur."
+    ],
+    "sections": [
+      {
+        "h": "En bref",
+        "ul": [
+          "Aucun compte utilisateur, aucune inscription.",
+          "Vos résultats des défis du jour, vos réglages et votre image d’arrière-plan sont conservés uniquement sur votre appareil.",
+          "L’application est gratuite et affiche des publicités via Google AdMob. Google traite certaines données pour afficher et mesurer les publicités (voir ci-dessous).",
+          "En Europe, l’application demande d’abord votre consentement et, sur iPhone, elle peut aussi demander l’autorisation de suivi.",
+          "L’application ne s’adresse pas aux enfants de moins de 13 ans.",
+          "Supprimer l’application supprime toutes les données qu’elle a enregistrées."
+        ]
+      },
+      {
+        "h": "Ce qui reste sur votre appareil",
+        "p": [
+          "L’application enregistre les éléments suivants uniquement sur votre téléphone. Nous ne pouvons pas les voir et ils ne sont jamais envoyés :"
+        ],
+        "ul": [
+          "les défis du jour que vous avez joués (vos lancers, le résultat et votre série),",
+          "la partie en cours du compteur de points et les noms des équipes,",
+          "vos réglages (langue, thème, couleur d’accent, vibrations, sons, état du consentement publicitaire),",
+          "une image d’arrière-plan, si vous en choisissez une. Vous la sélectionnez avec le sélecteur de photos du système, et l’application en garde une copie privée dans son propre espace de stockage."
+        ]
+      },
+      {
+        "h": "Publicités et Google AdMob",
+        "p": [
+          "L’application est gratuite et financée par la publicité. Les publicités sont fournies par Google AdMob (Google). Pour afficher, mesurer et sécuriser les publicités, Google peut collecter et utiliser :"
+        ],
+        "ul": [
+          "des identifiants d’appareil, comme l’identifiant publicitaire,",
+          "votre adresse IP et la position approximative qui en est déduite,",
+          "des informations d’utilisation et de diagnostic sur l’application et les publicités, comme les affichages et interactions, le modèle d’appareil et la version du système."
+        ],
+        "after": [
+          "Google collecte et traite ces données selon ses propres règles. Nous ne les recevons pas : nous voyons seulement des statistiques agrégées, comme le nombre d’affichages publicitaires. Pour en savoir plus, consultez [Comment Google utilise les informations provenant de sites ou d’applications qui utilisent ses services](https://policies.google.com/technologies/partner-sites) et les [Règles de confidentialité de Google](https://policies.google.com/privacy).",
+          "Les publicités apparaissent sous forme de bannière sur l’écran de jeu, en plein écran après une partie et à l’ouverture de l’application. Aucune publicité n’est jamais affichée au milieu d’un lancer."
+        ]
+      },
+      {
+        "h": "Vos choix de consentement",
+        "p": [
+          "Dans l’Espace économique européen, au Royaume-Uni et dans les autres régions où la loi l’exige, l’application affiche le formulaire de consentement de Google (UMP, User Messaging Platform) avant la première demande de publicité. Votre choix détermine si les publicités peuvent être personnalisées.",
+          "Vous pouvez consulter ou modifier votre choix à tout moment dans l’application : **Paramètres → Publicités et confidentialité → Confidentialité des publicités** (affiché là où le consentement s’applique)."
+        ]
+      },
+      {
+        "h": "Autorisation de suivi sur iPhone",
+        "p": [
+          "Après le formulaire de consentement, l’application peut demander l’autorisation de vous suivre à travers les applications et sites d’autres entreprises (App Tracking Transparency d’Apple). Si vous refusez, vous pouvez continuer à utiliser toute l’application et vous voyez toujours des publicités, mais elles ne sont pas personnalisées grâce à ce type de suivi.",
+          "Vous pouvez modifier ce choix plus tard dans **Réglages → Confidentialité et sécurité → Suivi** d’iOS, ou dans la page de réglages de l’application dans Réglages."
+        ]
+      },
+      {
+        "h": "Mises à jour de l’application",
+        "p": [
+          "L’application peut recevoir des mises à jour de son code à distance grâce au service EAS Update d’Expo. Au démarrage, elle contacte les serveurs d’Expo pour vérifier s’il existe une mise à jour. Comme toute connexion internet, cela révèle à Expo des informations techniques, comme votre adresse IP, la plateforme et la version de l’application. Nous ne recevons aucune information personnelle par ce biais. Voir la [politique de confidentialité d’Expo](https://expo.dev/privacy)."
+        ]
+      },
+      {
+        "h": "Enfants",
+        "p": [
+          "L’application convient à toute la famille mais ne s’adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment d’informations personnelles auprès d’enfants de moins de 13 ans. L’application indique à Google qu’elle n’est pas destinée aux enfants et limite les publicités aux contenus classés PG ou plus doux.",
+          "Si vous pensez qu’un enfant nous a transmis des informations personnelles, contactez-nous : nous vous aiderons."
+        ]
+      },
+      {
+        "h": "Suppression de vos données",
+        "p": [
+          "Nous ne conservons pas vos données sur un serveur : il n’y a donc rien à supprimer de notre côté. Supprimer l’application de votre téléphone efface tous les résultats, les réglages et l’image d’arrière-plan.",
+          "Les données que Google détient pour la publicité se gèrent dans votre compte Google, dans [Mon Centre d’annonces](https://myadcenter.google.com/)."
+        ]
+      },
+      {
+        "h": "Vos droits",
+        "p": [
+          "Comme nous ne traitons pas nous-mêmes vos données personnelles, les demandes concernant les données utilisées pour la publicité doivent être adressées à Google, qui en est responsable de traitement indépendant. Pour tout le reste, vous pouvez nous contacter et nous vous répondrons."
+        ]
+      },
+      {
+        "h": "Modifications de cette politique",
+        "p": [
+          "Si l’application change d’une manière qui affecte vos données, nous mettrons à jour cette page et la date en haut."
+        ]
+      },
+      {
+        "h": "Contact",
+        "p": [
+          "Éditeur et responsable du traitement : Harri Heikkilä, Finlande. Questions sur la confidentialité : {email}."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "heading": "Assistance",
+    "description": "Aide pour Cornhole Daily : comment lancer, les points, le par, le défi du jour, le compteur de points, le changement de téléphone et les réglages de confidentialité des publicités.",
+    "intro": [
+      "Réponses aux questions fréquentes sur Cornhole Daily. Si tu ne trouves pas la tienne, écris-nous."
+    ],
+    "faq": [
+      {
+        "q": "Comment lancer un sac ?",
+        "a": [
+          "Tire vers le bas n’importe où sur la planche et relâche, comme avec un lance-pierre. La direction du geste donne la trajectoire du sac et sa longueur donne la force du lancer.",
+          "Choisis **Glissé** pour un lancer bas qui atterrit court et glisse, ou **Lob** pour un lancer haut qui s’arrête presque là où il atterrit."
+        ]
+      },
+      {
+        "q": "Comment les points sont-ils comptés ?",
+        "a": [
+          "Le défi suit le comptage du cornhole, avec un total exact à atteindre :"
+        ],
+        "ul": [
+          "Un sac dans le trou vaut 3 points, un sac sur la planche 1 point, un sac dans l’herbe rien.",
+          "Les points comptent là où tes sacs se trouvent quand tout s’arrête : un sac poussé plus tard dans le trou vaut donc aussi 3 points.",
+          "Atteins 21 pile pour gagner. Si tu dépasses 21, tu retombes à 13 et la manche s’arrête.",
+          "Tu as trois manches de quatre sacs. Après chaque manche, tes points sont acquis et la planche est vidée."
+        ]
+      },
+      {
+        "q": "Qu’est-ce que le par ?",
+        "a": [
+          "Le par, c’est le nombre de sacs dont un joueur bon et prudent a besoin pour résoudre le défi. L’application le calcule en jouant elle-même le défi. Si tu le résous avec moins de sacs, tu es sous le par."
+        ]
+      },
+      {
+        "q": "Pourquoi le défi du jour ne se joue-t-il qu’une fois ?",
+        "a": [
+          "Le défi du jour est le même pour tous : chacun a donc un seul essai. Tes lancers sont enregistrés au fur et à mesure, et le défi reprend là où tu l’as laissé si tu fermes l’application. L’**Entraînement** se joue autant de fois que tu veux."
+        ]
+      },
+      {
+        "q": "Comment défier un ami ?",
+        "a": [
+          "Termine une partie d’**Entraînement** et appuie sur **Défier un ami** dans l’écran de résultat. Ton ami reçoit un lien qui ouvre exactement la même donne dans le navigateur, sans rien installer. À la fin, vous voyez tous les deux qui a eu besoin de moins de sacs."
+        ]
+      },
+      {
+        "q": "Comment fonctionne le compteur de points ?",
+        "a": [
+          "Ouvre le **Compteur**, nomme les deux équipes et choisis qui lance en premier, le score à atteindre et si seule la différence de chaque manche compte (points annulés).",
+          "La carte du tour montre à qui est le prochain sac : les équipes lancent à tour de rôle, sac par sac, et l’équipe qui a marqué lance en premier à la manche suivante. Une fois les 8 sacs lancés, note où les sacs de chaque équipe ont fini, y compris ceux que l’autre équipe a poussés dans le trou ou hors de la planche."
+        ]
+      },
+      {
+        "q": "L’application a-t-elle besoin d’une connexion internet ?",
+        "a": [
+          "Non. Tout fonctionne hors connexion, y compris les règles du jeu. La connexion internet ne sert qu’à afficher les publicités et à vérifier les mises à jour de l’application."
+        ]
+      },
+      {
+        "q": "Que deviennent mes résultats quand je change de téléphone ?",
+        "a": [
+          "Il n’y a ni compte ni synchronisation dans le cloud : l’application ne transfère donc pas tes données vers un nouveau téléphone. Les résultats, la série, le compteur de points et les réglages sont conservés uniquement sur l’appareil.",
+          "Si tu restaures une sauvegarde complète de ton ancien téléphone (sauvegarde iCloud), les données de l’application peuvent suivre, selon tes réglages de sauvegarde. Sinon, tu repars de zéro sur le nouveau téléphone."
+        ]
+      },
+      {
+        "q": "Comment modifier les réglages de confidentialité des publicités ?",
+        "a": [
+          "Ouvre **Paramètres → Publicités et confidentialité** dans l’application. Là où le consentement s’applique (par exemple dans l’UE), un bouton **Confidentialité des publicités** rouvre le formulaire de consentement de Google.",
+          "Sur iPhone, tu peux aussi modifier l’autorisation de suivi dans Réglages → Confidentialité et sécurité → Suivi. Voir la [politique de confidentialité](page:privacy) pour les détails."
+        ]
+      },
+      {
+        "q": "Comment supprimer mes données ?",
+        "a": [
+          "Supprime l’application de ton téléphone. Tous les résultats, les réglages et l’image d’arrière-plan sont supprimés avec elle."
+        ]
+      },
+      {
+        "q": "Un texte est coupé ou quelque chose semble anormal.",
+        "a": [
+          "Dis-nous quel téléphone et quelle langue tu utilises, et ce que tu as vu. Une capture d’écran nous aide."
+        ]
+      }
+    ],
+    "contactTitle": "Contact",
+    "contactText": [
+      "Questions, signalements de problèmes et avis : {email}. Nous répondons dès que possible."
+    ]
+  },
+  "rules": {
+    "title": "Comment jouer à Cornhole Daily",
+    "description": "Comment jouer à Cornhole Daily : tirer pour lancer, glissé ou lob, les points du trou et de la planche, 21 pile, le par, les obstacles et le défi du jour.",
+    "heading": "Comment jouer",
+    "updated": "2026-12-18",
+    "intro": [
+      "Cornhole Daily est un jeu de réflexion qui reprend le comptage des points du cornhole. Voici tout ce qu’il faut savoir, de ton premier lancer jusqu’à battre le par."
+    ],
+    "sections": [
+      {
+        "h": "Le but",
+        "p": [
+          "Chaque défi te donne déjà quelques points. Lance tes sacs bleus pour atteindre **21 points pile**. Le par, c’est le nombre de sacs dont un bon joueur a besoin : essaie de faire mieux."
+        ]
+      },
+      {
+        "h": "Les points",
+        "p": [
+          "Un sac dans le trou vaut **3 points** et un sac sur la planche **1 point**. Un sac dans l’herbe ne vaut rien. Les points comptent là où les sacs s’arrêtent : un sac poussé plus tard dans le trou vaut aussi 3 points, et un sac poussé hors de la planche perd son point."
+        ]
+      },
+      {
+        "h": "Plus de 21",
+        "p": [
+          "Si tu dépasses 21, tu retombes à **13** et la manche s’arrête."
+        ]
+      },
+      {
+        "h": "Les manches",
+        "p": [
+          "Tu as **trois manches de quatre sacs**. Après chaque manche, les points de tes sacs sont acquis et la planche est vidée. Si tu n’as pas atteint 21 après la troisième manche, la partie est finie."
+        ]
+      },
+      {
+        "h": "Lancer",
+        "p": [
+          "Tire vers le bas n’importe où sur la planche et relâche, comme avec un lance-pierre. La flèche montre la direction, et la barre la force du lancer."
+        ]
+      },
+      {
+        "h": "Glissé et lob",
+        "p": [
+          "Un lancer **glissé** atterrit court et continue sur la planche : idéal quand le chemin vers le trou est dégagé. Un **lob** vole haut et s’arrête presque là où il atterrit : idéal pour passer au-dessus des obstacles. Un sac qui atterrit sur un autre sac accroche et glisse à peine."
+        ]
+      },
+      {
+        "h": "Les obstacles",
+        "p": [
+          "Les sacs rouges te gênent. Deux d’entre eux gardent l’avant du trou. Les sacs se poussent : tu peux écarter un obstacle, ou pousser ton propre sac dans le trou."
+        ]
+      },
+      {
+        "h": "Le défi du jour",
+        "p": [
+          "Tout le monde a la même donne chaque jour, numérotée depuis le premier défi. Tu peux la jouer une fois, et ta série grandit chaque jour où tu atteins 21. Entraîne-toi autant que tu veux sur de nouvelles donnes : elles ont aussi un par."
+        ]
+      },
+      {
+        "h": "Compteur de points",
+        "p": [
+          "Tu joues au vrai cornhole dans le jardin ? Ouvre le **Compteur**, nomme les deux équipes et choisis qui lance en premier. Les équipes lancent à tour de rôle, sac par sac, et le compteur montre à qui est le prochain sac. Quand les 8 sacs sont lancés, indique où les sacs de chaque équipe ont fini : 3 pour un sac dans le trou, 1 sur la planche, y compris les sacs que l’autre équipe a poussés dedans ou dehors. Avec les points annulés, seule la différence de la manche compte. Jouez en 21, 15 ou 11, et choisis si dépasser fait redescendre."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/cornhole/play/?lang=fr)**, sans installation."
+    ]
+  }
+}

@@ -191,7 +191,7 @@ function footer(ctx) {
       </nav>
       <p>${escapeHtml(ui.contact)}${lang.htmlLang.startsWith('fr') ? ' ' : ''}: <a href="mailto:${app.contactEmail}">${app.contactEmail}</a></p>
       <p>© ${app.copyrightYear} <a href="${hubUrl(code)}">Haraltti Apps</a></p>
-      <p class="trademark">${escapeHtml(app.trademarkNote)}</p>
+      ${app.trademarkNote ? `<p class="trademark">${escapeHtml(app.trademarkNote)}</p>` : ''}
     </div>
   </footer>`;
 }
@@ -223,7 +223,10 @@ function homeMain(ctx) {
   const google = fs.readFileSync(path.join(root, '_template', 'badge-google.svg'), 'utf8');
   const stores = [];
   stores.push(app.stores?.ios ? storeLink('apple', lang.ui, apple, app.stores.ios) : badge('apple', lang.ui, apple));
-  stores.push(app.stores?.android ? storeLink('google', lang.ui, google, app.stores.android) : badge('google', lang.ui, google));
+  // `"android": false` leaves the Google Play badge out (an app that is only coming to the App Store).
+  if (app.stores?.android !== false) {
+    stores.push(app.stores?.android ? storeLink('google', lang.ui, google, app.stores.android) : badge('google', lang.ui, google));
+  }
   return `<div class="wrap">
       <section class="hero">
         <div>

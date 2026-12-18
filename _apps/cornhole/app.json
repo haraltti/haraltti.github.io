@@ -1,0 +1,23 @@
+{
+  "slug": "cornhole",
+  "name": "Cornhole Daily",
+  "developer": "haraltti",
+  "category": "GameApplication",
+  "contactEmail": "haraltti.apps@gmail.com",
+  "copyrightYear": 2026,
+  "icon": "icon.png",
+  "appleIcon": "apple-touch-icon.png",
+  "mascot": "mascot.svg",
+  "defaultLanguage": "en",
+  "languages": ["en", "fi", "fr", "es-MX", "ja"],
+  "stores": {
+    "ios": null,
+    "android": false
+  },
+  "theme": {
+    "primary": "#1E4B3B",
+    "primaryDark": "#3E8A6C",
+    "soft": "#DDEBE3",
+    "softDark": "#1A2E26"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "htmlLang": "es-MX",
+  "label": "Español",
+  "appName": "Cornhole Daily",
+  "ui": {
+    "skip": "Ir al contenido",
+    "languageLabel": "Idioma",
+    "navHome": "Inicio",
+    "navPrivacy": "Privacidad",
+    "navSupport": "Soporte",
+    "footerNav": "Pie de página",
+    "contact": "Contacto",
+    "updated": "Última actualización",
+    "updatedDate": "18 de diciembre de 2026",
+    "comingSoon": "Próximamente",
+    "downloadOn": "Descárgala en la",
+    "getItOn": "Disponible en",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "mascotAlt": "Bagsy, una bolsa de cornhole azul y sonriente, junto a su rival rojo",
+    "navRules": "Cómo jugar"
+  },
+  "home": {
+    "title": "Cornhole Daily: un reto diario de cornhole",
+    "description": "Lanza bolsas a la tabla y llega a 21 exactos. Un reto de cornhole nuevo cada día, el mismo para todos, con un par que superar. Además, un marcador para juegos de verdad. Sin cuenta.",
+    "heading": "Cornhole Daily",
+    "tagline": "Llega a 21 exactos.",
+    "intro": [
+      "Cornhole Daily es un juego de retos de cornhole. Arrastra hacia abajo, apunta y suelta: el tiro rasante cae corto y se desliza por la tabla, y el globo vuela alto y se detiene casi donde cae. Una bolsa en el hoyo vale 3, una en la tabla 1, y si te pasas de 21 regresas a 13.",
+      "Cada día hay un reto nuevo, el mismo para todos: las bolsas rojas te estorban en la tabla y empiezas con algunos puntos. Llega a 21 exactos e intenta superar el par, la cantidad de bolsas que necesita un buen jugador. Después practica todo lo que quieras.",
+      "**¿Juegas cornhole de verdad?** La app también tiene un marcador para dos equipos: lleva el puntaje ronda por ronda, muestra a quién le toca lanzar y aplica los puntos cancelados, con meta de 11, 15 o 21.",
+      "**[Juega el reto del día en tu navegador](https://haraltti.github.io/cornhole/play/?lang=es-MX)**, sin instalar nada.",
+      "¿Eres nuevo? Lee [cómo jugar](page:rules)."
+    ],
+    "storesNote": "Gratis en la App Store. Próximamente.",
+    "featuresTitle": "Lo que obtienes",
+    "features": [
+      {
+        "title": "Un reto diario",
+        "text": "Una tabla nueva al día, la misma para todos. Tienes un solo intento y un par que superar."
+      },
+      {
+        "title": "Rasante y globo",
+        "text": "El rasante cae corto y sigue deslizándose. El globo pasa por encima de los obstáculos y se frena casi en seco."
+      },
+      {
+        "title": "Bolsas que empujan",
+        "text": "Quita un obstáculo del camino o mete tu propia bolsa al hoyo de un empujón. Los puntos cuentan donde se detienen las bolsas."
+      },
+      {
+        "title": "Par y estadísticas",
+        "text": "Mira cómo te fue cada día contra el par, junto con tu racha, tu mejor racha y tu porcentaje de victorias."
+      },
+      {
+        "title": "Reta a un amigo",
+        "text": "Envía un resultado de práctica a un amigo. El enlace abre la misma tabla, y al final ven quién necesitó menos bolsas."
+      },
+      {
+        "title": "Marcador",
+        "text": "¿Juegas cornhole de verdad? El marcador lleva los puntos de dos equipos entrada por entrada, muestra a quién le toca y maneja los puntos cancelados."
+      },
+      {
+        "title": "Bagsy",
+        "text": "Una bolsa azul con cara festeja tus buenos tiros y hace berrinche con los malos. Su rival rojo sonríe cuando ganan los obstáculos."
+      },
+      {
+        "title": "Sin cuenta, funciona sin conexión",
+        "text": "Sin registro ni inicio de sesión. Los retos se crean en tu celular, y tus resultados se quedan ahí."
+      }
+    ],
+    "related": {
+      "title": "También de Haraltti Apps",
+      "items": [
+        {
+          "slug": "molkkygame",
+          "name": "Fifty – Mölkky juego",
+          "text": "Un reto diario de tiro con las reglas del mölkky: tira los bolos y llega a 50 exactos."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "heading": "Aviso de privacidad",
+    "description": "Cómo trata los datos la app Cornhole Daily: sin cuentas, los datos se quedan en tu dispositivo, anuncios con Google AdMob, opciones de consentimiento y cómo borrar tus datos.",
+    "intro": [
+      "Este aviso explica qué hace la app Cornhole Daily (“la app”) con la información. La mantuvimos sencilla a propósito: no hay cuentas de usuario y no tenemos ningún servidor que recopile tus datos.",
+      "El juego también se puede jugar en un navegador en haraltti.github.io/cornhole/play. La versión de navegador no muestra anuncios ni recopila datos: tus resultados se guardan solo en tu navegador."
+    ],
+    "sections": [
+      {
+        "h": "En resumen",
+        "ul": [
+          "No hay cuentas de usuario ni registro.",
+          "Tus resultados de los retos diarios, tus ajustes y tu imagen de fondo se guardan solo en tu dispositivo.",
+          "La app es gratuita y muestra anuncios mediante Google AdMob. Google procesa algunos datos para mostrar y medir los anuncios (ver más abajo).",
+          "En Europa la app primero pide tu consentimiento y, en iPhone, también puede pedirte permiso de rastreo.",
+          "La app no está dirigida a menores de 13 años.",
+          "Al borrar la app se borran todos los datos que guardó."
+        ]
+      },
+      {
+        "h": "Lo que se queda en tu dispositivo",
+        "p": [
+          "La app guarda lo siguiente solo en tu celular. Nosotros no lo vemos y nunca se sube a ningún lado:"
+        ],
+        "ul": [
+          "los retos diarios que has jugado (tus tiros, el resultado y tu racha),",
+          "el juego del marcador y los nombres de los equipos,",
+          "tus ajustes (idioma, tema, color de acento, vibración, sonidos, el estado del consentimiento de anuncios),",
+          "una imagen de fondo, si eliges una. La seleccionas con el selector de fotos del sistema y la app guarda una copia privada en su propio almacenamiento."
+        ]
+      },
+      {
+        "h": "Anuncios y Google AdMob",
+        "p": [
+          "La app es gratuita y se sostiene con anuncios. Los anuncios los proporciona Google AdMob (Google). Para mostrar, medir y proteger los anuncios, Google puede recopilar y usar:"
+        ],
+        "ul": [
+          "identificadores del dispositivo, como el ID de publicidad,",
+          "tu dirección IP y la ubicación aproximada que se deduce de ella,",
+          "información de uso y de diagnóstico sobre la app y los anuncios, como las visualizaciones e interacciones, el modelo del dispositivo y la versión del sistema operativo."
+        ],
+        "after": [
+          "Google recopila y procesa estos datos conforme a sus propias políticas. Nosotros no los recibimos; solo vemos estadísticas resumidas, como el número de anuncios mostrados. Conoce más en [Cómo usa Google la información de sitios o apps que utilizan sus servicios](https://policies.google.com/technologies/partner-sites) y en la [Política de Privacidad de Google](https://policies.google.com/privacy).",
+          "Los anuncios aparecen como banner en la pantalla de juego, como anuncio de pantalla completa después de una partida y como anuncio al abrir la app. Nunca se muestra un anuncio en medio de un tiro."
+        ]
+      },
+      {
+        "h": "Tus opciones de consentimiento",
+        "p": [
+          "En el Espacio Económico Europeo, el Reino Unido y otras regiones donde la ley lo exige, la app muestra el formulario de consentimiento de Google (UMP, User Messaging Platform) antes de la primera solicitud de anuncios. Tu elección decide si los anuncios pueden personalizarse.",
+          "Puedes revisar o cambiar tu elección en cualquier momento en la app: **Configuración → Anuncios y privacidad → Privacidad de los anuncios** (aparece donde aplica el consentimiento)."
+        ]
+      },
+      {
+        "h": "Permiso de rastreo en iPhone",
+        "p": [
+          "Después del formulario de consentimiento, la app puede pedirte permiso para rastrearte en apps y sitios web de otras empresas (App Tracking Transparency de Apple). Si dices que no, puedes seguir usando toda la app y sigues viendo anuncios, pero no se personalizan con ese tipo de rastreo.",
+          "Puedes cambiarlo después en **Ajustes → Privacidad y seguridad → Rastreo** de iOS, o en la página de ajustes de la app dentro de Ajustes."
+        ]
+      },
+      {
+        "h": "Actualizaciones de la app",
+        "p": [
+          "La app puede recibir actualizaciones de su código a distancia mediante el servicio EAS Update de Expo. Al iniciarse, la app se conecta a los servidores de Expo para ver si hay una actualización. Como cualquier conexión a internet, esto le revela a Expo información técnica, como tu dirección IP, la plataforma y la versión de la app. No recibimos información personal por esta vía. Consulta la [política de privacidad de Expo](https://expo.dev/privacy)."
+        ]
+      },
+      {
+        "h": "Menores de edad",
+        "p": [
+          "La app es para toda la familia, pero no está dirigida a menores de 13 años y no recopilamos a sabiendas información personal de menores de 13 años. La app le indica a Google que no está dirigida a menores y limita los anuncios a contenido clasificado PG o más suave.",
+          "Si crees que un menor nos dio información personal, contáctanos y te ayudaremos."
+        ]
+      },
+      {
+        "h": "Cómo borrar tus datos",
+        "p": [
+          "No guardamos tus datos en ningún servidor, así que no hay nada que borrar de nuestro lado. Al borrar la app de tu celular se eliminan todos los resultados, los ajustes y la imagen de fondo.",
+          "Los datos que Google conserva para los anuncios se administran en tu cuenta de Google, en [Mi Centro de anuncios](https://myadcenter.google.com/)."
+        ]
+      },
+      {
+        "h": "Tus derechos",
+        "p": [
+          "Como nosotros no procesamos tus datos personales, las solicitudes sobre los datos usados para los anuncios deben dirigirse a Google, que es el responsable independiente de ellos. Para cualquier otra cosa, puedes contactarnos y te responderemos."
+        ]
+      },
+      {
+        "h": "Cambios a este aviso",
+        "p": [
+          "Si la app cambia de una forma que afecte tus datos, actualizaremos esta página y la fecha de arriba."
+        ]
+      },
+      {
+        "h": "Contacto",
+        "p": [
+          "Editor y responsable del tratamiento de datos: Harri Heikkilä, Finlandia. Preguntas sobre privacidad: {email}."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "heading": "Soporte",
+    "description": "Ayuda para Cornhole Daily: cómo lanzar, el puntaje, el par, el reto del día, el marcador, qué pasa si cambias de celular y la privacidad de los anuncios.",
+    "intro": [
+      "Respuestas a las preguntas más comunes sobre Cornhole Daily. Si no encuentras la tuya, escríbenos."
+    ],
+    "faq": [
+      {
+        "q": "¿Cómo lanzo una bolsa?",
+        "a": [
+          "Arrastra hacia abajo en cualquier parte de la tabla y suelta, como una resortera. La dirección del gesto marca hacia dónde va la bolsa y su largo marca la fuerza del tiro.",
+          "Elige **Rasante** para un tiro bajo que cae corto y se desliza, o **Globo** para un tiro alto que se detiene casi donde cae."
+        ]
+      },
+      {
+        "q": "¿Cómo se cuentan los puntos?",
+        "a": [
+          "El reto usa el puntaje del cornhole con una meta exacta:"
+        ],
+        "ul": [
+          "Una bolsa en el hoyo vale 3 puntos, una en la tabla 1 punto y una en el pasto nada.",
+          "Los puntos cuentan donde quedan tus bolsas cuando todo se detiene, así que una bolsa que después entra al hoyo de un empujón también vale 3.",
+          "Llega a 21 exactos para ganar. Si te pasas de 21, regresas a 13 y la entrada termina.",
+          "Tienes tres entradas de cuatro bolsas. Después de cada entrada, tus puntos se guardan y la tabla se vacía."
+        ]
+      },
+      {
+        "q": "¿Qué es el par?",
+        "a": [
+          "El par es la cantidad de bolsas que necesita un jugador bueno y cuidadoso para resolver el reto. La app lo calcula jugando el reto ella misma. Si lo resuelves con menos bolsas, quedas bajo par."
+        ]
+      },
+      {
+        "q": "¿Por qué el reto del día solo se juega una vez?",
+        "a": [
+          "El reto del día es el mismo para todos, así que cada quien tiene un solo intento. Tus tiros se guardan mientras juegas, y el reto continúa donde lo dejaste si cierras la app. La **Práctica** se puede jugar todas las veces que quieras."
+        ]
+      },
+      {
+        "q": "¿Cómo reto a un amigo?",
+        "a": [
+          "Termina una **Práctica** y toca **Reta a un amigo** en la pantalla de resultado. Tu amigo recibe un enlace que abre exactamente la misma tabla en el navegador, sin instalar nada. Al final los dos ven quién necesitó menos bolsas."
+        ]
+      },
+      {
+        "q": "¿Cómo funciona el marcador?",
+        "a": [
+          "Abre el **Marcador**, ponles nombre a los dos equipos y elige quién lanza primero, a cuántos puntos se juega y si en cada entrada solo cuenta la diferencia (puntos cancelados).",
+          "La tarjeta de turno muestra de quién es la siguiente bolsa: los equipos lanzan por turnos, bolsa por bolsa, y el equipo que anotó lanza primero en la siguiente entrada. Cuando se lancen las 8 bolsas, anota dónde quedaron las bolsas de cada equipo, también las que el otro equipo metió al hoyo o tiró de la tabla."
+        ]
+      },
+      {
+        "q": "¿La app necesita internet?",
+        "a": [
+          "No. Todo funciona sin conexión, incluidas las reglas. Internet solo se usa para mostrar anuncios y buscar actualizaciones de la app."
+        ]
+      },
+      {
+        "q": "¿Qué pasa con mis resultados si cambio de celular?",
+        "a": [
+          "No hay cuenta ni sincronización en la nube, así que la app no pasa tus datos a un celular nuevo por sí sola. Los resultados, la racha, el marcador y los ajustes se guardan solo en el dispositivo.",
+          "Si restauras una copia de seguridad completa de tu celular anterior (copia de iCloud), los datos de la app pueden venir incluidos, según tus ajustes de copia de seguridad. Si no, empiezas desde cero en el celular nuevo."
+        ]
+      },
+      {
+        "q": "¿Cómo cambio la privacidad de los anuncios?",
+        "a": [
+          "Abre **Configuración → Anuncios y privacidad** en la app. Donde aplica el consentimiento (por ejemplo, en la UE) hay un botón **Privacidad de los anuncios** que vuelve a abrir el formulario de consentimiento de Google.",
+          "En iPhone también puedes cambiar el permiso de rastreo en Ajustes → Privacidad y seguridad → Rastreo de iOS. Consulta el [aviso de privacidad](page:privacy) para ver los detalles."
+        ]
+      },
+      {
+        "q": "¿Cómo borro mis datos?",
+        "a": [
+          "Borra la app de tu celular. Todos los resultados, los ajustes y la imagen de fondo se eliminan con ella."
+        ]
+      },
+      {
+        "q": "Un texto se corta o algo se ve mal.",
+        "a": [
+          "Dinos qué celular e idioma usas y qué viste. Una captura de pantalla ayuda."
+        ]
+      }
+    ],
+    "contactTitle": "Contacto",
+    "contactText": [
+      "Preguntas, reportes de errores y comentarios: {email}. Respondemos lo antes posible."
+    ]
+  },
+  "rules": {
+    "title": "Cómo jugar Cornhole Daily",
+    "description": "Cómo jugar Cornhole Daily: arrastra para lanzar, tiro rasante o globo, puntos en el hoyo y en la tabla, 21 exactos, el par, los obstáculos y el reto del día.",
+    "heading": "Cómo jugar",
+    "updated": "2026-12-18",
+    "intro": [
+      "Cornhole Daily es un juego de retos con el puntaje del cornhole. Aquí está todo lo que necesitas saber, desde tu primer tiro hasta superar el par."
+    ],
+    "sections": [
+      {
+        "h": "La meta",
+        "p": [
+          "Cada reto empieza con algunos puntos. Lanza tus bolsas azules para llegar a **21 puntos exactos**. El par es la cantidad de bolsas que necesita un buen jugador: supéralo si puedes."
+        ]
+      },
+      {
+        "h": "Puntaje",
+        "p": [
+          "Una bolsa en el hoyo vale **3 puntos** y una en la tabla **1 punto**. Una bolsa en el pasto no vale nada. Los puntos cuentan donde las bolsas se detienen: una bolsa que después entra al hoyo de un empujón también vale 3, y una bolsa que sale de la tabla pierde su punto."
+        ]
+      },
+      {
+        "h": "Más de 21",
+        "p": [
+          "Si te pasas de 21, regresas a **13** y la entrada termina."
+        ]
+      },
+      {
+        "h": "Entradas",
+        "p": [
+          "Tienes **tres entradas de cuatro bolsas**. Después de cada entrada, los puntos de tus bolsas se guardan y la tabla se vacía. Si no llegaste a 21 después de la tercera entrada, se acaba el juego."
+        ]
+      },
+      {
+        "h": "Lanzar",
+        "p": [
+          "Arrastra hacia abajo en cualquier parte de la tabla y suelta, como una resortera. La flecha muestra la dirección y la barra la fuerza del tiro."
+        ]
+      },
+      {
+        "h": "Rasante y globo",
+        "p": [
+          "El tiro **rasante** cae corto y se desliza por la tabla: ideal cuando el camino al hoyo está libre. El **globo** vuela alto y se detiene casi donde cae: ideal para pasar por encima de los obstáculos. Una bolsa que cae sobre otra se agarra y casi no se desliza."
+        ]
+      },
+      {
+        "h": "Obstáculos",
+        "p": [
+          "Las bolsas rojas te estorban. Dos de ellas cuidan el frente del hoyo. Las bolsas se empujan: puedes quitar un obstáculo del camino o meter tu propia bolsa al hoyo de un empujón."
+        ]
+      },
+      {
+        "h": "El reto del día",
+        "p": [
+          "Todos tienen la misma tabla cada día, numerada desde el primer reto. Puedes jugarla una vez, y tu racha crece cada día que llegas a 21. Practica todo lo que quieras con tablas nuevas: también tienen par."
+        ]
+      },
+      {
+        "h": "Marcador",
+        "p": [
+          "¿Juegas cornhole de verdad en el patio? Abre el **Marcador**, ponles nombre a los dos equipos y elige quién lanza primero. Los equipos se turnan bolsa por bolsa, y el marcador muestra de quién es la siguiente bolsa. Cuando se hayan lanzado las 8 bolsas, anota dónde quedaron las bolsas de cada equipo: 3 por una bolsa en el hoyo y 1 en la tabla, también las que el otro equipo metió o sacó. Con puntos cancelados solo cuenta la diferencia de la ronda. Jueguen a 21, 15 u 11, y elige si pasarse te regresa."
+        ]
+      }
+    ],
+    "outro": [
+      "**[Juega el reto del día en tu navegador](https://haraltti.github.io/cornhole/play/?lang=es-MX)**, sin instalar nada."
+    ]
+  }
+}

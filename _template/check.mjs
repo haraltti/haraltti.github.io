@@ -38,7 +38,7 @@ for (const slug of apps) {
       }
       const html = fs.readFileSync(file, 'utf8');
 
-      if (!html.includes(app.trademarkNote)) fail(`${label}: trademark note missing`);
+      if (app.trademarkNote && !html.includes(app.trademarkNote)) fail(`${label}: trademark note missing`);
       if (!html.includes(`mailto:${app.contactEmail}`)) fail(`${label}: contact e-mail missing`);
       // (case sensitive: "todo" is an ordinary Spanish word)
       if (/\[OSOITE\]|\bTODO\b|\bFIXME\b|[Ll]orem ipsum/.test(html)) fail(`${label}: placeholder text left`);
