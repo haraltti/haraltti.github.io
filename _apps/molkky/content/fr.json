@@ -41,7 +41,7 @@
       },
       {
         "title": "Joueurs en un instant",
-        "text": "Tapez un nom et le joueur est ajouté, avec sa propre couleur. Les joueurs sont enregistrés : la prochaine fois, un simple toucher suffit pour les choisir. Tirez l’ordre de passage au sort ou réorganisez-le en le faisant glisser."
+        "text": "Tapez un nom et le joueur est ajouté, avec sa propre couleur. Les joueurs sont enregistrés : la prochaine fois, un simple toucher suffit pour les choisir. Tirez l’ordre de passage au sort ou réorganisez-le en le faisant glisser. Vous pouvez aussi ajouter ou retirer un joueur en cours de partie."
       },
       {
         "title": "Les règles, c’est automatique",
@@ -52,12 +52,16 @@
         "text": "Quand quelqu’un gagne, les autres peuvent continuer pour la 2e et la 3e place. À la fin, un podium avec l’or, l’argent et le bronze."
       },
       {
+        "title": "Matchs en trois ou cinq manches",
+        "text": "Jouez un match en plusieurs manches. L’application tient le score des manches, lance la manche suivante et désigne le vainqueur du match. L’image du résultat du match montre les points de chaque manche."
+      },
+      {
         "title": "« Que faut-il ? »",
         "text": "Voyez toujours combien de points il manque au joueur pour gagner, et comment les obtenir avec une seule quille ou plusieurs."
       },
       {
         "title": "Historique et statistiques",
-        "text": "Les parties terminées sont enregistrées dans l’historique, et chaque joueur a ses statistiques : victoires, pourcentage de victoires, points par lancer, lancers ratés et réussite des lancers de finition."
+        "text": "Les parties terminées sont enregistrées dans l’historique, et chaque joueur a ses statistiques : victoires, matchs gagnés, pourcentage de victoires, points par lancer, lancers ratés et réussite des lancers de finition."
       },
       {
         "title": "Partagez le résultat",
@@ -232,6 +236,18 @@
           "le rattrapage (le « 50 Zap ») : un lancer qui amène exactement au score d’un autre joueur le fait retomber à 0 ou à 25,",
           "l’ordre de départ, ainsi que l’ordre de départ de la revanche.",
           "Les règles officielles sont présélectionnées et l’application retient les dernières règles utilisées."
+        ]
+      },
+      {
+        "q": "Puis-je ajouter ou retirer un joueur en cours de partie ?",
+        "a": [
+          "Oui. Touchez l’icône des joueurs en haut à droite de l’écran de jeu. Un nouveau joueur lance en dernier et part de zéro. Un joueur retiré ne joue plus, et **Annuler** le fait revenir avec ses points. Au moins deux joueurs doivent continuer à lancer."
+        ]
+      },
+      {
+        "q": "Peut-on jouer un match, par exemple en trois manches ?",
+        "a": [
+          "Oui. Dans les règles, choisissez **Match : En 3 manches** ou **En 5 manches**. Après chaque manche, les résultats montrent le score des manches et un bouton pour lancer la suivante. Le premier à gagner deux (ou trois) manches remporte le match. Les matchs gagnés figurent dans les statistiques, et l’image partagée à la fin du match montre les points de chaque manche."
         ]
       },
       {
@@ -570,6 +586,8 @@
           "**Corriger une erreur :** annulez n’importe quel lancer mal saisi, même après une victoire.",
           "**Historique et statistiques :** les parties terminées sont enregistrées, et chaque joueur a ses propres statistiques.",
           "**Partie prolongée et podium :** après le gagnant, les autres peuvent jouer pour la 2e et la 3e place, et la partie se termine sur un podium.",
+          "**Matchs :** en trois ou cinq manches. L’application tient le score des manches et compte les matchs gagnés.",
+          "**Joueurs en cours de partie :** ajoutez ou retirez un joueur pendant la partie ; Annuler fait revenir un joueur retiré.",
           "**Partage :** le résultat final peut être partagé en image.",
           "**Annonces vocales :** le téléphone annonce les points et qui lance ensuite."
         ],

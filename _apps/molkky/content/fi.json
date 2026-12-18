@@ -41,7 +41,7 @@
       },
       {
         "title": "Pelaajat nopeasti",
-        "text": "Kirjoita nimi, niin pelaaja on heti mukana omalla värillään. Pelaajat tallentuvat, joten ensi kerralla heidät valitaan yhdellä napautuksella. Heittojärjestyksen voi arpoa tai vetää haluamakseen."
+        "text": "Kirjoita nimi, niin pelaaja on heti mukana omalla värillään. Pelaajat tallentuvat, joten ensi kerralla heidät valitaan yhdellä napautuksella. Heittojärjestyksen voi arpoa tai vetää haluamakseen. Pelaajan voi lisätä tai poistaa myös kesken pelin."
       },
       {
         "title": "Säännöt hoituvat itsestään",
@@ -52,12 +52,16 @@
         "text": "Kun joku voittaa, muut voivat jatkaa peliä 2. ja 3. sijasta. Lopuksi palkintokoroke kulta-, hopea- ja pronssisijoineen."
       },
       {
+        "title": "Ottelut: paras kolmesta tai viidestä",
+        "text": "Pelatkaa ottelu erissä. Appi pitää kirjaa erätilanteesta, aloittaa seuraavan erän ja kertoo ottelun voittajan. Ottelun tuloskuvassa on jokaisen erän pisteet."
+      },
+      {
         "title": "”Mitä tarvitset?”",
         "text": "Näet aina, montako pistettä pelaajalta puuttuu voittoon ja miten ne saa yhdellä keilalla tai usealla."
       },
       {
         "title": "Pelihistoria ja tilastot",
-        "text": "Pelatut pelit tallentuvat historiaan, ja jokaiselle pelaajalle lasketaan tilastot: voitot, voittoprosentti, pisteet heittoa kohden, ohiheitot ja lopetusheittojen osumat."
+        "text": "Pelatut pelit tallentuvat historiaan, ja jokaiselle pelaajalle lasketaan tilastot: voitot, otteluvoitot, voittoprosentti, pisteet heittoa kohden, ohiheitot ja lopetusheittojen osumat."
       },
       {
         "title": "Jaa tulos",
@@ -232,6 +236,18 @@
           "kiinnioton: jos heitto vie tasan toisen pelaajan pisteisiin, toisen pisteet putoavat nollaan tai 25:een,",
           "aloitusjärjestyksen sekä uusinnan aloitusjärjestyksen.",
           "Viralliset säännöt ovat valmiiksi valittuina, ja appi muistaa viimeksi käyttämäsi säännöt."
+        ]
+      },
+      {
+        "q": "Voiko pelaajan lisätä tai poistaa kesken pelin?",
+        "a": [
+          "Voi. Napauta pelinäkymän oikeasta yläkulmasta pelaajakuvaketta. Uusi pelaaja heittää viimeisenä ja aloittaa nollasta. Poistettu pelaaja jää pois vuoroista, ja **Kumoa** tuo hänet takaisin samoilla pisteillä. Heittäjiä pitää jäädä vähintään kaksi."
+        ]
+      },
+      {
+        "q": "Voiko pelata ottelun, esimerkiksi paras kolmesta?",
+        "a": [
+          "Voi. Valitse säännöistä **Ottelu: Paras 3:sta** tai **Paras 5:stä**. Erän jälkeen tulosnäkymässä näkyy erätilanne ja **Aloita seuraava erä** -nappi. Ottelun voittaa ensimmäisenä kaksi (tai kolme) erää voittanut. Otteluvoitot näkyvät pelaajatilastoissa, ja ottelun lopuksi jaettavassa kuvassa on jokaisen erän pisteet."
         ]
       },
       {
@@ -570,6 +586,8 @@
           "**Virheiden korjaus:** väärin kirjatun heiton voi kumota, myös voiton jälkeen.",
           "**Historia ja tilastot:** pelatut pelit tallentuvat, ja jokaiselle pelaajalle kertyvät omat tilastot.",
           "**Jatkopeli ja palkintokoroke:** voittajan jälkeen muut voivat pelata 2. ja 3. sijasta, ja lopuksi näet palkintokorokkeen.",
+          "**Ottelut:** paras kolmesta tai viidestä. Sovellus pitää kirjaa erätilanteesta ja otteluvoitoista.",
+          "**Pelaajat kesken pelin:** pelaajan voi lisätä tai poistaa kesken pelin, ja kumoa palauttaa poistetun.",
           "**Jakaminen:** lopputuloksen voi jakaa kuvana.",
           "**Ääni-ilmoitukset:** puhelin kertoo pisteet ja kuka heittää seuraavaksi."
         ],

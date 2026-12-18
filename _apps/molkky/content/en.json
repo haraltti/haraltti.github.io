@@ -41,7 +41,7 @@
       },
       {
         "title": "Players in seconds",
-        "text": "Type a name and the player is in, with their own colour. Players are saved, so next time you pick them with one tap. Shuffle the throwing order or drag it the way you want."
+        "text": "Type a name and the player is in, with their own colour. Players are saved, so next time you pick them with one tap. Shuffle the throwing order or drag it the way you want. You can also add or remove a player during a game."
       },
       {
         "title": "Rules done for you",
@@ -52,12 +52,16 @@
         "text": "When someone wins, the others can play on for 2nd and 3rd place. At the end there is a podium with gold, silver and bronze."
       },
       {
+        "title": "Matches: best of three or five",
+        "text": "Play a match in sets. The app keeps the set score, starts the next set and names the match winner. The match result picture shows every set’s points."
+      },
+      {
         "title": "“What do you need?”",
         "text": "Always see how many points the player needs to win, and how to get them with one pin or a few."
       },
       {
         "title": "Game history and stats",
-        "text": "Finished games are saved in the history, and each player gets stats: wins, win rate, points per throw, misses and how often they hit the winning throw."
+        "text": "Finished games are saved in the history, and each player gets stats: wins, match wins, win rate, points per throw, misses and how often they hit the winning throw."
       },
       {
         "title": "Share the result",
@@ -232,6 +236,18 @@
           "catching up: a throw that lands exactly on another player’s score sends that player down to 0 or 25,",
           "the starting order, and the order for a rematch.",
           "The official rules are preselected, and the app remembers the rules you used last."
+        ]
+      },
+      {
+        "q": "Can I add or remove a player during a game?",
+        "a": [
+          "Yes. Tap the player icon in the top right corner of the game screen. A new player throws last and starts from zero. A removed player is skipped from then on, and **Undo** brings them back with their points. At least two players must keep throwing."
+        ]
+      },
+      {
+        "q": "Can we play a match, like best of three?",
+        "a": [
+          "Yes. In the rules, choose **Match: Best of 3** or **Best of 5**. After each set the results show the set score and a button to start the next set. The first to win two (or three) sets wins the match. Match wins appear in the player stats, and the picture you share at the end of the match shows every set’s points."
         ]
       },
       {
@@ -570,6 +586,8 @@
           "**Fixing mistakes:** undo any throw that was entered wrong, even after a win.",
           "**History and stats:** finished games are saved, and every player builds up their own stats.",
           "**Play on and podium:** after the winner, the others can play for 2nd and 3rd place, and the game ends with a podium.",
+          "**Matches:** best of three or five. The app keeps the set score and counts match wins.",
+          "**Players mid-game:** add or remove a player during a game, and undo brings a removed player back.",
           "**Sharing:** the final result can be shared as a picture.",
           "**Voice announcements:** the phone says the points and who throws next."
         ],
