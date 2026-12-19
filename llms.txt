@@ -1,6 +1,6 @@
 # Haraltti Apps
 
-> Small, free mobile apps by Haraltti Apps, an independent developer in Finland. Two apps for Mölkky, the Finnish throwing game (a throwing game and a score keeper), Cornhole Daily, a daily cornhole puzzle game (coming soon to the App Store), and PumpSniper, a real-time scanner for new pump.fun tokens on Solana. The released apps are on the App Store and Google Play, need no account and show ads.
+> Small, free mobile apps by Haraltti Apps, an independent developer in Finland. Two apps for Mölkky, the Finnish throwing game (a throwing game and a score keeper), Cornhole Daily, a daily cornhole puzzle game (on the App Store), and PumpSniper, a real-time scanner for new pump.fun tokens on Solana. The released apps are on the App Store and Google Play, need no account and show ads.
 
 ## Mölkky apps
 
@@ -20,7 +20,7 @@
 
 ## Cornhole
 
-- [Cornhole Daily](https://haraltti.github.io/cornhole/): a cornhole puzzle game for iPhone (coming soon to the App Store). Drag to toss bags at the board: a slider lands short and slides, a lob stops almost where it lands. A bag in the hole scores 3, on the board 1; land on exactly 21, going over drops you back to 13. A new daily puzzle, the same for everyone, with red blocker bags and a par to beat; practice layouts; challenge a friend with a link; statistics against par. Also a score counter for real cornhole games with two teams: whose turn it is, cancellation scoring, targets 11, 15 or 21. English, Finnish, French, Spanish and Japanese (under /cornhole/fi/, /fr/, /es-MX/, /ja/).
+- [Cornhole Daily](https://haraltti.github.io/cornhole/): a cornhole puzzle game for iPhone, free on the App Store (https://apps.apple.com/app/id6849230382); an Android version is coming later. Drag to toss bags at the board: a slider lands short and slides, a lob stops almost where it lands. A bag in the hole scores 3, on the board 1; land on exactly 21, going over drops you back to 13. A new daily puzzle, the same for everyone, with red blocker bags and a par to beat; practice layouts; challenge a friend with a link; statistics against par. Also a score counter for real cornhole games with two teams: whose turn it is, cancellation scoring, targets 11, 15 or 21. English, Finnish, French, Spanish and Japanese (under /cornhole/fi/, /fr/, /es-MX/, /ja/).
 - [Play Cornhole Daily in the browser](https://haraltti.github.io/cornhole/play/): the same game on the web, free, no download.
 - [How to play Cornhole Daily](https://haraltti.github.io/cornhole/rules/): tossing, slider and lob, scoring, exactly 21, innings, blockers, par, the daily puzzle and the score counter.
 

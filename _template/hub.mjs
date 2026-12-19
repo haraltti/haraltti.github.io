@@ -29,7 +29,7 @@ const STORES = {
     android: 'https://play.google.com/store/apps/details?id=com.haraltti.fifty',
   },
   // false: not coming to that store for now.
-  cornhole: { ios: null, android: false },
+  cornhole: { ios: 'https://apps.apple.com/app/id6849230382', android: false },
 };
 
 const LANGS = [

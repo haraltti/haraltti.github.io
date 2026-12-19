@@ -11,7 +11,7 @@
   "defaultLanguage": "en",
   "languages": ["en", "fi", "fr", "es-MX", "ja"],
   "stores": {
-    "ios": null,
+    "ios": "https://apps.apple.com/app/id6849230382",
     "android": false
   },
   "theme": {
