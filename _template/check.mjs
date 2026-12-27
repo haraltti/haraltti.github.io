@@ -76,7 +76,7 @@ for (const slug of apps) {
           continue;
         }
         if (url.startsWith('/')) {
-          const target = path.join(root, url.split('#')[0]);
+          const target = path.join(root, url.split(/[?#]/)[0]);
           const ok = fs.existsSync(target) && (fs.statSync(target).isFile() || fs.existsSync(path.join(target, 'index.html')));
           if (!ok) fail(`${label}: broken link ${url}`);
         }

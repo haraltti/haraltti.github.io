@@ -8,6 +8,7 @@
   "icon": "icon.png",
   "appleIcon": "apple-touch-icon.png",
   "mascot": "mascot.svg",
+  "ogImage": "play/og-image{-lang}.png",
   "defaultLanguage": "en",
   "languages": [
     "en",

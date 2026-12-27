@@ -23,9 +23,22 @@
   },
   "home": {
     "title": "Cornhole Daily: reto diario y marcador gratis",
-    "description": "Lanza bolsas y llega a 21 exactos: un reto de cornhole nuevo cada día, con un par que superar. Además, un marcador de cornhole gratis para juegos de verdad. Sin cuenta.",
+    "description": "Lanza bolsas y llega a 21 exactos: un reto de cornhole nuevo cada día. Además, un marcador gratis para juegos de verdad. Sin cuenta.",
     "heading": "Cornhole Daily",
     "tagline": "Llega a 21 exactos.",
+    "lead": "Un juego de cornhole gratis con un reto nuevo cada día y un marcador para juegos de verdad.",
+    "play": {
+      "text": "Jugar en el navegador",
+      "url": "/cornhole/play/es-MX/"
+    },
+    "shotsTitle": "Imágenes de la app",
+    "shots": [
+      "Un reto de cornhole cada día",
+      "Desliza y quita los obstáculos",
+      "21 exactos, supera el par",
+      "Un marcador para partidas reales"
+    ],
+    "aboutTitle": "Acerca de la app",
     "intro": [
       "Cornhole Daily es un juego de retos de cornhole. Arrastra hacia abajo, apunta y suelta: el tiro rasante cae corto y se desliza por la tabla, y el globo vuela alto y se detiene casi donde cae. Una bolsa en el hoyo vale 3, una en la tabla 1, y si te pasas de 21 regresas a 13.",
       "Cada día hay un reto nuevo, el mismo para todos: las bolsas rojas te estorban en la tabla y empiezas con algunos puntos. Llega a 21 exactos e intenta superar el par, la cantidad de bolsas que necesita un buen jugador. Después practica todo lo que quieras.",

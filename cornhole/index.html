@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cornhole Daily – daily puzzle &amp; free score keeper</title>
-  <meta name="description" content="Toss bags at the board and land on exactly 21: a new cornhole puzzle every day, with a par to beat. Plus a free cornhole score keeper for real games. No account.">
+  <meta name="description" content="Free cornhole game: toss bags and land on exactly 21. A new puzzle every day, with a par to beat, plus a score keeper for real games. No account.">
   <link rel="canonical" href="https://haraltti.github.io/cornhole/">
   <link rel="alternate" hreflang="en" href="https://haraltti.github.io/cornhole/">
   <link rel="alternate" hreflang="fi" href="https://haraltti.github.io/cornhole/fi/">
@@ -15,10 +15,10 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cornhole Daily">
   <meta property="og:title" content="Cornhole Daily – daily puzzle &amp; free score keeper">
-  <meta property="og:description" content="Toss bags at the board and land on exactly 21: a new cornhole puzzle every day, with a par to beat. Plus a free cornhole score keeper for real games. No account.">
+  <meta property="og:description" content="Free cornhole game: toss bags and land on exactly 21. A new puzzle every day, with a par to beat, plus a score keeper for real games. No account.">
   <meta property="og:url" content="https://haraltti.github.io/cornhole/">
-  <meta property="og:image" content="https://haraltti.github.io/cornhole/icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://haraltti.github.io/cornhole/play/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1E4B3B">
   <link rel="icon" type="image/png" href="/cornhole/icon.png">
   <link rel="apple-touch-icon" href="/cornhole/apple-touch-icon.png">
@@ -31,11 +31,17 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Cornhole Daily",
-  "description": "Toss bags at the board and land on exactly 21: a new cornhole puzzle every day, with a par to beat. Plus a free cornhole score keeper for real games. No account.",
+  "description": "Free cornhole game: toss bags and land on exactly 21. A new puzzle every day, with a par to beat, plus a score keeper for real games. No account.",
   "url": "https://haraltti.github.io/cornhole/",
   "image": "https://haraltti.github.io/cornhole/icon.png",
+  "screenshot": [
+    "https://haraltti.github.io/cornhole/shots/en-1.webp",
+    "https://haraltti.github.io/cornhole/shots/en-2.webp",
+    "https://haraltti.github.io/cornhole/shots/en-3.webp",
+    "https://haraltti.github.io/cornhole/shots/en-4.webp"
+  ],
   "applicationCategory": "GameApplication",
-  "operatingSystem": "iOS, Android",
+  "operatingSystem": "iOS",
   "inLanguage": [
     "en",
     "fi",
@@ -95,12 +101,9 @@
         <div>
           <h1>Cornhole Daily</h1>
           <p class="tagline">Land on exactly 21.</p>
-          <p>Cornhole Daily is a cornhole puzzle game. Drag down, aim and let go: a slider lands short and slides along the board, a lob flies high and stops almost where it lands. A bag in the hole scores 3, a bag on the board 1, and going over 21 drops you back to 13.</p>
-      <p>Every day brings one new puzzle, the same for every player: red blocker bags guard the board, and you start with some points. Reach exactly 21 and try to beat par, the number of bags a strong player needs. Then practice as much as you like.</p>
-      <p><strong>Playing real cornhole?</strong> The app also has a score counter for two teams: it keeps the score round by round, shows whose turn it is to throw and handles cancellation scoring, with a target of 11, 15 or 21. See the <a href="/cornhole/score-keeper/">cornhole score keeper</a>, which also works in your browser.</p>
-      <p><strong><a href="https://haraltti.github.io/cornhole/play/?lang=en" rel="noopener">Play the daily puzzle in your browser</a></strong>, no installation needed.</p>
-      <p>New to the game? Read <a href="/cornhole/rules/">how to play</a>.</p>
+          <p>A free cornhole game with a new puzzle every day, and a score keeper for real games.</p>
           <div class="badges">
+        <a class="badge live play" href="/cornhole/play/?lang=en"><span class="big">Play in your browser</span></a>
         <a class="badge live" href="https://apps.apple.com/app/id6849230382">
           <svg viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 8 184.8 8 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 37.3 59 128.8 107.2 127.3 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-84 102.6-121.4-65.2-30.7-65.7-90-65.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
           <span><span class="small">Download on the</span><span class="big">App Store</span></span>
@@ -109,6 +112,22 @@
           <p class="stores-note">Free on the App Store. The Android version is coming later.</p>
         </div>
         <div class="mascot"><svg viewBox="0 30 300 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bagsy-title"><title id="bagsy-title">Bagsy, a blue cornhole bag with a smile, next to his red rival</title><ellipse cx="110" cy="272" rx="78" ry="10" fill="rgba(40,30,15,0.14)"></ellipse><ellipse cx="228" cy="250" rx="52" ry="8" fill="rgba(40,30,15,0.12)"></ellipse><g transform="translate(176 120) scale(0.66)"><path d="M44 62 Q40 36 70 34 L132 32 Q162 34 160 62 L164 140 Q166 172 134 172 L68 174 Q36 172 38 142 Z" fill="#B5462F"/><path d="M40 132 Q70 150 102 150 Q136 150 163 130 L164 140 Q166 172 134 172 L68 174 Q36 172 38 142 Z" fill="#933722"/><path d="M42 47 Q100 43 161 45 L162 62 Q100 60 42 65 Z" fill="#FFFFFF" stroke="#1B1A22" stroke-width="4" stroke-linejoin="round"/><path d="M42 55 Q100 51 161 53" fill="none" stroke="#2F5FB8" stroke-width="4"/><path d="M44 62 Q40 36 70 34 L132 32 Q162 34 160 62 L164 140 Q166 172 134 172 L68 174 Q36 172 38 142 Z" fill="none" stroke="#1B1A22" stroke-width="6" stroke-linejoin="round"/><path d="M52 48 Q52 44 70 44 L134 42 Q150 44 150 50 M50 162 Q52 164 70 164 L134 163 Q152 162 152 158" fill="none" stroke="#F4F1E6" stroke-width="3.5" stroke-dasharray="8 7" stroke-linecap="round"/><ellipse cx="62" cy="116" rx="10" ry="6" fill="#F08A7E" opacity="0.8"/><ellipse cx="140" cy="116" rx="10" ry="6" fill="#F08A7E" opacity="0.8"/><circle cx="78" cy="94" r="12" fill="#FFFFFF" stroke="#1B1A22" stroke-width="5"/><circle cx="124" cy="94" r="12" fill="#FFFFFF" stroke="#1B1A22" stroke-width="5"/><circle cx="80" cy="95" r="6" fill="#1B1A22"/><circle cx="126" cy="95" r="6" fill="#1B1A22"/><circle cx="82" cy="92" r="2" fill="#FFFFFF"/><circle cx="128" cy="92" r="2" fill="#FFFFFF"/><path d="M84 121 Q104 134 122 113" fill="none" stroke="#1B1A22" stroke-width="5.5" stroke-linecap="round"/></g><g transform="translate(10 70) rotate(-6 100 100)"><path d="M42 96 Q22 80 20 56" fill="none" stroke="#1B1A22" stroke-width="20" stroke-linecap="round"/><path d="M42 96 Q22 80 20 56" fill="none" stroke="#2F5FB8" stroke-width="10" stroke-linecap="round"/><path d="M160 96 Q180 80 182 56" fill="none" stroke="#1B1A22" stroke-width="20" stroke-linecap="round"/><path d="M160 96 Q180 80 182 56" fill="none" stroke="#2F5FB8" stroke-width="10" stroke-linecap="round"/><path d="M44 62 Q40 36 70 34 L132 32 Q162 34 160 62 L164 140 Q166 172 134 172 L68 174 Q36 172 38 142 Z" fill="#2F5FB8"/><path d="M40 132 Q70 150 102 150 Q136 150 163 130 L164 140 Q166 172 134 172 L68 174 Q36 172 38 142 Z" fill="#264E9A"/><path d="M44 62 Q40 36 70 34 L132 32 Q162 34 160 62 L164 140 Q166 172 134 172 L68 174 Q36 172 38 142 Z" fill="none" stroke="#1B1A22" stroke-width="6" stroke-linejoin="round"/><path d="M52 48 Q52 44 70 44 L134 42 Q150 44 150 50 M50 162 Q52 164 70 164 L134 163 Q152 162 152 158" fill="none" stroke="#F4F1E6" stroke-width="3.5" stroke-dasharray="8 7" stroke-linecap="round"/><ellipse cx="62" cy="116" rx="10" ry="6" fill="#F08A7E" opacity="0.8"/><ellipse cx="140" cy="116" rx="10" ry="6" fill="#F08A7E" opacity="0.8"/><path d="M68 92 Q78 80 88 92" fill="none" stroke="#1B1A22" stroke-width="6" stroke-linecap="round"/><path d="M114 92 Q124 80 134 92" fill="none" stroke="#1B1A22" stroke-width="6" stroke-linecap="round"/><path d="M80 116 Q101 148 122 116 Z" fill="#7A1F1F" stroke="#1B1A22" stroke-width="5" stroke-linejoin="round"/><ellipse cx="101" cy="132" rx="9" ry="5" fill="#E46B7B"/></g></svg></div>
+      </section>
+      <section aria-label="Pictures from the app">
+        <ul class="shots" tabindex="0">
+          <li><img src="/cornhole/shots/en-1.webp" alt="A cornhole puzzle every day" width="480" height="960"></li>
+          <li><img src="/cornhole/shots/en-2.webp" alt="Slide in, knock blockers aside" width="480" height="960"></li>
+          <li><img src="/cornhole/shots/en-3.webp" alt="Land on exactly 21, beat par" width="480" height="960"></li>
+          <li><img src="/cornhole/shots/en-4.webp" alt="A scoreboard for backyard games" width="480" height="960"></li>
+        </ul>
+      </section>
+      <section class="about" aria-labelledby="about">
+        <h2 id="about">About the app</h2>
+        <p>Cornhole Daily is a cornhole puzzle game. Drag down, aim and let go: a slider lands short and slides along the board, a lob flies high and stops almost where it lands. A bag in the hole scores 3, a bag on the board 1, and going over 21 drops you back to 13.</p>
+      <p>Every day brings one new puzzle, the same for every player: red blocker bags guard the board, and you start with some points. Reach exactly 21 and try to beat par, the number of bags a strong player needs. Then practice as much as you like.</p>
+      <p><strong>Playing real cornhole?</strong> The app also has a score counter for two teams: it keeps the score round by round, shows whose turn it is to throw and handles cancellation scoring, with a target of 11, 15 or 21. See the <a href="/cornhole/score-keeper/">cornhole score keeper</a>, which also works in your browser.</p>
+      <p><strong><a href="https://haraltti.github.io/cornhole/play/?lang=en" rel="noopener">Play the daily puzzle in your browser</a></strong>, no installation needed.</p>
+      <p>New to the game? Read <a href="/cornhole/rules/">how to play</a>.</p>
       </section>
       <section aria-labelledby="features">
         <h2 id="features">What you get</h2>

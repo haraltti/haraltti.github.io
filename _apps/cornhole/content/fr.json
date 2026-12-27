@@ -23,9 +23,22 @@
   },
   "home": {
     "title": "Cornhole Daily : défi du jour et compteur de points",
-    "description": "Lance tes sacs et atteins 21 pile : un nouveau défi de cornhole chaque jour, avec un par à battre. Et un compteur de points de cornhole gratuit pour les vraies parties. Sans compte.",
+    "description": "Lance tes sacs et atteins 21 pile : un nouveau défi de cornhole chaque jour. Et un compteur de points gratuit pour les vraies parties. Sans compte.",
     "heading": "Cornhole Daily",
     "tagline": "Atteins 21 pile.",
+    "lead": "Un jeu de cornhole gratuit avec un nouveau défi chaque jour, et un compteur de points pour les vraies parties.",
+    "play": {
+      "text": "Jouer dans le navigateur",
+      "url": "/cornhole/play/fr/"
+    },
+    "shotsTitle": "Images de l’application",
+    "shots": [
+      "Un défi de cornhole chaque jour",
+      "Glisse et pousse les obstacles",
+      "21 pile, bats le par",
+      "Un compteur pour les vraies parties"
+    ],
+    "aboutTitle": "À propos de l’application",
     "intro": [
       "Cornhole Daily est un jeu de réflexion autour du cornhole. Tire vers le bas, vise et relâche : un lancer glissé atterrit court et glisse sur la planche, un lob vole haut et s’arrête presque là où il atterrit. Un sac dans le trou vaut 3 points, un sac sur la planche 1 point, et dépasser 21 te ramène à 13.",
       "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : des sacs rouges font obstacle sur la planche, et tu pars avec quelques points. Atteins 21 pile et essaie de battre le par, le nombre de sacs dont un bon joueur a besoin. Ensuite, entraîne-toi autant que tu veux.",
@@ -339,7 +352,7 @@
   },
   "score-keeper": {
     "title": "Compteur de points de cornhole gratuit en ligne | Cornhole Daily",
-    "description": "Compteur de points de cornhole gratuit pour deux équipes, dans ton navigateur ou sur iPhone. Points annulés, tour de lancer, parties en 21, 15 ou 11. Sans compte.",
+    "description": "Compteur de points de cornhole gratuit pour deux équipes, en ligne ou sur iPhone. Points annulés, tour de lancer, parties en 21, 15 ou 11.",
     "heading": "Compteur de points de cornhole",
     "updated": "2026-12-27",
     "intro": [

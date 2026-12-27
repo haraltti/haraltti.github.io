@@ -23,9 +23,22 @@
   },
   "home": {
     "title": "Jeu de mölkky en ligne et sur mobile, gratuit | Fifty",
-    "description": "Joue au mölkky gratuitement en ligne ou dans l’application pour iPhone et Android. Fais tomber les quilles et arrive à 50 pile : un nouveau défi chaque jour. Sans compte.",
+    "description": "Joue au mölkky gratuitement en ligne ou dans l’application iPhone et Android. Arrive à 50 pile : un nouveau défi chaque jour. Sans compte.",
     "heading": "Fifty – Mölkky jeu",
     "tagline": "Arrivez à 50 pile.",
+    "lead": "Un jeu de lancer gratuit aux règles du mölkky, avec un nouveau défi chaque jour. Joue dans ton navigateur ou sur ton téléphone.",
+    "play": {
+      "text": "Jouer dans le navigateur",
+      "url": "/molkkygame/play/fr/"
+    },
+    "shotsTitle": "Images de l’application",
+    "shots": [
+      "Un nouveau défi chaque jour",
+      "Lance par-dessus les quilles",
+      "Fais tomber les quilles",
+      "Fais 50 pile et partage-le"
+    ],
+    "aboutTitle": "À propos de l’application",
     "intro": [
       "Fifty est un jeu de lancer aux règles du mölkky. Tirez, visez et relâchez : le mölkky glisse vers les quilles, ou passe au-dessus des premières avec un lob. Une quille rapporte son numéro, plusieurs rapportent leur nombre, et dépasser 50 vous ramène à 25.",
       "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : atteindre exactement 50 en aussi peu de lancers que possible. Ensuite, entraînez-vous autant que vous voulez, ou jouez une partie complète depuis la disposition de départ, seul ou à 2 à 4 joueurs sur un même téléphone.",

@@ -25,9 +25,18 @@
   },
   "home": {
     "title": "Fifty – Mölkky Score Keeper",
-    "description": "Fifty keeps the score for Mölkky: tap the fallen pins and the app counts the points and applies the rules. Game history and player stats, no account, works offline.",
-    "heading": "Fifty",
+    "description": "Mölkky score keeper: tap the fallen pins and the app counts the points and applies the rules. Game history and player stats, no account, works offline.",
+    "heading": "Fifty – Mölkky Score Keeper",
     "tagline": "Tap the pins, we count the points.",
+    "lead": "A free score keeper for real Mölkky: tap the pins that fell, and the app counts the points and follows the rules.",
+    "shotsTitle": "Pictures from the app",
+    "shots": [
+      "Tap the pins. We count.",
+      "Exactly 50 wins!",
+      "Your house, your rules",
+      "Day, night or bright sun"
+    ],
+    "aboutTitle": "About the app",
     "intro": [
       "Fifty is a score keeper for Mölkky, the Finnish lawn game. Tap the pins that fell and the app does the rest: it adds the points, drops you back to 25 when you go over 50, knocks out a player after three misses in a row and tells you who is next.",
       "Play on your own or in teams, with the official rules or your own house rules. It is made for the garden: big buttons, readable in bright sunshine and easy to use with one hand. Finished games stay in the game history, and every player builds up their own stats."
@@ -566,7 +575,7 @@
   },
   "app": {
     "title": "Mölkky score keeper app for iPhone and Android – Fifty",
-    "description": "Fifty is a free Mölkky score keeper app for iPhone and Android. Tap the fallen pins and it counts the points, applies the rules and shows whose turn it is. Game history and player stats, works offline.",
+    "description": "Free Mölkky score keeper app for iPhone and Android. Tap the fallen pins: it counts the points, applies the rules and shows whose turn it is.",
     "heading": "Mölkky score keeper app",
     "intro": [
       "You can keep Mölkky scores on paper, but a phone does it faster and without adding mistakes. Fifty is an app made for keeping score in Mölkky, for iPhone and Android: tap the pins that fell, and it counts the points, applies the rules and shows whose turn it is.",

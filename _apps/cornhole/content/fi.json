@@ -23,9 +23,22 @@
   },
   "home": {
     "title": "Cornhole Daily – päivän pulma ja ilmainen pistelaskuri",
-    "description": "Heitä pusseja laudalle ja pääse tasan 21 pisteeseen: uusi cornhole-pulma joka päivä ja par, jonka voit alittaa. Lisäksi ilmainen cornhole-pistelaskuri oikeisiin peleihin. Ei tiliä.",
+    "description": "Heitä pusseja ja pääse tasan 21 pisteeseen: uusi cornhole-pulma joka päivä. Mukana ilmainen pistelaskuri oikeisiin peleihin. Ei tiliä.",
     "heading": "Cornhole Daily",
     "tagline": "Pääse tasan 21:een.",
+    "lead": "Ilmainen cornhole-peli, jossa on joka päivä uusi pulma. Mukana myös pistelaskuri oikeisiin peleihin.",
+    "play": {
+      "text": "Pelaa selaimessa",
+      "url": "/cornhole/play/fi/"
+    },
+    "shotsTitle": "Kuvia sovelluksesta",
+    "shots": [
+      "Uusi cornhole-pulma joka päivä",
+      "Liu'uta ja tönäise esteet sivuun",
+      "Tasan 21, alita par",
+      "Pistelaskuri pihapeleihin"
+    ],
+    "aboutTitle": "Tietoa sovelluksesta",
     "intro": [
       "Cornhole Daily on cornhole-pulmapeli. Vedä alas, tähtää ja päästä irti: liuku laskeutuu lyhyeksi ja liukuu laudalla, kaari lentää korkealta ja pysähtyy lähes siihen, mihin laskeutuu. Pussi reiässä tuo 3 pistettä, laudalla 1, ja yli 21:n menevä heitto pudottaa takaisin 13:een.",
       "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: punaiset estepussit vartioivat lautaa, ja sinulla on valmiiksi pisteitä. Pääse tasan 21:een ja yritä alittaa par, eli pussimäärä, jonka taitava pelaaja tarvitsee. Harjoitella voit niin paljon kuin haluat.",
@@ -339,7 +352,7 @@
   },
   "score-keeper": {
     "title": "Cornhole-pistelaskuri – ilmainen, toimii selaimessa | Cornhole Daily",
-    "description": "Ilmainen cornhole-pistelaskuri kahdelle joukkueelle selaimessa tai iPhone-sovelluksessa. Kumoava pistelasku, heittovuorot ja peli 21:een, 15:een tai 11:een. Ei tiliä.",
+    "description": "Ilmainen cornhole-pistelaskuri kahdelle joukkueelle selaimessa tai iPhonessa. Kumoava pistelasku, heittovuorot, peli 21:een, 15:een tai 11:een.",
     "heading": "Cornhole-pistelaskuri",
     "updated": "2026-12-27",
     "intro": [

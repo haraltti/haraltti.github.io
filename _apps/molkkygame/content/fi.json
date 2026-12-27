@@ -26,6 +26,19 @@
     "description": "Pelaa mölkkypeliä ilmaiseksi netissä tai lataa sovellus iPhonelle tai Androidille. Kaada keiloja ja osu tasan 50 pisteeseen: joka päivä uusi pulma. Ei tiliä.",
     "heading": "Fifty – Mölkkypeli",
     "tagline": "Osu tasan viiteenkymmeneen.",
+    "lead": "Ilmainen heittopeli mölkyn säännöillä, ja joka päivä uusi pulma. Pelaa selaimessa tai puhelimella.",
+    "play": {
+      "text": "Pelaa selaimessa",
+      "url": "/molkkygame/play/fi/"
+    },
+    "shotsTitle": "Kuvia sovelluksesta",
+    "shots": [
+      "Uusi pulma joka päivä",
+      "Kaariheitolla keilojen yli",
+      "Kaada keilat, kerää pisteet",
+      "Osu tasan 50:een ja jaa tulos"
+    ],
+    "aboutTitle": "Tietoa sovelluksesta",
     "intro": [
       "Fifty Mölkkypeli on heittopeli mölkyn säännöillä. Vedä, tähtää ja päästä irti: kapula liukuu keiloihin tai lentää kaariheitolla etummaisten yli. Yksi keila antaa numeronsa verran pisteitä, useampi kaatuneiden määrän, ja yli 50 pudottaa takaisin 25:een.",
       "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: pääse tasan 50 pisteeseen mahdollisimman harvalla heitolla. Sen jälkeen voit harjoitella niin paljon kuin haluat tai pelata koko pelin aloitusasetelmasta, yksin tai 2–4 pelaajan kesken samalla puhelimella.",

@@ -8,6 +8,7 @@
   "icon": "icon.png",
   "appleIcon": "apple-touch-icon.png",
   "mascot": "mascot.svg",
+  "ogImage": "og-{lang}.jpg",
   "defaultLanguage": "en",
   "languages": ["en", "fi", "fr", "es-MX", "ja"],
   "stores": { "ios": "https://apps.apple.com/app/id6818517936", "android": "https://play.google.com/store/apps/details?id=com.haraltti.fifty" },

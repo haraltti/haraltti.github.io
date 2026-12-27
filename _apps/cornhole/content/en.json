@@ -23,9 +23,22 @@
   },
   "home": {
     "title": "Cornhole Daily – daily puzzle & free score keeper",
-    "description": "Toss bags at the board and land on exactly 21: a new cornhole puzzle every day, with a par to beat. Plus a free cornhole score keeper for real games. No account.",
+    "description": "Free cornhole game: toss bags and land on exactly 21. A new puzzle every day, with a par to beat, plus a score keeper for real games. No account.",
     "heading": "Cornhole Daily",
     "tagline": "Land on exactly 21.",
+    "lead": "A free cornhole game with a new puzzle every day, and a score keeper for real games.",
+    "play": {
+      "text": "Play in your browser",
+      "url": "/cornhole/play/?lang=en"
+    },
+    "shotsTitle": "Pictures from the app",
+    "shots": [
+      "A cornhole puzzle every day",
+      "Slide in, knock blockers aside",
+      "Land on exactly 21, beat par",
+      "A scoreboard for backyard games"
+    ],
+    "aboutTitle": "About the app",
     "intro": [
       "Cornhole Daily is a cornhole puzzle game. Drag down, aim and let go: a slider lands short and slides along the board, a lob flies high and stops almost where it lands. A bag in the hole scores 3, a bag on the board 1, and going over 21 drops you back to 13.",
       "Every day brings one new puzzle, the same for every player: red blocker bags guard the board, and you start with some points. Reach exactly 21 and try to beat par, the number of bags a strong player needs. Then practice as much as you like.",
@@ -339,7 +352,7 @@
   },
   "score-keeper": {
     "title": "Cornhole score keeper – free online scoreboard | Cornhole Daily",
-    "description": "Free cornhole score keeper for two teams, in your browser or in the iPhone app. Handles cancellation scoring, shows whose turn it is, plays to 21, 15 or 11. No account.",
+    "description": "Free cornhole score keeper for two teams, in your browser or on iPhone. Cancellation scoring, whose turn it is, games to 21, 15 or 11. No account.",
     "heading": "Cornhole score keeper",
     "updated": "2026-12-27",
     "intro": [

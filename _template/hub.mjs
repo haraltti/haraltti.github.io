@@ -42,9 +42,9 @@ const LANGS = [
 
 const T = {
   en: {
-    title: 'Haraltti Apps – PumpSniper and Fifty',
+    title: 'Haraltti Apps – free games and apps made in Finland',
     description:
-      'Free mobile apps made in Finland: PumpSniper tracks new Solana tokens in real time, Fifty keeps the score in Mölkky and Fifty – Mölkky Game brings a new throwing puzzle every day.',
+      'Haraltti Apps makes small, free games and apps in Finland: a Mölkky game and score keeper, a daily cornhole puzzle and the PumpSniper token scanner.',
     tagline: 'Small, free apps made in Finland.',
     language: 'Language',
     pumpsniper: { text: 'Track new Solana tokens in real time.', about: 'About PumpSniper', icon: 'PumpSniper app icon' },
@@ -74,9 +74,9 @@ const T = {
     contact: 'Contact',
   },
   fi: {
-    title: 'Haraltti Apps – PumpSniper ja Fifty',
+    title: 'Haraltti Apps – ilmaisia pelejä ja sovelluksia Suomesta',
     description:
-      'Ilmaisia mobiilisovelluksia Suomesta: PumpSniper seuraa uusia Solana-tokeneita reaaliajassa, Fifty laskee mölkyn pisteet ja Fifty – Mölkkypeli tuo joka päivä uuden heittopulman.',
+      'Haraltti Apps tekee pieniä, ilmaisia pelejä ja sovelluksia: mölkkypeli ja mölkyn pistelaskuri, päivän cornhole-pulma ja PumpSniper-tokenskanneri.',
     tagline: 'Pieniä, ilmaisia sovelluksia Suomesta.',
     language: 'Kieli',
     pumpsniper: { text: 'Seuraa uusia Solana-tokeneita reaaliajassa.', about: 'Lisää PumpSniperista', icon: 'PumpSniperin kuvake' },
@@ -106,9 +106,9 @@ const T = {
     contact: 'Yhteystiedot',
   },
   fr: {
-    title: 'Haraltti Apps – PumpSniper et Fifty',
+    title: 'Haraltti Apps – jeux et applis gratuits de Finlande',
     description:
-      'Des applis mobiles gratuites faites en Finlande : PumpSniper suit les nouveaux tokens Solana en temps réel, Fifty compte les points au mölkky et Fifty – Mölkky jeu propose un nouveau défi de lancer chaque jour.',
+      'Haraltti Apps crée de petits jeux et applis gratuits en Finlande : un jeu et un compteur de mölkky, un défi de cornhole par jour et le scanner PumpSniper.',
     tagline: 'De petites applis gratuites, faites en Finlande.',
     language: 'Langue',
     pumpsniper: { text: 'Suis les nouveaux tokens Solana en temps réel (appli en anglais et en finnois).', about: 'En savoir plus sur PumpSniper', icon: 'Icône de PumpSniper' },
@@ -138,9 +138,9 @@ const T = {
     contact: 'Contact',
   },
   'es-MX': {
-    title: 'Haraltti Apps – PumpSniper y Fifty',
+    title: 'Haraltti Apps – juegos y apps gratis de Finlandia',
     description:
-      'Apps móviles gratis hechas en Finlandia: PumpSniper sigue los nuevos tokens de Solana en tiempo real, Fifty lleva los puntos del mölkky y Fifty – Mölkky juego trae un nuevo reto de tiro cada día.',
+      'Haraltti Apps crea juegos y apps gratis en Finlandia: un juego y un marcador de mölkky, un reto diario de cornhole y el escáner de tokens PumpSniper.',
     tagline: 'Apps pequeñas y gratis, hechas en Finlandia.',
     language: 'Idioma',
     pumpsniper: { text: 'Sigue los nuevos tokens de Solana en tiempo real (app en inglés y finlandés).', about: 'Más sobre PumpSniper', icon: 'Ícono de PumpSniper' },
@@ -170,9 +170,9 @@ const T = {
     contact: 'Contacto',
   },
   ja: {
-    title: 'Haraltti Apps – PumpSniperとFifty',
+    title: 'Haraltti Apps – フィンランド生まれの無料ゲームとアプリ',
     description:
-      'フィンランド生まれの無料モバイルアプリ。PumpSniperはSolanaの新しいトークンをリアルタイムで追跡、Fiftyはモルックの得点を記録、Fifty – モルックゲームは毎日新しい投てきパズルを届けます。',
+      'Haraltti Appsはフィンランドの個人開発の無料ゲーム・アプリです。モルックゲームとスコアアプリ、毎日のコーンホールパズル、PumpSniper。',
     tagline: 'フィンランド生まれの、小さな無料アプリ。',
     language: '言語',
     pumpsniper: { text: 'Solanaの新しいトークンをリアルタイムで追跡（アプリは英語とフィンランド語）。', about: 'PumpSniperについて', icon: 'PumpSniperのアイコン' },
@@ -318,7 +318,7 @@ function page(lang) {
         '@id': `${SITE}/#org`,
         name: 'Haraltti Apps',
         url: `${SITE}/`,
-        logo: `${SITE}/molkkygame/icon.png`,
+        logo: `${SITE}/assets/hub/logo-512.png`,
         email: EMAIL,
       },
       { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'Haraltti Apps', url: `${SITE}/`, inLanguage: lang.code, publisher: { '@id': `${SITE}/#org` } },
@@ -346,12 +346,17 @@ function page(lang) {
 ${alternates}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Haraltti Apps">
-  <meta property="og:title" content="Haraltti Apps">
+  <meta property="og:title" content="${esc(t.title)}">
   <meta property="og:description" content="${esc(t.description)}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${SITE}/molkkygame/play/og-image${lang.code === 'en' ? '' : '-' + lang.code}.png">
+  <meta property="og:image" content="${SITE}/assets/hub/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="/molkkygame/icon.png">
+  <!-- Google shows the front page's icon for every page of this address in its results. -->
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/hub/logo-192.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/hub/logo.svg">
+  <link rel="apple-touch-icon" href="/assets/hub/apple-touch-icon.png">
   <!-- The fonts are fetched with the stylesheet, so the text does not reflow when they arrive. -->
   <link rel="preload" href="/assets/apppages/fonts/Barlow_500Medium.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/apppages/fonts/Barlow_700Bold.ttf" as="font" type="font/ttf" crossorigin>
@@ -366,7 +371,8 @@ ${ld}
     .hub { width: 100%; max-width: 980px; margin: 0 auto; padding: 28px 16px 32px; flex: 1; }
     .hub-head .lang { margin-bottom: 22px; }
     .hub-head h1 { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800;
-      font-size: clamp(44px, 9vw, 64px); line-height: 1; margin: 0; color: var(--primary); }
+      font-size: clamp(44px, 9vw, 64px); line-height: 1; margin: 0; color: var(--link); display: flex; align-items: center; gap: 16px; }
+    .hub-head h1 img { width: 1.15em; height: 1.15em; flex: none; }
     .hub-head p { margin: 10px 0 0; color: var(--muted); font-size: 19px; max-width: 34em; }
     .apps { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 16px;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
@@ -397,7 +403,7 @@ ${ld}
       <nav class="lang" aria-label="${esc(t.language)}">
         ${langNav}
       </nav>
-      <h1>Haraltti Apps</h1>
+      <h1><img src="/assets/hub/logo.svg" alt="" width="72" height="72">Haraltti Apps</h1>
       <p>${esc(t.tagline)}</p>
     </header>
 
@@ -420,4 +426,53 @@ for (const lang of LANGS) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), page(lang));
 }
+
+// The page for addresses that do not exist (GitHub Pages serves 404.html): it speaks the visitor's
+// language and links to the front page and the apps.
+const LOST = {
+  en: ['Page not found', 'This address does not lead anywhere. You will find all the apps on the front page.', 'To the front page'],
+  fi: ['Sivua ei löytynyt', 'Tästä osoitteesta ei löydy mitään. Kaikki sovellukset ovat etusivulla.', 'Etusivulle'],
+  fr: ['Page introuvable', 'Cette adresse ne mène nulle part. Toutes les applis sont sur la page d’accueil.', 'Vers la page d’accueil'],
+  'es-MX': ['Página no encontrada', 'Esta dirección no lleva a ninguna parte. Todas las apps están en la página principal.', 'Ir a la página principal'],
+  ja: ['ページが見つかりません', 'このアドレスにはページがありません。すべてのアプリはトップページにあります。', 'トップページへ'],
+};
+fs.writeFileSync(
+  path.join(root, '404.html'),
+  `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>${LOST.en[0]} – Haraltti Apps</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/hub/logo.svg">
+  <link rel="stylesheet" href="/assets/apppages/apppages.css">
+</head>
+<body>
+  <main class="wrap" style="padding-top:56px;text-align:center">
+    <img src="/assets/hub/logo.svg" alt="Haraltti Apps" width="96" height="96">
+    <h1 style="margin-top:20px">${LOST.en[0]}</h1>
+    <p>${LOST.en[1]}</p>
+    <p class="badges" style="justify-content:center"><a class="badge live play" href="/"><span class="big">${LOST.en[2]}</span></a></p>
+  </main>
+  <script>
+    (function () {
+      var texts = ${JSON.stringify(LOST)};
+      // The language of the address (/molkky/fi/…), otherwise the browser's.
+      var found = location.pathname.match(/\\/(fi|fr|es-MX|ja)(\\/|$)/);
+      var base = (navigator.language || 'en').split('-')[0];
+      var code = found ? found[1] : base === 'es' ? 'es-MX' : texts[base] ? base : 'en';
+      var t = texts[code];
+      document.documentElement.lang = code;
+      document.title = t[0] + ' – Haraltti Apps';
+      document.querySelector('h1').textContent = t[0];
+      document.querySelector('h1 + p').textContent = t[1];
+      document.querySelector('.badge').href = code === 'en' ? '/' : '/' + code + '/';
+      document.querySelector('.badge .big').textContent = t[2];
+    })();
+  </script>
+</body>
+</html>
+`,
+);
 console.log(`Front page: ${LANGS.length} languages`);

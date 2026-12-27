@@ -25,9 +25,18 @@
   },
   "home": {
     "title": "Fifty – Mölkky-pistelaskuri",
-    "description": "Fifty laskee mölkyn pisteet: napauta kaatuneet keilat, niin appi laskee pisteet ja noudattaa sääntöjä. Pelihistoria ja pelaajatilastot, ei tiliä, toimii ilman verkkoa.",
-    "heading": "Fifty",
+    "description": "Fifty laskee mölkyn pisteet: napauta kaatuneet keilat, niin appi laskee pisteet ja noudattaa sääntöjä. Pelihistoria ja tilastot, toimii ilman verkkoa.",
+    "heading": "Fifty – Mölkky-pistelaskuri",
     "tagline": "Napauta keilat, me lasketaan pisteet.",
+    "lead": "Ilmainen pistelaskuri oikeaan mölkkyyn: napauta kaatuneet keilat, niin sovellus laskee pisteet ja hoitaa säännöt.",
+    "shotsTitle": "Kuvia sovelluksesta",
+    "shots": [
+      "Napauta keilat. Me laskemme.",
+      "Tasan 50 voittaa!",
+      "Talon säännöt, teidän tapanne",
+      "Päivällä, illalla, auringossa"
+    ],
+    "aboutTitle": "Tietoa sovelluksesta",
     "intro": [
       "Fifty on mölkyn pistelaskuri. Napautat kaatuneet keilat, ja appi hoitaa loput: se laskee pisteet, pudottaa pisteesi 25:een, kun menet yli 50:n, pudottaa pelaajan pelistä kolmen ohiheiton jälkeen ja kertoo, kenen vuoro on.",
       "Pelaa yksin tai joukkueissa, virallisilla säännöillä tai omilla talon säännöillä. Appi on tehty pihalle: isot painikkeet, luettavissa kirkkaassa auringossa ja helppo käyttää yhdellä kädellä. Pelatut pelit jäävät pelihistoriaan, ja jokaiselle pelaajalle kertyy omat tilastot."
@@ -566,7 +575,7 @@
   },
   "app": {
     "title": "Mölkyn pistelaskusovellus iPhonelle ja Androidille – Fifty",
-    "description": "Fifty on ilmainen, suomenkielinen mölkyn pistelaskusovellus iPhonelle ja Androidille. Napauta kaatuneet keilat, niin sovellus laskee pisteet, valvoo säännöt ja kertoo vuoron. Pelihistoria ja pelaajatilastot, toimii ilman nettiä.",
+    "description": "Ilmainen, suomenkielinen mölkyn pistelaskusovellus iPhonelle ja Androidille. Napauta kaatuneet keilat: se laskee pisteet ja kertoo vuoron.",
     "heading": "Mölkyn pistelaskusovellus",
     "intro": [
       "Mölkyn pisteet voi laskea paperilla, mutta puhelin tekee sen nopeammin ja ilman laskuvirheitä. Fifty on mölkyn pistelaskuun tehty sovellus iPhonelle ja Androidille: napautat kaatuneet keilat, ja sovellus laskee pisteet, valvoo säännöt ja kertoo, kenen vuoro on.",

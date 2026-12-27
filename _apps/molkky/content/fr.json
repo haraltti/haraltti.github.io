@@ -25,9 +25,18 @@
   },
   "home": {
     "title": "Fifty – Mölkky compteur",
-    "description": "Fifty compte les points du Mölkky : touchez les quilles tombées et l’application additionne les points et applique les règles. Historique et statistiques, sans compte, hors connexion.",
-    "heading": "Fifty",
+    "description": "Compteur de points pour le Mölkky : touchez les quilles tombées, l’application compte les points et applique les règles. Historique, hors connexion.",
+    "heading": "Fifty – Mölkky compteur",
     "tagline": "Touchez les quilles, on compte les points.",
+    "lead": "Un compteur de points gratuit pour le vrai Mölkky : touchez les quilles tombées, l’application compte les points et applique les règles.",
+    "shotsTitle": "Images de l’application",
+    "shots": [
+      "Touchez les quilles. On compte.",
+      "50 pile, c’est gagné !",
+      "Vos règles maison",
+      "De jour, de nuit, en plein soleil"
+    ],
+    "aboutTitle": "À propos de l’application",
     "intro": [
       "Fifty est un compteur de points pour le Mölkky, le jeu de plein air finlandais. Vous touchez les quilles tombées et l’application s’occupe du reste : elle additionne les points, vous ramène à 25 quand vous dépassez 50, élimine un joueur après trois lancers ratés d’affilée et indique à qui c’est le tour.",
       "Jouez seul ou par équipes, avec les règles officielles ou vos règles maison. L’application est pensée pour le jardin : grands boutons, lisible en plein soleil et facile à utiliser d’une seule main. Les parties terminées restent dans l’historique, et chaque joueur a ses propres statistiques."
@@ -315,7 +324,7 @@
   },
   "rules": {
     "title": "Règles du Mölkky – installation, points et victoire",
-    "description": "Les règles du Mölkky en bref : la disposition des 12 quilles, le lancer, le décompte des points, pourquoi il faut exactement 50, la règle des trois lancers manqués et les variantes courantes.",
+    "description": "Les règles du Mölkky en bref : la disposition des 12 quilles, le lancer, les points, les 50 points exacts, les trois lancers manqués et les variantes.",
     "heading": "Règles du Mölkky",
     "intro": [
       "Le Mölkky est un jeu de lancer finlandais pour deux joueurs ou équipes ou plus. On lance un bâton en bois sur douze quilles numérotées, et le premier à marquer exactement 50 points gagne. Les règles s’apprennent en quelques minutes, et petits et grands peuvent jouer ensemble.",
@@ -566,7 +575,7 @@
   },
   "app": {
     "title": "Application pour compter les points au Mölkky (iPhone et Android) – Fifty",
-    "description": "Fifty est une application gratuite pour compter les points au Mölkky, sur iPhone et Android. Touchez les quilles tombées : elle compte les points, applique les règles et indique à qui c’est le tour. Historique et statistiques, hors connexion.",
+    "description": "Application gratuite pour compter les points au Mölkky, sur iPhone et Android. Touchez les quilles tombées : elle compte et indique à qui c’est le tour.",
     "heading": "Application pour compter les points au Mölkky",
     "intro": [
       "On peut compter les points du Mölkky sur papier, mais un téléphone le fait plus vite et sans erreur de calcul. Fifty est une application faite pour compter les points au Mölkky, sur iPhone et Android : vous touchez les quilles tombées, et elle compte les points, applique les règles et indique à qui c’est le tour.",

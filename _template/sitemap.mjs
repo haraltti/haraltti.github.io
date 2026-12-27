@@ -4,6 +4,7 @@
 //
 //   node _template/sitemap.mjs
 
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -40,11 +41,20 @@ for (const slug of ['molkkygame', 'cornhole']) {
   }
 }
 
-// Keep the <lastmod> dates already in sitemap.xml (they are set by hand when a page changes)
+// <lastmod>: the day the page's file last changed in git; today for a file with uncommitted changes.
+const git = (...args) => execFileSync('git', ['-c', 'core.quotepath=off', ...args], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 });
+const changed = {};
+let day = '';
+for (const line of git('log', '--format=@%cs', '--name-only').split('\n')) {
+  if (line.startsWith('@')) day = line.slice(1);
+  else if (line && !changed[line]) changed[line] = day;
+}
+const today = new Date().toISOString().slice(0, 10);
+for (const line of git('status', '--porcelain', '-uall').split('\n')) if (line) changed[line.slice(3).replace(/^"|"$/g, '')] = today;
 const lastmod = {};
-const sitemapFile = path.join(root, 'sitemap.xml');
-if (fs.existsSync(sitemapFile)) {
-  for (const m of fs.readFileSync(sitemapFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) lastmod[m[1]] = m[2];
+for (const u of urls) {
+  const rel = u.slice(SITE.length + 1);
+  lastmod[u] = changed[rel === '' || rel.endsWith('/') ? `${rel}index.html` : `${rel}.html`];
 }
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

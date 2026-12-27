@@ -25,9 +25,18 @@
   },
   "home": {
     "title": "Fifty – Mölkky marcador",
-    "description": "Fifty lleva los puntos del Mölkky: toca los bolos que cayeron y la app suma los puntos y aplica las reglas. Historial y estadísticas, sin cuenta, funciona sin internet.",
-    "heading": "Fifty",
+    "description": "Marcador para el Mölkky: toca los bolos que cayeron y la app suma los puntos y aplica las reglas. Historial y estadísticas, funciona sin internet.",
+    "heading": "Fifty – Mölkky marcador",
     "tagline": "Toca los bolos, nosotros contamos los puntos.",
+    "lead": "Un marcador gratis para jugar Mölkky de verdad: toca los bolos que cayeron, y la app suma los puntos y aplica las reglas.",
+    "shotsTitle": "Imágenes de la app",
+    "shots": [
+      "Toca los bolos. Nosotros sumamos.",
+      "¡50 exactos para ganar!",
+      "Tus reglas de la casa",
+      "De día, de noche o a pleno sol"
+    ],
+    "aboutTitle": "Acerca de la app",
     "intro": [
       "Fifty es un marcador para el Mölkky, el juego finlandés para jugar al aire libre. Tocas los bolos que cayeron y la app hace el resto: suma los puntos, te regresa a 25 cuando te pasas de 50, saca del juego a quien falla tres tiros seguidos y te dice a quién le toca.",
       "Juega solo o por equipos, con las reglas oficiales o con tus propias reglas. Está pensada para el jardín: botones grandes, se lee con el sol fuerte y es fácil de usar con una sola mano. Las partidas terminadas quedan en el historial, y cada jugador tiene sus propias estadísticas."
@@ -315,7 +324,7 @@
   },
   "rules": {
     "title": "Reglas del Mölkky – cómo colocar los bolos, puntos y cómo ganar",
-    "description": "Las reglas del Mölkky en breve: cómo colocar los 12 bolos, cómo lanzar, cómo se cuentan los puntos, por qué hacen falta exactamente 50, la regla de los tres fallos y variantes comunes.",
+    "description": "Las reglas del Mölkky en breve: cómo colocar los 12 bolos, cómo lanzar, los puntos, los 50 exactos, la regla de los tres fallos y variantes.",
     "heading": "Reglas del Mölkky",
     "intro": [
       "El Mölkky es un juego de lanzamiento finlandés para dos o más jugadores o equipos. Se lanza un palo de madera contra doce bolos numerados, y gana quien primero sume exactamente 50 puntos. Las reglas se aprenden en un momento, y niños y abuelos pueden jugar juntos.",
@@ -566,7 +575,7 @@
   },
   "app": {
     "title": "App para llevar los puntos del Mölkky en iPhone y Android – Fifty",
-    "description": "Fifty es una app gratis para llevar los puntos del Mölkky en iPhone y Android. Toca los bolos que cayeron y la app suma los puntos, aplica las reglas y dice a quién le toca. Historial y estadísticas, funciona sin internet.",
+    "description": "App gratis para llevar los puntos del Mölkky en iPhone y Android. Toca los bolos que cayeron: suma los puntos y dice a quién le toca.",
     "heading": "App para llevar los puntos del Mölkky",
     "intro": [
       "Puedes llevar los puntos del Mölkky en papel, pero el celular lo hace más rápido y sin errores de suma. Fifty es una app hecha para llevar los puntos del Mölkky, para iPhone y Android: tocas los bolos que cayeron y la app suma los puntos, aplica las reglas y te dice a quién le toca.",

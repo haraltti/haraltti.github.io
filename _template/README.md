@@ -46,6 +46,15 @@ The pages will be at `https://haraltti.github.io/<slug>/`, `…/privacy/` and `�
 - **llms.txt** at the root describes the site for AI assistants. It is written by hand: update it
   when an app or a guide is added.
 
+## Pictures and logo
+
+- **App pictures** on the home pages (`<slug>/shots/<lang>-<n>.webp`) come from the store screenshots:
+  `python _template/shots.py` (needs Pillow). Their alt texts are `home.shots` in the content files.
+- **Link previews:** `ogImage` in app.json. The front page uses `assets/hub/og.png`.
+- **Logo:** `assets/hub/logo.svg` and the PNG sizes beside it, plus `favicon.ico` at the root. Google shows the
+  front page's icon for every page of this address.
+- **404.html** is written by `hub.mjs`. **sitemap.mjs** takes the dates from git.
+
 ## Content files
 
 Texts may use `[text](https://…)` for links, `[text](page:privacy)` for another page of the

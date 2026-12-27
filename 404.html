@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found – Haraltti Apps</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/hub/logo.svg">
+  <link rel="stylesheet" href="/assets/apppages/apppages.css">
+</head>
+<body>
+  <main class="wrap" style="padding-top:56px;text-align:center">
+    <img src="/assets/hub/logo.svg" alt="Haraltti Apps" width="96" height="96">
+    <h1 style="margin-top:20px">Page not found</h1>
+    <p>This address does not lead anywhere. You will find all the apps on the front page.</p>
+    <p class="badges" style="justify-content:center"><a class="badge live play" href="/"><span class="big">To the front page</span></a></p>
+  </main>
+  <script>
+    (function () {
+      var texts = {"en":["Page not found","This address does not lead anywhere. You will find all the apps on the front page.","To the front page"],"fi":["Sivua ei löytynyt","Tästä osoitteesta ei löydy mitään. Kaikki sovellukset ovat etusivulla.","Etusivulle"],"fr":["Page introuvable","Cette adresse ne mène nulle part. Toutes les applis sont sur la page d’accueil.","Vers la page d’accueil"],"es-MX":["Página no encontrada","Esta dirección no lleva a ninguna parte. Todas las apps están en la página principal.","Ir a la página principal"],"ja":["ページが見つかりません","このアドレスにはページがありません。すべてのアプリはトップページにあります。","トップページへ"]};
+      // The language of the address (/molkky/fi/…), otherwise the browser's.
+      var found = location.pathname.match(/\/(fi|fr|es-MX|ja)(\/|$)/);
+      var base = (navigator.language || 'en').split('-')[0];
+      var code = found ? found[1] : base === 'es' ? 'es-MX' : texts[base] ? base : 'en';
+      var t = texts[code];
+      document.documentElement.lang = code;
+      document.title = t[0] + ' – Haraltti Apps';
+      document.querySelector('h1').textContent = t[0];
+      document.querySelector('h1 + p').textContent = t[1];
+      document.querySelector('.badge').href = code === 'en' ? '/' : '/' + code + '/';
+      document.querySelector('.badge .big').textContent = t[2];
+    })();
+  </script>
+</body>
+</html>

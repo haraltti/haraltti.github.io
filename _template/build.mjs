@@ -100,6 +100,30 @@ function relatedSection(ctx) {
 
 // ---- page pieces ----
 
+/** The picture of a shared link: app.json "ogImage" ({lang}, or {-lang} that is empty for English), or the icon. */
+function ogImage(app, code) {
+  const file = (app.ogImage ?? app.icon)
+    .replace('{lang}', code)
+    .replace('{-lang}', code === app.defaultLanguage ? '' : `-${code}`);
+  return `${SITE}/${app.slug}/${file}`;
+}
+
+/** Pictures of the app in a row that scrolls sideways (content "home.shots": their alt texts). */
+const shotUrl = (ctx, n) => `/${ctx.app.slug}/shots/${ctx.code}-${n}.webp`;
+function shotsSection(ctx) {
+  const h = ctx.lang.home;
+  if (!h.shots) return '';
+  const items = h.shots.map(
+    (alt, i) => `<li><img src="${shotUrl(ctx, i + 1)}" alt="${escapeHtml(alt)}" width="480" height="960"></li>`,
+  );
+  return `
+      <section aria-label="${escapeHtml(h.shotsTitle)}">
+        <ul class="shots" tabindex="0">
+          ${items.join('\n          ')}
+        </ul>
+      </section>`;
+}
+
 function head(ctx, page, meta) {
   const { app, lang, code } = ctx;
   const canonical = SITE + pageUrl(app, code, page);
@@ -119,7 +143,7 @@ function head(ctx, page, meta) {
       (varsDark.length ? `@media (prefers-color-scheme:dark){:root{${varsDark.map(([k, v]) => `${k}:${v}`).join(';')}}}` : '') +
       '</style>'
     : '';
-  const image = `${SITE}/${app.slug}/${app.icon}`;
+  const image = ogImage(app, code);
   return `<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(meta.title)}</title>
@@ -132,7 +156,7 @@ function head(ctx, page, meta) {
   <meta property="og:description" content="${escapeHtml(meta.description)}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${image}">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="${app.ogImage ? 'summary_large_image' : 'summary'}">
   <meta name="theme-color" content="${app.theme?.primary ?? '#1F4E79'}">
   <link rel="icon" type="image/png" href="/${app.slug}/${app.icon}">
   <link rel="apple-touch-icon" href="/${app.slug}/${app.appleIcon}">
@@ -233,13 +257,18 @@ function homeMain(ctx) {
         <div>
           <h1>${escapeHtml(h.heading)}</h1>
           <p class="tagline">${inline(h.tagline, ctx)}</p>
-          ${paragraphs(h.intro, ctx)}
+          ${h.lead ? `<p>${inline(h.lead, ctx)}</p>` : ''}
           <div class="badges">
+        ${h.play ? `<a class="badge live play" href="${h.play.url}"><span class="big">${escapeHtml(h.play.text)}</span></a>` : ''}
         ${stores.join('\n        ')}
           </div>
           <p class="stores-note">${inline(h.storesNote, ctx)}</p>
         </div>
         <div class="mascot">${mascot}</div>
+      </section>${shotsSection(ctx)}
+      <section class="about" aria-labelledby="about">
+        <h2 id="about">${escapeHtml(h.aboutTitle)}</h2>
+        ${paragraphs(h.intro, ctx)}
       </section>
       <section aria-labelledby="features">
         <h2 id="features">${escapeHtml(h.featuresTitle)}</h2>
@@ -335,8 +364,9 @@ function structuredData(ctx, page, meta) {
       description: meta.description,
       url,
       image: `${SITE}/${app.slug}/${app.icon}`,
+      ...(lang.home.shots ? { screenshot: lang.home.shots.map((_, i) => SITE + shotUrl(ctx, i + 1)) } : {}),
       applicationCategory: app.category,
-      operatingSystem: 'iOS, Android',
+      operatingSystem: app.stores?.android === false ? 'iOS' : 'iOS, Android',
       inLanguage: app.languages.map((c) => ctx.langs[c].htmlLang),
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
       author: PUBLISHER,

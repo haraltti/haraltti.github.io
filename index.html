@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haraltti Apps – PumpSniper and Fifty</title>
-  <meta name="description" content="Free mobile apps made in Finland: PumpSniper tracks new Solana tokens in real time, Fifty keeps the score in Mölkky and Fifty – Mölkky Game brings a new throwing puzzle every day.">
+  <title>Haraltti Apps – free games and apps made in Finland</title>
+  <meta name="description" content="Haraltti Apps makes small, free games and apps in Finland: a Mölkky game and score keeper, a daily cornhole puzzle and the PumpSniper token scanner.">
   <meta name="google-site-verification" content="BDCVcfU_uOb8fAYA-yDwdvN5z1jc4ykCGvjeMhq8YuM">
   <link rel="canonical" href="https://haraltti.github.io/">
   <link rel="alternate" hreflang="en" href="https://haraltti.github.io/">
@@ -15,12 +15,17 @@
   <link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Haraltti Apps">
-  <meta property="og:title" content="Haraltti Apps">
-  <meta property="og:description" content="Free mobile apps made in Finland: PumpSniper tracks new Solana tokens in real time, Fifty keeps the score in Mölkky and Fifty – Mölkky Game brings a new throwing puzzle every day.">
+  <meta property="og:title" content="Haraltti Apps – free games and apps made in Finland">
+  <meta property="og:description" content="Haraltti Apps makes small, free games and apps in Finland: a Mölkky game and score keeper, a daily cornhole puzzle and the PumpSniper token scanner.">
   <meta property="og:url" content="https://haraltti.github.io/">
-  <meta property="og:image" content="https://haraltti.github.io/molkkygame/play/og-image.png">
+  <meta property="og:image" content="https://haraltti.github.io/assets/hub/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="/molkkygame/icon.png">
+  <!-- Google shows the front page's icon for every page of this address in its results. -->
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/hub/logo-192.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/hub/logo.svg">
+  <link rel="apple-touch-icon" href="/assets/hub/apple-touch-icon.png">
   <!-- The fonts are fetched with the stylesheet, so the text does not reflow when they arrive. -->
   <link rel="preload" href="/assets/apppages/fonts/Barlow_500Medium.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/apppages/fonts/Barlow_700Bold.ttf" as="font" type="font/ttf" crossorigin>
@@ -35,7 +40,7 @@
       "@id": "https://haraltti.github.io/#org",
       "name": "Haraltti Apps",
       "url": "https://haraltti.github.io/",
-      "logo": "https://haraltti.github.io/molkkygame/icon.png",
+      "logo": "https://haraltti.github.io/assets/hub/logo-512.png",
       "email": "haraltti.apps@gmail.com"
     },
     {
@@ -87,7 +92,8 @@
     .hub { width: 100%; max-width: 980px; margin: 0 auto; padding: 28px 16px 32px; flex: 1; }
     .hub-head .lang { margin-bottom: 22px; }
     .hub-head h1 { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800;
-      font-size: clamp(44px, 9vw, 64px); line-height: 1; margin: 0; color: var(--primary); }
+      font-size: clamp(44px, 9vw, 64px); line-height: 1; margin: 0; color: var(--link); display: flex; align-items: center; gap: 16px; }
+    .hub-head h1 img { width: 1.15em; height: 1.15em; flex: none; }
     .hub-head p { margin: 10px 0 0; color: var(--muted); font-size: 19px; max-width: 34em; }
     .apps { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 16px;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
@@ -122,7 +128,7 @@
         <a href="/es-MX/" hreflang="es-MX" lang="es-MX">Español</a>
         <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
       </nav>
-      <h1>Haraltti Apps</h1>
+      <h1><img src="/assets/hub/logo.svg" alt="" width="72" height="72">Haraltti Apps</h1>
       <p>Small, free apps made in Finland.</p>
     </header>
 
