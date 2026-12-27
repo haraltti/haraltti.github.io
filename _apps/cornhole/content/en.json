@@ -18,17 +18,18 @@
     "appStore": "App Store",
     "googlePlay": "Google Play",
     "mascotAlt": "Bagsy, a blue cornhole bag with a smile, next to his red rival",
-    "navRules": "How to play"
+    "navRules": "How to play",
+    "navScoreKeeper": "Score keeper"
   },
   "home": {
-    "title": "Cornhole Daily – a daily cornhole puzzle",
-    "description": "Toss bags at the board and land on exactly 21. A new cornhole puzzle every day, the same for everyone, with a par to beat. Plus a score counter for real games. No account.",
+    "title": "Cornhole Daily – daily puzzle & free score keeper",
+    "description": "Toss bags at the board and land on exactly 21: a new cornhole puzzle every day, with a par to beat. Plus a free cornhole score keeper for real games. No account.",
     "heading": "Cornhole Daily",
     "tagline": "Land on exactly 21.",
     "intro": [
       "Cornhole Daily is a cornhole puzzle game. Drag down, aim and let go: a slider lands short and slides along the board, a lob flies high and stops almost where it lands. A bag in the hole scores 3, a bag on the board 1, and going over 21 drops you back to 13.",
       "Every day brings one new puzzle, the same for every player: red blocker bags guard the board, and you start with some points. Reach exactly 21 and try to beat par, the number of bags a strong player needs. Then practice as much as you like.",
-      "**Playing real cornhole?** The app also has a score counter for two teams: it keeps the score round by round, shows whose turn it is to throw and handles cancellation scoring, with a target of 11, 15 or 21.",
+      "**Playing real cornhole?** The app also has a score counter for two teams: it keeps the score round by round, shows whose turn it is to throw and handles cancellation scoring, with a target of 11, 15 or 21. See the [cornhole score keeper](page:score-keeper), which also works in your browser.",
       "**[Play the daily puzzle in your browser](https://haraltti.github.io/cornhole/play/?lang=en)**, no installation needed.",
       "New to the game? Read [how to play](page:rules)."
     ],
@@ -56,7 +57,7 @@
         "text": "Send a practice result to a friend. The link opens the same layout, and at the end you see who needed fewer bags."
       },
       {
-        "title": "Score counter",
+        "title": "Score keeper",
         "text": "Playing real cornhole? The counter keeps two teams’ score round by round, shows whose turn it is and handles cancellation scoring."
       },
       {
@@ -328,12 +329,76 @@
       {
         "h": "Score counter",
         "p": [
-          "Playing real cornhole in the backyard? Open **Score counter**, name the two teams and choose who throws first. The teams take turns bag by bag, and the counter shows whose bag is next. When all 8 bags are thrown, enter where each team’s bags ended up: 3 for a bag in the hole, 1 on the board, also for bags the other team knocked in or off. With cancellation scoring only the difference of a round counts. Play to 21, 15 or 11, and choose whether going over drops you back."
+          "Playing real cornhole in the backyard? Open **Score counter**, name the two teams and choose who throws first. The teams take turns bag by bag, and the counter shows whose bag is next. When all 8 bags are thrown, enter where each team’s bags ended up: 3 for a bag in the hole, 1 on the board, also for bags the other team knocked in or off. With cancellation scoring only the difference of a round counts. Play to 21, 15 or 11, and choose whether going over drops you back. More about it: [cornhole score keeper](page:score-keeper)."
         ]
       }
     ],
     "outro": [
       "**[Play the daily puzzle in your browser](https://haraltti.github.io/cornhole/play/?lang=en)**, no installation needed."
+    ]
+  },
+  "score-keeper": {
+    "title": "Cornhole score keeper – free online scoreboard | Cornhole Daily",
+    "description": "Free cornhole score keeper for two teams, in your browser or in the iPhone app. Handles cancellation scoring, shows whose turn it is, plays to 21, 15 or 11. No account.",
+    "heading": "Cornhole score keeper",
+    "updated": "2026-12-27",
+    "intro": [
+      "A free scoreboard for real cornhole in the backyard or at a tailgate. Enter where the bags ended up, and it does the math, keeps the score of both teams and shows who throws next. Nothing to install, no account."
+    ],
+    "cta": {
+      "text": "Open the score keeper",
+      "url": "https://haraltti.github.io/cornhole/play/counter?lang=en"
+    },
+    "sections": [
+      {
+        "h": "How to use it",
+        "ol": [
+          "Name the two teams and choose who throws first.",
+          "Choose the target: **21, 15 or 11** points.",
+          "Throw. The teams take turns bag by bag, and the screen shows whose bag is next.",
+          "When all 8 bags are thrown, enter how many bags each team has in the hole and on the board, and record the round.",
+          "A mistake? Undo the last round. When the game is over, a rematch starts with one tap."
+        ]
+      },
+      {
+        "h": "How cornhole scoring works",
+        "ul": [
+          "A bag in the hole: **3 points**",
+          "A bag on the board: **1 point**",
+          "A bag on the ground: **0 points**"
+        ],
+        "after": [
+          "Points are counted when all 8 bags of the round, four for each team, have been thrown. Count the bags where they lie at the end, including the ones the other team knocked in or off."
+        ]
+      },
+      {
+        "h": "Cancellation scoring",
+        "p": [
+          "In the official rules only the difference of a round counts, and it goes to the team that scored more. For example, blue has one bag in the hole and two on the board, 5 points. Red has one bag in the hole, 3 points. Blue gets **2 points** and red gets nothing. If both teams score the same, nobody gets points.",
+          "The score keeper does this for you. If you would rather count every point, turn cancellation scoring off."
+        ]
+      },
+      {
+        "h": "Who throws first?",
+        "p": [
+          "The team that scored in the last round throws first in the next one. After a round with no points the same team starts again. The score keeper remembers this too."
+        ]
+      },
+      {
+        "h": "When does the game end?",
+        "p": [
+          "Normally the first team to have 21 points or more at the end of a round wins. Many people play at home with a bust rule: you must hit exactly 21, and going over drops you back. You can choose either one."
+        ]
+      },
+      {
+        "h": "In the browser or as an app",
+        "p": [
+          "The score keeper is part of Cornhole Daily, which also has a new cornhole puzzle every day. In the browser it is free and has no ads. The [iPhone app](https://apps.apple.com/app/id6849230382) is free too, and it works without a connection. Your game is saved on your own device."
+        ]
+      }
+    ],
+    "outro": [
+      "Waiting for the others to show up? Try the [daily cornhole puzzle](page:home)."
     ]
   }
 }

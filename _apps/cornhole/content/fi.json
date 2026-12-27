@@ -18,17 +18,18 @@
     "appStore": "App Store",
     "googlePlay": "Google Play",
     "mascotAlt": "Bagsy, hymyilevä sininen cornhole-pussi, ja sen punainen kilpakumppani",
-    "navRules": "Näin pelaat"
+    "navRules": "Näin pelaat",
+    "navScoreKeeper": "Pistelaskuri"
   },
   "home": {
-    "title": "Cornhole Daily – päivän cornhole-pulma",
-    "description": "Heitä pusseja laudalle ja pääse tasan 21 pisteeseen. Uusi cornhole-pulma joka päivä, sama kaikille, ja par, jonka voit alittaa. Lisäksi pistelaskuri oikeisiin peleihin. Ei tiliä.",
+    "title": "Cornhole Daily – päivän pulma ja ilmainen pistelaskuri",
+    "description": "Heitä pusseja laudalle ja pääse tasan 21 pisteeseen: uusi cornhole-pulma joka päivä ja par, jonka voit alittaa. Lisäksi ilmainen cornhole-pistelaskuri oikeisiin peleihin. Ei tiliä.",
     "heading": "Cornhole Daily",
     "tagline": "Pääse tasan 21:een.",
     "intro": [
       "Cornhole Daily on cornhole-pulmapeli. Vedä alas, tähtää ja päästä irti: liuku laskeutuu lyhyeksi ja liukuu laudalla, kaari lentää korkealta ja pysähtyy lähes siihen, mihin laskeutuu. Pussi reiässä tuo 3 pistettä, laudalla 1, ja yli 21:n menevä heitto pudottaa takaisin 13:een.",
       "Joka päivä on yksi uusi pulma, sama kaikille pelaajille: punaiset estepussit vartioivat lautaa, ja sinulla on valmiiksi pisteitä. Pääse tasan 21:een ja yritä alittaa par, eli pussimäärä, jonka taitava pelaaja tarvitsee. Harjoitella voit niin paljon kuin haluat.",
-      "**Pelaatteko oikeaa cornholea?** Apissa on myös pistelaskuri kahdelle joukkueelle: se pitää pisteet kierros kierrokselta, näyttää kumman vuoro on heittää ja hoitaa kumoavan pistelaskun, tavoitteena 11, 15 tai 21.",
+      "**Pelaatteko oikeaa cornholea?** Apissa on myös pistelaskuri kahdelle joukkueelle: se pitää pisteet kierros kierrokselta, näyttää kumman vuoro on heittää ja hoitaa kumoavan pistelaskun, tavoitteena 11, 15 tai 21. Tutustu [cornhole-pistelaskuriin](page:score-keeper), joka toimii myös selaimessa.",
       "**[Pelaa päivän pulma selaimessa](https://haraltti.github.io/cornhole/play/?lang=fi)**, ei asennusta.",
       "Uusi pelaaja? Lue [näin pelaat](page:rules)."
     ],
@@ -328,12 +329,76 @@
       {
         "h": "Pistelaskuri",
         "p": [
-          "Pelaatteko oikeaa cornholea pihalla? Avaa **Pistelaskuri**, nimeä joukkueet ja valitse, kumpi heittää ensin. Joukkueet heittävät vuorotellen pussi kerrallaan, ja laskuri näyttää, kenen pussi on seuraavana. Kun kaikki 8 pussia on heitetty, merkitse, mihin kunkin joukkueen pussit jäivät: reiässä 3, laudalla 1, myös toisen joukkueen reikään tai laudalta tönäisemät. Kumoavassa pistelaskussa vain kierroksen erotus lasketaan. Pelatkaa 21:een, 15:een tai 11:een, ja valitse, putoaako yli menevä takaisin."
+          "Pelaatteko oikeaa cornholea pihalla? Avaa **Pistelaskuri**, nimeä joukkueet ja valitse, kumpi heittää ensin. Joukkueet heittävät vuorotellen pussi kerrallaan, ja laskuri näyttää, kenen pussi on seuraavana. Kun kaikki 8 pussia on heitetty, merkitse, mihin kunkin joukkueen pussit jäivät: reiässä 3, laudalla 1, myös toisen joukkueen reikään tai laudalta tönäisemät. Kumoavassa pistelaskussa vain kierroksen erotus lasketaan. Pelatkaa 21:een, 15:een tai 11:een, ja valitse, putoaako yli menevä takaisin. Lisää laskurista: [cornhole-pistelaskuri](page:score-keeper)."
         ]
       }
     ],
     "outro": [
       "**[Pelaa päivän pulma selaimessa](https://haraltti.github.io/cornhole/play/?lang=fi)**, ei asennusta."
+    ]
+  },
+  "score-keeper": {
+    "title": "Cornhole-pistelaskuri – ilmainen, toimii selaimessa | Cornhole Daily",
+    "description": "Ilmainen cornhole-pistelaskuri kahdelle joukkueelle selaimessa tai iPhone-sovelluksessa. Kumoava pistelasku, heittovuorot ja peli 21:een, 15:een tai 11:een. Ei tiliä.",
+    "heading": "Cornhole-pistelaskuri",
+    "updated": "2026-12-27",
+    "intro": [
+      "Ilmainen pistelaskuri oikeaan cornholeen pihalla tai mökillä. Merkitse, mihin pussit jäivät, niin laskuri laskee pisteet, pitää kirjaa molemmista joukkueista ja näyttää, kuka heittää seuraavaksi. Ei asennusta, ei tiliä."
+    ],
+    "cta": {
+      "text": "Avaa pistelaskuri",
+      "url": "https://haraltti.github.io/cornhole/play/counter?lang=fi"
+    },
+    "sections": [
+      {
+        "h": "Näin käytät laskuria",
+        "ol": [
+          "Nimeä joukkueet ja valitse, kumpi heittää ensin.",
+          "Valitse tavoite: **21, 15 tai 11** pistettä.",
+          "Heittäkää. Joukkueet heittävät vuorotellen pussi kerrallaan, ja näyttö kertoo, kenen pussi on seuraavana.",
+          "Kun kaikki 8 pussia on heitetty, merkitse, montako pussia kummallakin joukkueella on reiässä ja laudalla, ja kirjaa kierros.",
+          "Tuliko virhe? Kumoa viimeinen kierros. Pelin päätyttyä uusintaottelu alkaa yhdellä napautuksella."
+        ]
+      },
+      {
+        "h": "Näin cornholen pisteet lasketaan",
+        "ul": [
+          "Pussi reiässä: **3 pistettä**",
+          "Pussi laudalla: **1 piste**",
+          "Pussi maassa: **0 pistettä**"
+        ],
+        "after": [
+          "Pisteet lasketaan, kun kierroksen kaikki 8 pussia, neljä kummaltakin joukkueelta, on heitetty. Pussit lasketaan siitä, missä ne lopuksi ovat, myös toisen joukkueen reikään tai laudalta tönäisemät."
+        ]
+      },
+      {
+        "h": "Kumoava pistelasku",
+        "p": [
+          "Virallisissa säännöissä kierroksesta lasketaan vain erotus, ja sen saa enemmän pisteitä tehnyt joukkue. Esimerkki: sinisillä on yksi pussi reiässä ja kaksi laudalla eli 5 pistettä. Punaisilla on yksi pussi reiässä eli 3 pistettä. Siniset saavat **2 pistettä** ja punaiset eivät mitään. Jos joukkueet saavat yhtä paljon, kukaan ei saa pisteitä.",
+          "Laskuri hoitaa tämän puolestasi. Jos haluatte laskea kaikki pisteet, ota kumoava pistelasku pois päältä."
+        ]
+      },
+      {
+        "h": "Kumpi heittää ensin?",
+        "p": [
+          "Edellisellä kierroksella pisteitä saanut joukkue aloittaa seuraavan. Pisteettömän kierroksen jälkeen sama joukkue aloittaa uudelleen. Laskuri muistaa tämänkin."
+        ]
+      },
+      {
+        "h": "Milloin peli päättyy?",
+        "p": [
+          "Tavallisesti voittaa joukkue, jolla on kierroksen päättyessä ensimmäisenä vähintään 21 pistettä. Moni pelaa kotona niin, että on osuttava tasan 21:een ja yli menevä putoaa takaisin. Voit valita kumman tahansa."
+        ]
+      },
+      {
+        "h": "Selaimessa tai sovelluksena",
+        "p": [
+          "Laskuri on osa Cornhole Dailya, jossa on myös uusi cornhole-pulma joka päivä. Selaimessa se on ilmainen eikä siinä ole mainoksia. Myös [iPhone-sovellus](https://apps.apple.com/app/id6849230382) on ilmainen, ja se toimii ilman verkkoyhteyttä. Peli tallentuu omalle laitteellesi."
+        ]
+      }
+    ],
+    "outro": [
+      "Odotatteko vielä muita pelaajia? Kokeile [päivän cornhole-pulmaa](page:home)."
     ]
   }
 }

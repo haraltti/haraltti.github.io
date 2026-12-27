@@ -18,17 +18,18 @@
     "appStore": "App Store",
     "googlePlay": "Google Play",
     "mascotAlt": "Bagsy, un sac de cornhole bleu souriant, à côté de son rival rouge",
-    "navRules": "Comment jouer"
+    "navRules": "Comment jouer",
+    "navScoreKeeper": "Compteur de points"
   },
   "home": {
-    "title": "Cornhole Daily : un défi de cornhole par jour",
-    "description": "Lance tes sacs sur la planche et atteins 21 pile. Un nouveau défi de cornhole chaque jour, le même pour tous, avec un par à battre. Et un compteur de points pour les vraies parties. Sans compte.",
+    "title": "Cornhole Daily : défi du jour et compteur de points",
+    "description": "Lance tes sacs et atteins 21 pile : un nouveau défi de cornhole chaque jour, avec un par à battre. Et un compteur de points de cornhole gratuit pour les vraies parties. Sans compte.",
     "heading": "Cornhole Daily",
     "tagline": "Atteins 21 pile.",
     "intro": [
       "Cornhole Daily est un jeu de réflexion autour du cornhole. Tire vers le bas, vise et relâche : un lancer glissé atterrit court et glisse sur la planche, un lob vole haut et s’arrête presque là où il atterrit. Un sac dans le trou vaut 3 points, un sac sur la planche 1 point, et dépasser 21 te ramène à 13.",
       "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : des sacs rouges font obstacle sur la planche, et tu pars avec quelques points. Atteins 21 pile et essaie de battre le par, le nombre de sacs dont un bon joueur a besoin. Ensuite, entraîne-toi autant que tu veux.",
-      "**Tu joues au vrai cornhole ?** L’appli a aussi un compteur de points pour deux équipes : il tient le score manche par manche, montre à qui c’est le tour de lancer et gère les points annulés, avec un objectif de 11, 15 ou 21.",
+      "**Tu joues au vrai cornhole ?** L’appli a aussi un compteur de points pour deux équipes : il tient le score manche par manche, montre à qui c’est le tour de lancer et gère les points annulés, avec un objectif de 11, 15 ou 21. Découvre le [compteur de points de cornhole](page:score-keeper), qui marche aussi dans ton navigateur.",
       "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/cornhole/play/?lang=fr)**, sans installation.",
       "Nouveau dans le jeu ? Lis [comment jouer](page:rules)."
     ],
@@ -328,12 +329,76 @@
       {
         "h": "Compteur de points",
         "p": [
-          "Tu joues au vrai cornhole dans le jardin ? Ouvre le **Compteur**, nomme les deux équipes et choisis qui lance en premier. Les équipes lancent à tour de rôle, sac par sac, et le compteur montre à qui est le prochain sac. Quand les 8 sacs sont lancés, indique où les sacs de chaque équipe ont fini : 3 pour un sac dans le trou, 1 sur la planche, y compris les sacs que l’autre équipe a poussés dedans ou dehors. Avec les points annulés, seule la différence de la manche compte. Jouez en 21, 15 ou 11, et choisis si dépasser fait redescendre."
+          "Tu joues au vrai cornhole dans le jardin ? Ouvre le **Compteur**, nomme les deux équipes et choisis qui lance en premier. Les équipes lancent à tour de rôle, sac par sac, et le compteur montre à qui est le prochain sac. Quand les 8 sacs sont lancés, indique où les sacs de chaque équipe ont fini : 3 pour un sac dans le trou, 1 sur la planche, y compris les sacs que l’autre équipe a poussés dedans ou dehors. Avec les points annulés, seule la différence de la manche compte. Jouez en 21, 15 ou 11, et choisis si dépasser fait redescendre. En savoir plus : [compteur de points de cornhole](page:score-keeper)."
         ]
       }
     ],
     "outro": [
       "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/cornhole/play/?lang=fr)**, sans installation."
+    ]
+  },
+  "score-keeper": {
+    "title": "Compteur de points de cornhole gratuit en ligne | Cornhole Daily",
+    "description": "Compteur de points de cornhole gratuit pour deux équipes, dans ton navigateur ou sur iPhone. Points annulés, tour de lancer, parties en 21, 15 ou 11. Sans compte.",
+    "heading": "Compteur de points de cornhole",
+    "updated": "2026-12-27",
+    "intro": [
+      "Un tableau de score gratuit pour le vrai cornhole, dans le jardin ou entre amis. Indique où les sacs ont fini : il fait le calcul, tient le score des deux équipes et montre qui lance ensuite. Rien à installer, sans compte."
+    ],
+    "cta": {
+      "text": "Ouvrir le compteur",
+      "url": "https://haraltti.github.io/cornhole/play/counter?lang=fr"
+    },
+    "sections": [
+      {
+        "h": "Comment l’utiliser",
+        "ol": [
+          "Nomme les deux équipes et choisis qui lance en premier.",
+          "Choisis l’objectif : **21, 15 ou 11** points.",
+          "Lancez. Les équipes jouent à tour de rôle, sac par sac, et l’écran montre à qui est le prochain sac.",
+          "Quand les 8 sacs sont lancés, indique combien de sacs chaque équipe a dans le trou et sur la planche, puis valide la manche.",
+          "Une erreur ? Annule la dernière manche. À la fin de la partie, la revanche se lance d’un seul geste."
+        ]
+      },
+      {
+        "h": "Comment compter les points au cornhole",
+        "ul": [
+          "Un sac dans le trou : **3 points**",
+          "Un sac sur la planche : **1 point**",
+          "Un sac par terre : **0 point**"
+        ],
+        "after": [
+          "On compte les points quand les 8 sacs de la manche, quatre par équipe, sont lancés. Les sacs comptent là où ils se trouvent à la fin, y compris ceux que l’autre équipe a poussés dans le trou ou hors de la planche."
+        ]
+      },
+      {
+        "h": "Les points annulés",
+        "p": [
+          "Dans les règles officielles, seule la différence de la manche compte, pour l’équipe qui a marqué le plus. Exemple : les bleus ont un sac dans le trou et deux sur la planche, soit 5 points. Les rouges ont un sac dans le trou, soit 3 points. Les bleus gagnent **2 points** et les rouges rien. En cas d’égalité, personne ne marque.",
+          "Le compteur s’en charge pour toi. Si vous préférez compter tous les points, désactive les points annulés."
+        ]
+      },
+      {
+        "h": "Qui lance en premier ?",
+        "p": [
+          "L’équipe qui a marqué à la dernière manche commence la suivante. Après une manche sans point, la même équipe recommence. Le compteur s’en souvient aussi."
+        ]
+      },
+      {
+        "h": "Quand la partie se termine-t-elle ?",
+        "p": [
+          "Normalement, la première équipe qui a au moins 21 points à la fin d’une manche gagne. À la maison, beaucoup jouent autrement : il faut tomber sur 21 pile, et dépasser fait redescendre. Tu peux choisir l’une ou l’autre règle."
+        ]
+      },
+      {
+        "h": "Dans le navigateur ou en appli",
+        "p": [
+          "Le compteur fait partie de Cornhole Daily, qui propose aussi un nouveau défi de cornhole chaque jour. Dans le navigateur, il est gratuit et sans pub. L’[appli iPhone](https://apps.apple.com/app/id6849230382) est gratuite aussi et marche sans connexion. Ta partie est enregistrée sur ton appareil."
+        ]
+      }
+    ],
+    "outro": [
+      "Tu attends encore les autres joueurs ? Essaie le [défi de cornhole du jour](page:home)."
     ]
   }
 }

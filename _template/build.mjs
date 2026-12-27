@@ -19,6 +19,7 @@ const PAGES = [
   // Optional guides: built only for an app whose every content file has that key (and its
   // "ui.nav…" label). Guides without nav: true are linked from the footer and from other pages.
   { id: 'rules', path: 'rules/', optional: true, nav: true },
+  { id: 'score-keeper', path: 'score-keeper/', optional: true, nav: true },
   { id: 'scoring', path: 'scoring/', optional: true },
   { id: 'faq', path: 'faq/', optional: true },
   { id: 'tips', path: 'tips/', optional: true },
@@ -29,7 +30,7 @@ const PAGE_IDS = PAGES.map((p) => p.id).join('|');
 /** The pages an app has: an optional page only when all its languages have one. */
 const pagesFor = (langs) => PAGES.filter((p) => !p.optional || Object.values(langs).every((l) => l[p.id]));
 const navLabel = (ui, id) =>
-  ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules, scoring: ui.navScoring, faq: ui.navFaq, tips: ui.navTips, app: ui.navApp })[id];
+  ({ home: ui.navHome, privacy: ui.navPrivacy, support: ui.navSupport, rules: ui.navRules, 'score-keeper': ui.navScoreKeeper, scoring: ui.navScoring, faq: ui.navFaq, tips: ui.navTips, app: ui.navApp })[id];
 /** The pages in the header: the fixed ones and the guides marked nav: true. */
 const inNav = (p) => !p.optional || p.nav;
 
@@ -287,7 +288,8 @@ function docMain(ctx, page) {
   return `<div class="wrap doc">
       <h1>${escapeHtml(d.heading)}</h1>
       ${meta}
-      ${paragraphs(d.intro, ctx)}
+      ${paragraphs(d.intro, ctx)}${d.cta ? `
+      <p class="badges"><a class="badge live" href="${d.cta.url}"><span class="big">${escapeHtml(d.cta.text)}</span></a></p>` : ''}
       ${body}
       ${d.outro ? `<section>${paragraphs(d.outro, ctx)}</section>` : ''}
     </div>`;
@@ -373,7 +375,7 @@ function structuredData(ctx, page, meta) {
             applicationCategory: app.category,
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
           }
-        : { '@type': 'Game', name: 'Mölkky' },
+        : { '@type': 'Game', name: app.gameName ?? 'Mölkky' },
       author: PUBLISHER,
       publisher: PUBLISHER,
     };

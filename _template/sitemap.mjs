@@ -20,19 +20,22 @@ for (const slug of fs.readdirSync(path.join(root, '_apps'))) {
     const base = code === app.defaultLanguage ? `${SITE}/${slug}/` : `${SITE}/${slug}/${code}/`;
     for (const p of PAGES) urls.push(base + p);
     // The optional guides (rules, scoring, FAQ, tips), where the app has them
-    for (const guide of ['rules', 'scoring', 'faq', 'tips', 'app']) {
+    for (const guide of ['rules', 'score-keeper', 'scoring', 'faq', 'tips', 'app']) {
       if (fs.existsSync(path.join(root, base.slice(SITE.length + 1), guide, 'index.html'))) urls.push(base + guide + '/');
     }
   }
 }
 
-// The web game: its own page and the language pages that shared results link to.
-const play = path.join(root, 'molkkygame', 'play');
-if (fs.existsSync(path.join(play, 'index.html'))) {
-  urls.push(`${SITE}/molkkygame/play/`);
+// The web games: their own page, the language pages that shared results link to, and Cornhole's
+// score counter, which is a page of its own.
+for (const slug of ['molkkygame', 'cornhole']) {
+  const play = path.join(root, slug, 'play');
+  if (!fs.existsSync(path.join(play, 'index.html'))) continue;
+  urls.push(`${SITE}/${slug}/play/`);
+  if (fs.existsSync(path.join(play, 'counter.html'))) urls.push(`${SITE}/${slug}/play/counter`);
   for (const e of fs.readdirSync(play, { withFileTypes: true })) {
     if (e.isDirectory() && fs.existsSync(path.join(play, e.name, 'index.html')) && !e.name.startsWith('_') && e.name !== 'assets') {
-      urls.push(`${SITE}/molkkygame/play/${e.name}/`);
+      urls.push(`${SITE}/${slug}/play/${e.name}/`);
     }
   }
 }

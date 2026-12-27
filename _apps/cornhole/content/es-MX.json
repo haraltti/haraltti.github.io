@@ -18,17 +18,18 @@
     "appStore": "App Store",
     "googlePlay": "Google Play",
     "mascotAlt": "Bagsy, una bolsa de cornhole azul y sonriente, junto a su rival rojo",
-    "navRules": "Cómo jugar"
+    "navRules": "Cómo jugar",
+    "navScoreKeeper": "Marcador"
   },
   "home": {
-    "title": "Cornhole Daily: un reto diario de cornhole",
-    "description": "Lanza bolsas a la tabla y llega a 21 exactos. Un reto de cornhole nuevo cada día, el mismo para todos, con un par que superar. Además, un marcador para juegos de verdad. Sin cuenta.",
+    "title": "Cornhole Daily: reto diario y marcador gratis",
+    "description": "Lanza bolsas y llega a 21 exactos: un reto de cornhole nuevo cada día, con un par que superar. Además, un marcador de cornhole gratis para juegos de verdad. Sin cuenta.",
     "heading": "Cornhole Daily",
     "tagline": "Llega a 21 exactos.",
     "intro": [
       "Cornhole Daily es un juego de retos de cornhole. Arrastra hacia abajo, apunta y suelta: el tiro rasante cae corto y se desliza por la tabla, y el globo vuela alto y se detiene casi donde cae. Una bolsa en el hoyo vale 3, una en la tabla 1, y si te pasas de 21 regresas a 13.",
       "Cada día hay un reto nuevo, el mismo para todos: las bolsas rojas te estorban en la tabla y empiezas con algunos puntos. Llega a 21 exactos e intenta superar el par, la cantidad de bolsas que necesita un buen jugador. Después practica todo lo que quieras.",
-      "**¿Juegas cornhole de verdad?** La app también tiene un marcador para dos equipos: lleva el puntaje ronda por ronda, muestra a quién le toca lanzar y aplica los puntos cancelados, con meta de 11, 15 o 21.",
+      "**¿Juegas cornhole de verdad?** La app también tiene un marcador para dos equipos: lleva el puntaje ronda por ronda, muestra a quién le toca lanzar y aplica los puntos cancelados, con meta de 11, 15 o 21. Conoce el [marcador de cornhole](page:score-keeper), que también funciona en tu navegador.",
       "**[Juega el reto del día en tu navegador](https://haraltti.github.io/cornhole/play/?lang=es-MX)**, sin instalar nada.",
       "¿Eres nuevo? Lee [cómo jugar](page:rules)."
     ],
@@ -328,12 +329,76 @@
       {
         "h": "Marcador",
         "p": [
-          "¿Juegas cornhole de verdad en el patio? Abre el **Marcador**, ponles nombre a los dos equipos y elige quién lanza primero. Los equipos se turnan bolsa por bolsa, y el marcador muestra de quién es la siguiente bolsa. Cuando se hayan lanzado las 8 bolsas, anota dónde quedaron las bolsas de cada equipo: 3 por una bolsa en el hoyo y 1 en la tabla, también las que el otro equipo metió o sacó. Con puntos cancelados solo cuenta la diferencia de la ronda. Jueguen a 21, 15 u 11, y elige si pasarse te regresa."
+          "¿Juegas cornhole de verdad en el patio? Abre el **Marcador**, ponles nombre a los dos equipos y elige quién lanza primero. Los equipos se turnan bolsa por bolsa, y el marcador muestra de quién es la siguiente bolsa. Cuando se hayan lanzado las 8 bolsas, anota dónde quedaron las bolsas de cada equipo: 3 por una bolsa en el hoyo y 1 en la tabla, también las que el otro equipo metió o sacó. Con puntos cancelados solo cuenta la diferencia de la ronda. Jueguen a 21, 15 u 11, y elige si pasarse te regresa. Más información: [marcador de cornhole](page:score-keeper)."
         ]
       }
     ],
     "outro": [
       "**[Juega el reto del día en tu navegador](https://haraltti.github.io/cornhole/play/?lang=es-MX)**, sin instalar nada."
+    ]
+  },
+  "score-keeper": {
+    "title": "Marcador de cornhole gratis en línea | Cornhole Daily",
+    "description": "Marcador de cornhole gratis para dos equipos, en tu navegador o en iPhone. Puntos cancelados, a quién le toca lanzar y juegos a 21, 15 u 11. Sin cuenta.",
+    "heading": "Marcador de cornhole",
+    "updated": "2026-12-27",
+    "intro": [
+      "Un marcador gratis para jugar cornhole de verdad en el patio o en una carne asada. Anota dónde quedaron las bolsas: él hace las cuentas, lleva los puntos de los dos equipos y muestra quién lanza después. Sin instalar nada y sin cuenta."
+    ],
+    "cta": {
+      "text": "Abrir el marcador",
+      "url": "https://haraltti.github.io/cornhole/play/counter?lang=es-MX"
+    },
+    "sections": [
+      {
+        "h": "Cómo usarlo",
+        "ol": [
+          "Ponles nombre a los dos equipos y elige quién lanza primero.",
+          "Elige la meta: **21, 15 u 11** puntos.",
+          "Lancen. Los equipos se turnan bolsa por bolsa, y la pantalla muestra de quién es la siguiente.",
+          "Cuando se hayan lanzado las 8 bolsas, anota cuántas tiene cada equipo en el hoyo y en la tabla, y registra la entrada.",
+          "¿Te equivocaste? Deshaz la última entrada. Al terminar, la revancha empieza con un toque."
+        ]
+      },
+      {
+        "h": "Cómo se cuentan los puntos en cornhole",
+        "ul": [
+          "Una bolsa en el hoyo: **3 puntos**",
+          "Una bolsa en la tabla: **1 punto**",
+          "Una bolsa en el suelo: **0 puntos**"
+        ],
+        "after": [
+          "Los puntos se cuentan cuando ya se lanzaron las 8 bolsas de la entrada, cuatro por equipo. Cada bolsa cuenta donde quedó al final, también las que el otro equipo metió al hoyo o tiró de la tabla."
+        ]
+      },
+      {
+        "h": "Puntos cancelados",
+        "p": [
+          "En las reglas oficiales solo cuenta la diferencia de la entrada, para el equipo que anotó más. Por ejemplo, los azules tienen una bolsa en el hoyo y dos en la tabla: 5 puntos. Los rojos tienen una bolsa en el hoyo: 3 puntos. Los azules suman **2 puntos** y los rojos nada. Si empatan, nadie suma.",
+          "El marcador lo hace por ti. Si prefieren contar todos los puntos, desactiva los puntos cancelados."
+        ]
+      },
+      {
+        "h": "¿Quién lanza primero?",
+        "p": [
+          "El equipo que anotó en la última entrada empieza la siguiente. Después de una entrada sin puntos, vuelve a empezar el mismo equipo. El marcador también lo recuerda."
+        ]
+      },
+      {
+        "h": "¿Cuándo termina el juego?",
+        "p": [
+          "Normalmente gana el primer equipo que tenga 21 puntos o más al final de una entrada. En casa muchos juegan con otra regla: hay que llegar a 21 exactos, y pasarse te regresa. Puedes elegir cualquiera de las dos."
+        ]
+      },
+      {
+        "h": "En el navegador o como app",
+        "p": [
+          "El marcador es parte de Cornhole Daily, que también tiene un reto de cornhole nuevo cada día. En el navegador es gratis y sin anuncios. La [app para iPhone](https://apps.apple.com/app/id6849230382) también es gratis y funciona sin conexión. Tu juego se guarda en tu propio dispositivo."
+        ]
+      }
+    ],
+    "outro": [
+      "¿Todavía esperas a los demás? Prueba el [reto de cornhole del día](page:home)."
     ]
   }
 }
