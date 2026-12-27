@@ -22,14 +22,14 @@
     "navTips": "Tips"
   },
   "home": {
-    "title": "Fifty – Mölkky Game with a daily puzzle",
-    "description": "Throw the stick, knock down the pins and land on exactly 50. A new puzzle every day, the same for everyone. No account, works offline.",
+    "title": "Mölkky Game – play free online or in the app | Fifty",
+    "description": "Play a Mölkky game free in your browser or in the app for iPhone and Android. Knock down the pins and land on exactly 50: a new puzzle every day. No account.",
     "heading": "Fifty – Mölkky Game",
     "tagline": "Land on exactly 50.",
     "intro": [
       "Fifty is a throwing game with the rules of Mölkky. Drag, aim and release: the stick slides into the pins, or flies over the front ones with a lob. One pin scores its number, several score their count, and going over 50 drops you back to 25.",
       "Every day brings one new puzzle, the same for every player: reach exactly 50 in as few throws as you can. Then practise as much as you like, or play a full game from the starting formation, alone or with 2–4 players on one phone.",
-      "**[Play the daily puzzle in your browser](https://haraltti.github.io/molkkygame/play/?lang=en)**, no installation needed.",
+      "**[Play the Mölkky game free online](https://haraltti.github.io/molkkygame/play/?lang=en)** in your browser, no installation needed, or download the free app for iPhone or Android. The app also works offline.",
       "New to the game? Read [how to play](page:rules) and the [tips for the daily puzzle](page:tips)."
     ],
     "storesNote": "Free on the App Store and Google Play.",

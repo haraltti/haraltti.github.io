@@ -22,14 +22,14 @@
     "navTips": "Astuces"
   },
   "home": {
-    "title": "Fifty – Mölkky jeu : un défi par jour",
-    "description": "Lancez le mölkky, faites tomber les quilles et arrivez à 50 pile. Un nouveau défi chaque jour, le même pour tous. Sans compte, fonctionne hors connexion.",
+    "title": "Jeu de mölkky en ligne et sur mobile, gratuit | Fifty",
+    "description": "Joue au mölkky gratuitement en ligne ou dans l’application pour iPhone et Android. Fais tomber les quilles et arrive à 50 pile : un nouveau défi chaque jour. Sans compte.",
     "heading": "Fifty – Mölkky jeu",
     "tagline": "Arrivez à 50 pile.",
     "intro": [
       "Fifty est un jeu de lancer aux règles du mölkky. Tirez, visez et relâchez : le mölkky glisse vers les quilles, ou passe au-dessus des premières avec un lob. Une quille rapporte son numéro, plusieurs rapportent leur nombre, et dépasser 50 vous ramène à 25.",
       "Chaque jour apporte un nouveau défi, le même pour tous les joueurs : atteindre exactement 50 en aussi peu de lancers que possible. Ensuite, entraînez-vous autant que vous voulez, ou jouez une partie complète depuis la disposition de départ, seul ou à 2 à 4 joueurs sur un même téléphone.",
-      "**[Joue au défi du jour dans ton navigateur](https://haraltti.github.io/molkkygame/play/fr/)**, sans installation.",
+      "**[Joue au jeu de mölkky gratuitement en ligne](https://haraltti.github.io/molkkygame/play/fr/)** dans ton navigateur, sans installation, ou télécharge l’application gratuite pour iPhone ou Android. L’application fonctionne aussi hors connexion.",
       "Nouveau dans le jeu ? Lis [comment jouer](page:rules) et les [astuces pour le défi du jour](page:tips)."
     ],
     "storesNote": "Gratuite sur l’App Store et Google Play.",

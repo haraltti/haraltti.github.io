@@ -22,14 +22,14 @@
     "navTips": "Consejos"
   },
   "home": {
-    "title": "Fifty – Mölkky juego: un reto diario",
-    "description": "Lanza el palo, tira los bolos y llega a 50 exactos. Un reto nuevo cada día, el mismo para todos. Sin cuenta, funciona sin conexión.",
+    "title": "Juego de mölkky en línea y para celular, gratis | Fifty",
+    "description": "Juega mölkky gratis en línea o en la app para iPhone y Android. Tira los bolos y llega a 50 exactos: un reto nuevo cada día. Sin cuenta.",
     "heading": "Fifty – Mölkky juego",
     "tagline": "Llega a 50 exactos.",
     "intro": [
       "Fifty es un juego de tiro con las reglas del mölkky. Arrastra, apunta y suelta: el palo se desliza hacia los bolos, o pasa por encima de los de adelante con un globo. Un bolo vale su número, varios valen su cantidad, y pasarte de 50 te regresa a 25.",
       "Cada día hay un reto nuevo, el mismo para todos: llega a exactamente 50 en la menor cantidad de tiros. Después practica todo lo que quieras, o juega un juego completo desde la formación de salida, solo o entre 2 y 4 jugadores en el mismo celular.",
-      "**[Juega el reto del día en tu navegador](https://haraltti.github.io/molkkygame/play/es-MX/)**, sin instalar nada.",
+      "**[Juega mölkky gratis en línea](https://haraltti.github.io/molkkygame/play/es-MX/)** en tu navegador, sin instalar nada, o descarga la app gratis para iPhone o Android. La app también funciona sin conexión.",
       "¿Eres nuevo? Lee [cómo jugar](page:rules) y los [consejos para el reto del día](page:tips)."
     ],
     "storesNote": "Gratis en la App Store y Google Play.",
