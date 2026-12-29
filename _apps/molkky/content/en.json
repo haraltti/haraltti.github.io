@@ -28,7 +28,7 @@
     "description": "Mölkky score keeper: tap the fallen pins and the app counts the points and applies the rules. Game history and player stats, no account, works offline.",
     "heading": "Fifty – Mölkky Score Keeper",
     "tagline": "Tap the pins, we count the points.",
-    "lead": "A free score keeper for real Mölkky: tap the pins that fell, and the app counts the points and follows the rules.",
+    "lead": "A free score keeper for the real Mölkky game: tap the pins that fell, and the app counts the points and follows the rules.",
     "shotsTitle": "Pictures from the app",
     "shots": [
       "Tap the pins. We count.",
@@ -38,8 +38,8 @@
     ],
     "aboutTitle": "About the app",
     "intro": [
-      "Fifty is a score keeper for Mölkky, the Finnish lawn game. Tap the pins that fell and the app does the rest: it adds the points, drops you back to 25 when you go over 50, knocks out a player after three misses in a row and tells you who is next.",
-      "Play on your own or in teams, with the official rules or your own house rules. It is made for the garden: big buttons, readable in bright sunshine and easy to use with one hand. Finished games stay in the game history, and every player builds up their own stats."
+      "Fifty is a versatile, easy-to-use score keeper for Mölkky, the Finnish lawn game. Tap the pins that fell and the app does the rest: it adds the points, drops you back to 25 when you go over 50, knocks out a player after three misses in a row and tells you who is next.",
+      "Play as individuals or in teams, with the official rules or your own house rules. It is made for the garden: big buttons, readable in bright sunshine and easy to use with one hand. Finished games stay in the game history, and every player builds up their own stats."
     ],
     "storesNote": "Free on the App Store and Google Play.",
     "featuresTitle": "What you get",
@@ -51,6 +51,10 @@
       {
         "title": "Players in seconds",
         "text": "Type a name and the player is in, with their own colour. Players are saved, so next time you pick them with one tap. Shuffle the throwing order or drag it the way you want. You can also add or remove a player during a game."
+      },
+      {
+        "title": "Team games",
+        "text": "Make 2–6 teams and pick the players by name, or let the app draw the teams. You always see who throws next in each team. The team shares its points, but every throw counts in the thrower’s own stats. Players can join or leave a team during the game."
       },
       {
         "title": "Rules done for you",
@@ -248,9 +252,17 @@
         ]
       },
       {
+        "q": "Can I play team games with Fifty?",
+        "a": [
+          "Yes. Choose **Teams** on the Players screen, select the players and tap a number to put each player in that team. You can have 2–6 teams, draw them at random and give them names.",
+          "The players of a team take turns, and the app shows who throws next. The team shares its points and misses, but every throw counts in the thrower’s own stats."
+        ]
+      },
+      {
         "q": "Can I add or remove a player during a game?",
         "a": [
-          "Yes. Tap the player icon in the top right corner of the game screen. A new player throws last and starts from zero. A removed player is skipped from then on, and **Undo** brings them back with their points. At least two players must keep throwing."
+          "Yes. Tap the player icon in the top right corner of the game screen. A new player throws last and starts from zero. A removed player is skipped from then on, and **Undo** brings them back with their points. At least two players must keep throwing.",
+          "In a team game you choose the team the new player joins, and they throw last in that team. Tap a player’s name to take them out of a team; the team keeps its points. At least one player must stay in each team."
         ]
       },
       {
@@ -578,7 +590,7 @@
     "description": "Free Mölkky score keeper app for iPhone and Android. Tap the fallen pins: it counts the points, applies the rules and shows whose turn it is.",
     "heading": "Mölkky score keeper app",
     "intro": [
-      "You can keep Mölkky scores on paper, but a phone does it faster and without adding mistakes. Fifty is an app made for keeping score in Mölkky, for iPhone and Android: tap the pins that fell, and it counts the points, applies the rules and shows whose turn it is.",
+      "You can keep Mölkky scores on paper, but a phone does it faster and without adding mistakes. Fifty is a versatile app made for keeping score in Mölkky, for iPhone and Android: tap the pins that fell, and it counts the points, applies the rules and shows whose turn it is.",
       "The app is free and shows ads. No account is needed. Languages: English, Finnish, French, Spanish and Japanese."
     ],
     "sections": [
@@ -596,6 +608,7 @@
           "**History and stats:** finished games are saved, and every player builds up their own stats.",
           "**Play on and podium:** after the winner, the others can play for 2nd and 3rd place, and the game ends with a podium.",
           "**Matches:** best of three or five. The app keeps the set score and counts match wins.",
+          "**Team games:** 2–6 teams with shared points, and the app shows who throws next in each team.",
           "**Players mid-game:** add or remove a player during a game, and undo brings a removed player back.",
           "**Sharing:** the final result can be shared as a picture.",
           "**Voice announcements:** the phone says the points and who throws next."
@@ -615,9 +628,21 @@
         ]
       },
       {
-        "h": "Teams and house rules",
+        "h": "Team games",
         "p": [
-          "In a team game the players of a team take turns, and the team shares its points and misses. Teams can be drawn at random and named.",
+          "Fifty has a real team mode, where you add the players of each team by name:"
+        ],
+        "ul": [
+          "You can have 2–6 teams. Put the players in teams yourself or draw them at random, and give the teams names.",
+          "The players of a team take turns, and the app shows who throws next.",
+          "The team shares its points and misses.",
+          "Every throw counts in the thrower’s own stats.",
+          "Players can join or leave a team during the game."
+        ]
+      },
+      {
+        "h": "House rules",
+        "p": [
           "If your group plays its own way, you can change the target score, the score a player drops to after going over, the miss limit and what happens when it is reached: the player is out, or the score goes to zero, is halved or loses 15 points. There is also catching up: a throw that lands exactly on another player’s score sends that player down to 0 or 25. You can also choose the starting order and the order for rematches."
         ]
       },

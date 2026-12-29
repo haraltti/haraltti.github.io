@@ -28,7 +28,7 @@
     "description": "Fifty laskee mölkyn pisteet: napauta kaatuneet keilat, niin appi laskee pisteet ja noudattaa sääntöjä. Pelihistoria ja tilastot, toimii ilman verkkoa.",
     "heading": "Fifty – Mölkky-pistelaskuri",
     "tagline": "Napauta keilat, me lasketaan pisteet.",
-    "lead": "Ilmainen pistelaskuri oikeaan mölkkyyn: napauta kaatuneet keilat, niin sovellus laskee pisteet ja hoitaa säännöt.",
+    "lead": "Ilmainen pistelaskuri oikeaan mölkkypeliin: napauta kaatuneet keilat, niin sovellus laskee pisteet ja hoitaa säännöt.",
     "shotsTitle": "Kuvia sovelluksesta",
     "shots": [
       "Napauta keilat. Me laskemme.",
@@ -38,8 +38,8 @@
     ],
     "aboutTitle": "Tietoa sovelluksesta",
     "intro": [
-      "Fifty on mölkyn pistelaskuri. Napautat kaatuneet keilat, ja appi hoitaa loput: se laskee pisteet, pudottaa pisteesi 25:een, kun menet yli 50:n, pudottaa pelaajan pelistä kolmen ohiheiton jälkeen ja kertoo, kenen vuoro on.",
-      "Pelaa yksin tai joukkueissa, virallisilla säännöillä tai omilla talon säännöillä. Appi on tehty pihalle: isot painikkeet, luettavissa kirkkaassa auringossa ja helppo käyttää yhdellä kädellä. Pelatut pelit jäävät pelihistoriaan, ja jokaiselle pelaajalle kertyy omat tilastot."
+      "Fifty on monipuolinen ja helppokäyttöinen mölkyn pistelaskuri. Napautat kaatuneet keilat, ja appi hoitaa loput: se laskee pisteet, pudottaa pisteesi 25:een, kun menet yli 50:n, pudottaa pelaajan pelistä kolmen ohiheiton jälkeen ja kertoo, kenen vuoro on.",
+      "Pelaa yksilöpeliä tai joukkueina, virallisilla säännöillä tai omilla talon säännöillä. Appi on tehty pihalle: isot painikkeet, luettavissa kirkkaassa auringossa ja helppo käyttää yhdellä kädellä. Pelatut pelit jäävät pelihistoriaan, ja jokaiselle pelaajalle kertyy omat tilastot."
     ],
     "storesNote": "Ilmainen App Storessa ja Google Playssä.",
     "featuresTitle": "Mitä saat",
@@ -51,6 +51,10 @@
       {
         "title": "Pelaajat nopeasti",
         "text": "Kirjoita nimi, niin pelaaja on heti mukana omalla värillään. Pelaajat tallentuvat, joten ensi kerralla heidät valitaan yhdellä napautuksella. Heittojärjestyksen voi arpoa tai vetää haluamakseen. Pelaajan voi lisätä tai poistaa myös kesken pelin."
+      },
+      {
+        "title": "Joukkuepeli",
+        "text": "Tee 2–6 joukkuetta ja valitse niihin pelaajat nimillä, tai anna apin arpoa joukkueet. Näet aina, kuka joukkueesta heittää seuraavaksi. Pisteet ovat yhteiset, mutta jokainen heitto lasketaan heittäjän omiin tilastoihin. Pelaajan voi lisätä joukkueeseen tai poistaa siitä kesken pelin."
       },
       {
         "title": "Säännöt hoituvat itsestään",
@@ -248,9 +252,17 @@
         ]
       },
       {
+        "q": "Voiko Fiftyllä pelata joukkuepeliä?",
+        "a": [
+          "Voi. Valitse Pelaajat-näkymässä **Joukkueet**, valitse pelaajat ja napauta numeroa, niin pelaaja siirtyy siihen joukkueeseen. Joukkueita voi olla 2–6. Ne voi myös arpoa ja nimetä.",
+          "Joukkueen pelaajat heittävät vuorotellen, ja appi näyttää, kuka heittää seuraavaksi. Pisteet ja ohiheitot ovat joukkueen yhteisiä, mutta jokainen heitto lasketaan heittäjän omiin tilastoihin."
+        ]
+      },
+      {
         "q": "Voiko pelaajan lisätä tai poistaa kesken pelin?",
         "a": [
-          "Voi. Napauta pelinäkymän oikeasta yläkulmasta pelaajakuvaketta. Uusi pelaaja heittää viimeisenä ja aloittaa nollasta. Poistettu pelaaja jää pois vuoroista, ja **Kumoa** tuo hänet takaisin samoilla pisteillä. Heittäjiä pitää jäädä vähintään kaksi."
+          "Voi. Napauta pelinäkymän oikeasta yläkulmasta pelaajakuvaketta. Uusi pelaaja heittää viimeisenä ja aloittaa nollasta. Poistettu pelaaja jää pois vuoroista, ja **Kumoa** tuo hänet takaisin samoilla pisteillä. Heittäjiä pitää jäädä vähintään kaksi.",
+          "Joukkuepelissä valitset joukkueen, johon uusi pelaaja tulee, ja hän heittää joukkueensa viimeisenä. Pelaaja lähtee joukkueesta, kun napautat hänen nimeään, ja joukkueen pisteet säilyvät. Joukkueeseen pitää jäädä vähintään yksi pelaaja."
         ]
       },
       {
@@ -578,7 +590,7 @@
     "description": "Ilmainen, suomenkielinen mölkyn pistelaskusovellus iPhonelle ja Androidille. Napauta kaatuneet keilat: se laskee pisteet ja kertoo vuoron.",
     "heading": "Mölkyn pistelaskusovellus",
     "intro": [
-      "Mölkyn pisteet voi laskea paperilla, mutta puhelin tekee sen nopeammin ja ilman laskuvirheitä. Fifty on mölkyn pistelaskuun tehty sovellus iPhonelle ja Androidille: napautat kaatuneet keilat, ja sovellus laskee pisteet, valvoo säännöt ja kertoo, kenen vuoro on.",
+      "Mölkyn pisteet voi laskea paperilla, mutta puhelin tekee sen nopeammin ja ilman laskuvirheitä. Fifty on monipuolinen, mölkyn pistelaskuun tehty sovellus iPhonelle ja Androidille: napautat kaatuneet keilat, ja sovellus laskee pisteet, valvoo säännöt ja kertoo, kenen vuoro on.",
       "Sovellus on ilmainen, ja siinä on mainoksia. Tiliä ei tarvita. Kielet: suomi, englanti, ranska, espanja ja japani."
     ],
     "sections": [
@@ -596,6 +608,7 @@
           "**Historia ja tilastot:** pelatut pelit tallentuvat, ja jokaiselle pelaajalle kertyvät omat tilastot.",
           "**Jatkopeli ja palkintokoroke:** voittajan jälkeen muut voivat pelata 2. ja 3. sijasta, ja lopuksi näet palkintokorokkeen.",
           "**Ottelut:** paras kolmesta tai viidestä. Sovellus pitää kirjaa erätilanteesta ja otteluvoitoista.",
+          "**Joukkuepeli:** 2–6 joukkuetta, yhteiset pisteet ja tieto siitä, kuka joukkueesta heittää seuraavaksi.",
           "**Pelaajat kesken pelin:** pelaajan voi lisätä tai poistaa kesken pelin, ja kumoa palauttaa poistetun.",
           "**Jakaminen:** lopputuloksen voi jakaa kuvana.",
           "**Ääni-ilmoitukset:** puhelin kertoo pisteet ja kuka heittää seuraavaksi."
@@ -615,9 +628,21 @@
         ]
       },
       {
-        "h": "Joukkueet ja talon säännöt",
+        "h": "Joukkuepeli",
         "p": [
-          "Joukkuepelissä joukkueen pelaajat heittävät vuorotellen, ja pisteet ja ohiheitot ovat yhteiset. Joukkueet voi arpoa ja nimetä.",
+          "Joukkuepeli on Fiftyssä oma pelitapansa, johon joukkueiden pelaajat lisätään nimillä:"
+        ],
+        "ul": [
+          "Joukkueita voi olla 2–6. Pelaajat voi jakaa itse tai arpoa, ja joukkueille voi antaa nimet.",
+          "Joukkueen pelaajat heittävät vuorotellen, ja sovellus näyttää, kuka heittää seuraavaksi.",
+          "Pisteet ja ohiheitot ovat joukkueen yhteisiä.",
+          "Jokainen heitto lasketaan heittäjän omiin tilastoihin.",
+          "Pelaajan voi lisätä joukkueeseen tai poistaa siitä kesken pelin."
+        ]
+      },
+      {
+        "h": "Talon säännöt",
+        "p": [
           "Jos porukka pelaa omilla säännöillä, voit muuttaa tavoitepisteitä, pistemäärää, johon yli menevä putoaa, ohiheittojen rajaa ja sitä, mitä rajan täyttyessä tapahtuu: pelaaja putoaa pelistä, pisteet nollautuvat, puolittuvat tai niistä lähtee 15. Mukana on myös kiinniotto: jos heitto vie tasan toisen pelaajan pisteisiin, toisen pisteet putoavat nollaan tai 25:een. Myös aloitusjärjestyksen ja uusinnan aloitusjärjestyksen voi valita."
         ]
       },

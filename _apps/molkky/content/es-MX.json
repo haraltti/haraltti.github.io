@@ -28,7 +28,7 @@
     "description": "Marcador para el Mölkky: toca los bolos que cayeron y la app suma los puntos y aplica las reglas. Historial y estadísticas, funciona sin internet.",
     "heading": "Fifty – Mölkky marcador",
     "tagline": "Toca los bolos, nosotros contamos los puntos.",
-    "lead": "Un marcador gratis para jugar Mölkky de verdad: toca los bolos que cayeron, y la app suma los puntos y aplica las reglas.",
+    "lead": "Un marcador gratis para el juego de Mölkky de verdad: toca los bolos que cayeron, y la app suma los puntos y aplica las reglas.",
     "shotsTitle": "Imágenes de la app",
     "shots": [
       "Toca los bolos. Nosotros sumamos.",
@@ -38,8 +38,8 @@
     ],
     "aboutTitle": "Acerca de la app",
     "intro": [
-      "Fifty es un marcador para el Mölkky, el juego finlandés para jugar al aire libre. Tocas los bolos que cayeron y la app hace el resto: suma los puntos, te regresa a 25 cuando te pasas de 50, saca del juego a quien falla tres tiros seguidos y te dice a quién le toca.",
-      "Juega solo o por equipos, con las reglas oficiales o con tus propias reglas. Está pensada para el jardín: botones grandes, se lee con el sol fuerte y es fácil de usar con una sola mano. Las partidas terminadas quedan en el historial, y cada jugador tiene sus propias estadísticas."
+      "Fifty es un marcador completo y fácil de usar para el Mölkky, el juego finlandés para jugar al aire libre. Tocas los bolos que cayeron y la app hace el resto: suma los puntos, te regresa a 25 cuando te pasas de 50, saca del juego a quien falla tres tiros seguidos y te dice a quién le toca.",
+      "Juega de forma individual o por equipos, con las reglas oficiales o con tus propias reglas. Está pensada para el jardín: botones grandes, se lee con el sol fuerte y es fácil de usar con una sola mano. Las partidas terminadas quedan en el historial, y cada jugador tiene sus propias estadísticas."
     ],
     "storesNote": "Gratis en la App Store y Google Play.",
     "featuresTitle": "Lo que obtienes",
@@ -51,6 +51,10 @@
       {
         "title": "Jugadores en segundos",
         "text": "Escribe un nombre y el jugador ya está, con su propio color. Los jugadores se guardan, así que la próxima vez los eliges con un toque. Sortea el orden de tiro o arrástralo como quieras. También puedes agregar o quitar un jugador a mitad de la partida."
+      },
+      {
+        "title": "Juego por equipos",
+        "text": "Forma de 2 a 6 equipos y elige a los jugadores por su nombre, o deja que la app los sortee. Siempre ves quién tira después en cada equipo. Los puntos son del equipo, pero cada tiro cuenta en las estadísticas de quien lo hizo. Un jugador puede entrar a un equipo o salir de él a mitad de la partida."
       },
       {
         "title": "Las reglas, automáticas",
@@ -248,9 +252,17 @@
         ]
       },
       {
+        "q": "¿Se puede jugar por equipos con Fifty?",
+        "a": [
+          "Sí. Elige **Equipos** en la pantalla de jugadores, selecciona a los jugadores y toca un número para poner a cada uno en ese equipo. Puedes tener de 2 a 6 equipos, sortearlos y ponerles nombre.",
+          "Los jugadores de un equipo tiran por turnos, y la app muestra quién tira después. Los puntos y los fallos son del equipo, pero cada tiro cuenta en las estadísticas de quien lo hizo."
+        ]
+      },
+      {
         "q": "¿Puedo agregar o quitar un jugador a mitad de la partida?",
         "a": [
-          "Sí. Toca el ícono de jugadores en la esquina superior derecha de la pantalla de juego. Un jugador nuevo tira al final y empieza desde cero. Un jugador quitado ya no tira, y **Deshacer** lo regresa con sus puntos. Al menos dos jugadores deben seguir tirando."
+          "Sí. Toca el ícono de jugadores en la esquina superior derecha de la pantalla de juego. Un jugador nuevo tira al final y empieza desde cero. Un jugador quitado ya no tira, y **Deshacer** lo regresa con sus puntos. Al menos dos jugadores deben seguir tirando.",
+          "En el juego por equipos eliges a qué equipo entra el nuevo jugador, y ahí tira al final. Toca el nombre de un jugador para sacarlo de su equipo; el equipo conserva sus puntos. En cada equipo debe quedar al menos un jugador."
         ]
       },
       {
@@ -578,7 +590,7 @@
     "description": "App gratis para llevar los puntos del Mölkky en iPhone y Android. Toca los bolos que cayeron: suma los puntos y dice a quién le toca.",
     "heading": "App para llevar los puntos del Mölkky",
     "intro": [
-      "Puedes llevar los puntos del Mölkky en papel, pero el celular lo hace más rápido y sin errores de suma. Fifty es una app hecha para llevar los puntos del Mölkky, para iPhone y Android: tocas los bolos que cayeron y la app suma los puntos, aplica las reglas y te dice a quién le toca.",
+      "Puedes llevar los puntos del Mölkky en papel, pero el celular lo hace más rápido y sin errores de suma. Fifty es una app completa, hecha para llevar los puntos del Mölkky, para iPhone y Android: tocas los bolos que cayeron y la app suma los puntos, aplica las reglas y te dice a quién le toca.",
       "La app es gratis y tiene anuncios. No necesitas cuenta. Idiomas: español, inglés, finés, francés y japonés."
     ],
     "sections": [
@@ -596,6 +608,7 @@
           "**Historial y estadísticas:** las partidas terminadas se guardan, y cada jugador tiene sus propias estadísticas.",
           "**Seguir jugando y podio:** después del ganador, los demás pueden jugar por el 2.º y el 3.er lugar, y la partida termina con un podio.",
           "**Partidos:** al mejor de tres o de cinco. La app lleva el marcador de sets y cuenta los partidos ganados.",
+          "**Juego por equipos:** de 2 a 6 equipos con puntos compartidos, y la app muestra quién tira después en cada equipo.",
           "**Jugadores a mitad de la partida:** agrega o quita un jugador durante la partida; Deshacer regresa a un jugador quitado.",
           "**Compartir:** el resultado final se puede compartir como imagen.",
           "**Anuncios de voz:** el celular dice los puntos y quién tira después."
@@ -615,9 +628,21 @@
         ]
       },
       {
-        "h": "Equipos y reglas propias",
+        "h": "Juego por equipos",
         "p": [
-          "En el juego por equipos, los jugadores de cada equipo tiran por turnos, y los puntos y los fallos son del equipo. Los equipos se pueden sortear y ponerles nombre.",
+          "Fifty tiene un modo por equipos de verdad, donde agregas a los jugadores de cada equipo por su nombre:"
+        ],
+        "ul": [
+          "Puede haber de 2 a 6 equipos. Reparte a los jugadores tú mismo o por sorteo, y ponles nombre a los equipos.",
+          "Los jugadores de un equipo tiran por turnos, y la app muestra quién tira después.",
+          "Los puntos y los fallos son del equipo.",
+          "Cada tiro cuenta en las estadísticas de quien lo hizo.",
+          "Un jugador puede entrar a un equipo o salir de él a mitad de la partida."
+        ]
+      },
+      {
+        "h": "Reglas propias",
+        "p": [
           "Si tu grupo juega a su manera, puedes cambiar los puntos para ganar, los puntos a los que regresa quien se pasa, el límite de fallos y qué pasa al llegar a él: el jugador sale del juego, o sus puntos vuelven a cero, se reducen a la mitad o pierden 15. También está el alcance: un tiro que deja exactamente los mismos puntos que otro jugador hace que ese jugador baje a 0 o a 25. También puedes elegir el orden de salida y el orden de la revancha."
         ]
       },
