@@ -4,7 +4,7 @@
 
 ## Mölkky apps
 
-- [Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/): a throwing game with the rules of Mölkky for iPhone and Android. Drag to throw the stick at twelve numbered pins and land on exactly 50. A new daily puzzle, the same for everyone; practice puzzles; a full game for 1–4 players on one phone; challenge a friend with a link. English, Finnish, French, Spanish and Japanese (Japanese pages under /molkkygame/ja/).
+- [Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/): a throwing game with the rules of Mölkky for iPhone and Android. Drag to throw the stick at twelve numbered pins and land on exactly 50. A new daily puzzle, the same for everyone; practice puzzles; a full game for 1–4 players on one phone; challenge a friend with a link; an optional daily reminder in the app. English, Finnish, French, Spanish and Japanese (Japanese pages under /molkkygame/ja/).
 - [Play Fifty – Mölkky Game in the browser](https://haraltti.github.io/molkkygame/play/): the same game on the web, free, no download.
 - [How to play Fifty – Mölkky Game](https://haraltti.github.io/molkkygame/rules/): controls, low throw and lob, scoring, misses, game modes and challenges.
 - [Tips for the daily puzzle](https://haraltti.github.io/molkkygame/tips/): how to plan the throws and land on exactly 50 (also in Finnish, French, Spanish and Japanese under /molkkygame/fi/, /fr/, /es-MX/, /ja/).

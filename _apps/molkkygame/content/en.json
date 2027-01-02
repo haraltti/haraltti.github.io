@@ -70,7 +70,7 @@
       },
       {
         "title": "Streak and sharing",
-        "text": "Keep your streak of solved days going and share your result as a short text."
+        "text": "Keep your streak of solved days going and share your result as a short text. In the app, you can also set a daily reminder."
       },
       {
         "title": "No account",
@@ -376,7 +376,7 @@
           "A new puzzle starts at midnight your time. It is numbered and the same for every player, so you can compare results with friends.",
           "You can play it once. If you stop halfway, you continue where you left off.",
           "The goal is a number of throws that reaches exactly 50. It is found by trying a set of throws, so a throw in between can beat it.",
-          "Solving the puzzle every day keeps your streak going."
+          "Solving the puzzle every day keeps your streak going. In the app, you can choose a time and get a reminder on the days you haven’t played yet."
         ]
       },
       {

@@ -70,7 +70,7 @@
       },
       {
         "title": "Putki ja jakaminen",
-        "text": "Pidä yllä ratkaistujen päivien putkea ja jaa tuloksesi lyhyenä tekstinä."
+        "text": "Pidä yllä ratkaistujen päivien putkea ja jaa tuloksesi lyhyenä tekstinä. Halutessasi appi muistuttaa päivän pulmasta valitsemaasi aikaan."
       },
       {
         "title": "Ei tiliä",
@@ -376,7 +376,7 @@
           "Uusi pulma alkaa keskiyöllä oman aikasi mukaan. Pulmat on numeroitu ja ne ovat samat kaikille, joten tuloksia voi verrata kavereiden kanssa.",
           "Pulman voi pelata kerran. Jos lopetat kesken, jatkat siitä, mihin jäit.",
           "Tavoite on heittomäärä, jolla pääsee tasan 50:een. Se haetaan kokeilemalla joukko heittoja, joten niiden väliin osuva heitto voi alittaa sen.",
-          "Kun ratkaiset pulman joka päivä, putkesi jatkuu."
+          "Kun ratkaiset pulman joka päivä, putkesi jatkuu. Voit valita apissa kellonajan, niin se muistuttaa sinua päivinä, joina et ole vielä pelannut."
         ]
       },
       {

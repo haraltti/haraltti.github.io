@@ -70,7 +70,7 @@
       },
       {
         "title": "Racha y compartir",
-        "text": "Mantén tu racha de días resueltos y comparte tu resultado como un texto corto."
+        "text": "Mantén tu racha de días resueltos y comparte tu resultado como un texto corto. En la app también puedes activar un recordatorio diario."
       },
       {
         "title": "Sin cuenta",
@@ -376,7 +376,7 @@
           "Un reto nuevo empieza a la medianoche de tu hora local. Está numerado y es el mismo para todos, así que puedes comparar resultados con tus amigos.",
           "Se juega una sola vez. Si lo dejas a medias, sigues donde te quedaste.",
           "La meta es una cantidad de tiros que llega a exactamente 50. Se calcula probando una serie de tiros, así que un tiro intermedio puede superarla.",
-          "Resolver el reto cada día mantiene tu racha."
+          "Resolver el reto cada día mantiene tu racha. En la app puedes elegir una hora y recibir un recordatorio los días en que aún no has jugado."
         ]
       },
       {
