@@ -62,7 +62,7 @@
       },
       {
         "title": "Entre amis",
-        "text": "Jouez la partie complète de 1 à 4 joueurs sur un même téléphone. Les quilles restent là où le lanceur précédent les a fait tomber, et trois lancers ratés de suite éliminent le joueur."
+        "text": "Jouez la partie complète de 1 à 4 joueurs sur un même téléphone. Les quilles restent là où le lanceur précédent les a fait tomber, et trois lancers ratés de suite éliminent le joueur. Personne avec qui jouer ? Affrontez l’ours Nalle sur trois niveaux."
       },
       {
         "title": "Défie un ami",
@@ -239,7 +239,7 @@
       {
         "q": "Peut-on jouer à plusieurs ?",
         "a": [
-          "Oui. Choisissez **Partie complète** et le nombre de joueurs (1 à 4), saisissez les noms et faites tourner le téléphone. Les joueurs lancent à tour de rôle sur les mêmes quilles, et à chaque changement de tour l’écran indique qui doit lancer.",
+          "Oui. Choisissez **Partie complète** et le nombre de joueurs (1 à 4), saisissez les noms et faites tourner le téléphone. Les joueurs lancent à tour de rôle sur les mêmes quilles, et à chaque changement de tour l’écran indique qui doit lancer. Personne avec qui jouer ? Choisissez un joueur et **Contre Nalle** : l’ours du jeu lance à tour de rôle avec vous, au niveau facile, moyen ou difficile.",
           "50 pile gagne, et trois lancers ratés de suite éliminent le joueur. Si tous les autres sont éliminés, le dernier en jeu gagne."
         ]
       },

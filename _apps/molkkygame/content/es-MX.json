@@ -62,7 +62,7 @@
       },
       {
         "title": "Con amigos",
-        "text": "Juega el juego completo entre 1 y 4 jugadores en el mismo celular. Los bolos se quedan donde los tiró el jugador anterior, y tres fallos seguidos te dejan fuera."
+        "text": "Juega el juego completo entre 1 y 4 jugadores en el mismo celular. Los bolos se quedan donde los tiró el jugador anterior, y tres fallos seguidos te dejan fuera. ¿No hay nadie con quien jugar? Juega contra el oso Nalle en tres niveles."
       },
       {
         "title": "Desafía a un amigo",
@@ -239,7 +239,7 @@
       {
         "q": "¿Puedo jugar con amigos?",
         "a": [
-          "Sí. Elige **Juego completo** y el número de jugadores (1 a 4), escribe los nombres y pasen el celular. Los jugadores tiran por turnos a los mismos bolos, y cuando cambia el turno la pantalla muestra a quién le toca.",
+          "Sí. Elige **Juego completo** y el número de jugadores (1 a 4), escribe los nombres y pasen el celular. Los jugadores tiran por turnos a los mismos bolos, y cuando cambia el turno la pantalla muestra a quién le toca. ¿No hay nadie con quien jugar? Elige un jugador y **Contra Nalle**: el oso del juego se turna contigo en nivel fácil, medio o difícil.",
           "50 exactos ganan, y tres fallos seguidos dejan fuera al jugador. Si todos los demás quedan fuera, gana el último que queda."
         ]
       },

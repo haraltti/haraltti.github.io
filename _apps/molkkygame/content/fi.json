@@ -62,7 +62,7 @@
       },
       {
         "title": "Kavereiden kanssa",
-        "text": "Pelaa koko peliä 1–4 pelaajan kesken samalla puhelimella. Keilat jäävät siihen, mihin edellinen heittäjä ne kaatoi, ja kolme ohiheittoa peräkkäin pudottaa pelistä."
+        "text": "Pelaa koko peliä 1–4 pelaajan kesken samalla puhelimella. Keilat jäävät siihen, mihin edellinen heittäjä ne kaatoi, ja kolme ohiheittoa peräkkäin pudottaa pelistä. Ei kaveria vieressä? Pelaa Nallea vastaan kolmella vaikeustasolla."
       },
       {
         "title": "Haasta kaveri",
@@ -239,7 +239,7 @@
       {
         "q": "Voiko peliä pelata kaverin kanssa?",
         "a": [
-          "Kyllä. Valitse **Koko peli** ja pelaajien määrä (1–4), kirjoita nimet ja anna puhelimen kiertää. Pelaajat heittävät vuorotellen samoihin keiloihin, ja vuoron vaihtuessa ruutu kertoo, kenen heitto on.",
+          "Kyllä. Valitse **Koko peli** ja pelaajien määrä (1–4), kirjoita nimet ja anna puhelimen kiertää. Pelaajat heittävät vuorotellen samoihin keiloihin, ja vuoron vaihtuessa ruutu kertoo, kenen heitto on. Jos kaveria ei ole vieressä, valitse yksi pelaaja ja **Nallea vastaan**: pelin Nalle heittää vuorotellen kanssasi helpolla, keskitason tai vaikealla tasolla.",
           "Tasan 50 voittaa, ja kolme ohiheittoa peräkkäin pudottaa pelistä. Jos kaikki muut putoavat, viimeinen jäljellä oleva voittaa."
         ]
       },
